@@ -31,4 +31,5 @@ Mayormente C++ (mt3D), GLES 2/3, POSIX + zlib, JNI de 124 funciones, audio FMOD.
 ## Pendientes arrastrados desde las sesiones
 - Probar en juego el modo práctica (serie Nordschleife convertida) y el español.
 - Commitear el cambio `game_locale.h` del port.
-- `libRealRacing3.so` y `re/engine_src` completos permanecen en `Desktop\rr3\re\` (no fueron copiados a `S:\rr3-rebuild`). El `.so` puede extraerse del APK (`lib/arm64-v8a/`).
+- `libRealRacing3.so` y `re/engine_src` completos permanecen en `Desktop\rr3\re\` (no fueron copiados al workspace). El `.so` puede extraerse del APK (`lib/arm64-v8a/`).
+- Los repos del port y del toolkit ya están copiados en `reference/repos/` del workspace; las rutas `Desktop\rr3\…` de este resumen son las de las sesiones originales.

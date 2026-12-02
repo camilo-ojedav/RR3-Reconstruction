@@ -13,3 +13,9 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 - Inventarios no sensibles en `manifests/assets/`.
 - Historial: traspaso técnico de ChatGPT (`.jsonl`) y resúmenes de las sesiones de Claude Code.
 - Documentación de formatos y ADRs 0001–0004.
+
+## [0.1.1] — 2026-12-01
+
+### Cambiado
+- `tools/port_build/*`: rutas relativas al script (antes absolutas a `Desktop\rr3`); `RR3_WS` permite otro workspace. Verificado con un build limpio del port (209/209) y `gen_ide.cmd`.
+- Los repos de referencia (port de PC y toolkit de SeeenW) se copiaron a `reference/repos/`.

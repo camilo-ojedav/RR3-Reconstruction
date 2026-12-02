@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
 # Baja las dependencias del port a port/third_party (no vienen en el repo).
 set -euo pipefail
-TP=/c/Users/camilo/Desktop/rr3/Real-Racing-3-PC-Port/port/third_party
-TMP=/c/Users/camilo/Desktop/rr3/build_rr3/dl
+# Rutas relativas a este script: <WS>/RR3-Reconstruction/tools/port_build/get_deps.sh (override: RR3_WS)
+WS="${RR3_WS:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)}"
+TP="$WS/reference/repos/Real-Racing-3-PC-Port/port/third_party"
+TMP="$WS/workbench/port-build/dl"
 mkdir -p "$TP" "$TMP" "$TP/single_header"
 cd "$TMP"
 
