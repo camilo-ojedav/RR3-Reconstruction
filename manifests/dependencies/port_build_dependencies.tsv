@@ -1,0 +1,8 @@
+name	version	source	used_for
+zlib	v1.4	https://github.com/madler/zlib.git	port de PC
+boost (ext-boost)	HEAD	https://github.com/azahar-emu/ext-boost.git	port de PC
+dynarmic	HEAD (con submodulos)	https://github.com/azahar-emu/dynarmic.git	traduccion ARM64 -> x86-64
+SDL2 (VC prebuilt)	2.30.11	https://github.com/libsdl-org/SDL/releases/download/release-2.30.11/SDL2-devel-2.30.11-VC.zip	ventana, entrada, audio
+ANGLE x64	2026-11-29	https://github.com/mmozeiko/build-angle/releases/download/2026-11-29/angle-x64-2026-11-29.zip	GLES sobre D3D
+rg_etc1	master	https://github.com/richgel999/rg-etc1	decodificacion ETC1
+stb_image	master	https://github.com/nothings/stb	imagenes

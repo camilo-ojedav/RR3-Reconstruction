@@ -1,0 +1,51 @@
+# Material de referencia y salidas de compilación
+/reference/
+/build/
+/out/
+.vs/
+.vscode/
+.idea/
+*.code-workspace
+
+# Material original / propietario: nunca a git
+*.apk
+*.so
+*.zip
+*.rar
+*.7z
+*.obb
+.depot/
+com.ea.games.r3_row*/
+userdata/
+*.nct
+*.m3g
+*.pvr
+*.pvr.z
+*.dds.z
+*.dat
+*.bak
+
+# Ghidra (volcados y proyecto local)
+*.gpr
+*.rep/
+engine_src/
+annotated/
+
+# Sesiones de chat y datos personales
+*.jsonl
+!docs/history/chatgpt_handoff.jsonl
+device_uid.txt
+.env
+
+# Python / compilación
+__pycache__/
+*.pyc
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+*.lib
+
+# Excepciones: pruebas sintéticas
+!tests/fixtures/**

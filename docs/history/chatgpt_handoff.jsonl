@@ -1,0 +1,323 @@
+
+{"type":"project","name":"RR3-Reconstruction","version":"0.1.0","description":"Proyecto de ingeniería inversa y reconstrucción progresiva de Real Racing 3."}
+{"type":"objective","description":"Construir un repositorio mantenible que permita comprender, documentar, reconstruir, probar y modificar componentes del motor."}
+{"type":"objective","description":"Investigar los formatos de recursos y la incorporación de circuitos personalizados."}
+{"type":"target","game":"Real Racing 3","version":"14.0.1","version_code":14001,"package":"com.ea.games.r3_row","architecture":"ARM64","format":"ELF64","ndk":"r23c"}
+{"type":"binary","name":"libRealRacing3.so","md5":"7a2dc9a829797d7d48eea903a3c4de47","build_id":"2de55b89018a3c996c8ef863db591296","stripped":true,"ghidra_image_base":"0x100000"}
+{"type":"binary_section","name":".text","address":"0x988000","size":"0x148faf0"}
+{"type":"binary_section","name":".rodata","address":"0x388000","size":"0x28239c"}
+{"type":"binary_section","name":".data.rel.ro","address":"0x1e1aae0","file_offset":"0x1e19ae0","size":"0x1522a0"}
+{"type":"binary_section","name":".rela.dyn","address":"0xbe88","size":"0x3783a8","entry_size":24}
+{"type":"binary_section","name":".dynsym","address":"0x2f0","size":"0x4de8","entry_size":24}
+{"type":"binary_section","name":".dynstr","address":"0x5b64","size":"0x6322"}
+{"type":"binary_section","name":".init_array","address":"0x1f6cd90","size":"0x5a8"}
+{"type":"binary_section","name":".got","address":"0x1f6d598","size":"0x112e8"}
+{"type":"binary_section","name":".data","address":"0x1f80880","size":"0x146a0"}
+{"type":"binary_section","name":".bss","address":"0x1f94f20","size":"0x32b79"}
+{"type":"artifact","name":"rr3_analysis_v1.zip","description":"Primer análisis de funciones, TrackManager, TrackDesc, Reader y RaceTeamManager.","renamed_functions":47}
+{"type":"artifact","name":"rr3_analysis_v2.zip","description":"Análisis acumulativo incluyendo Skia.","files":232,"function_records":29407,"renamed_functions":82}
+{"type":"artifact","name":"rr3_analysis_v3.zip","description":"Exportación completa anotada y diccionario acumulativo de símbolos.","files":327,"function_records":41250,"renamed_functions":151}
+{"type":"artifact","name":"rr3_resource_inventory.zip","description":"Inventario de recursos APK, interfaces XML, descriptores de pistas y JNI."}
+{"type":"artifact","name":"rr3_depot_inventory_v1.zip","description":"Inventario de los primeros archivos de depot, manifiestos, eventos y caché."}
+{"type":"analysis_stats","stage":3,"files":327,"functions":41250,"reported_ok":41216,"failed":34,"import_like_stubs":671,"missing_files":0,"duplicate_addresses":0,"renamed":151,"openssl_candidates":1316,"changed_files":212,"replacements":5721,"direct_textual_call_edges":114275,"source_paths":1692,"original_bytes":99733904}
+{"type":"validation","description":"Los 327 archivos de código y las 41250 direcciones coinciden con el índice final de Ghidra."}
+{"type":"validation","description":"Las sustituciones de nombres de v3 son reversibles byte a byte."}
+{"type":"limitation","description":"Los 671 stubs con halt_baddata están incluidos en los registros exportados y no equivalen a funciones útiles reconstruidas."}
+{"type":"limitation","description":"La diferencia entre 41921 funciones iniciales y 41250 exportadas requiere verificación adicional."}
+{"type":"ghidra","image_base":"0x100000","analysis_status":"succeeded","exported_functions":41250,"export_failures":34,"import_analysis_seconds":991}
+{"type":"ghidra","script":"ApplySymbols.py","description":"Aplica nombres desde TSV cuando el nombre original coincide.","tested_in_ghidra":false}
+{"type":"method","description":"Mantener el pseudocódigo original, generar una copia anotada y conservar un diccionario reversible de sustituciones."}
+{"type":"method","description":"Identificar funciones mediante mensajes de diagnóstico, rutas originales de código fuente, referencias cruzadas, constantes, tablas y estructuras."}
+{"type":"method","description":"No confundir llamadas textuales FUN_ con un grafo completo de referencias cruzadas del ejecutable."}
+{"type":"method","description":"Las direcciones de Ghidra deben convertirse a direcciones virtuales ELF restando el image base cuando corresponda."}
+{"type":"symbol","address":"0x010a0168","original":"FUN_010a0168","proposed":"GetUpgradeLevelState","confidence":"high"}
+{"type":"symbol","address":"0x010a0400","original":"FUN_010a0400","proposed":"SerializeCarAnalysisData","confidence":"high"}
+{"type":"symbol","address":"0x010a0cf0","original":"FUN_010a0cf0","proposed":"SerializeUpgradeAreaVector","confidence":"high"}
+{"type":"symbol","address":"0x010a1118","original":"FUN_010a1118","proposed":"AppendUpgradeArea","confidence":"high"}
+{"type":"symbol","address":"0x010a133c","original":"FUN_010a133c","proposed":"ClearCarAnalysisVector","confidence":"medium"}
+{"type":"symbol","address":"0x010a1774","original":"FUN_010a1774","proposed":"EraseCarAnalysisEntry","confidence":"medium"}
+{"type":"symbol","address":"0x010a8ff4","original":"FUN_010a8ff4","proposed":"LoadRaceTeamTrackRules","confidence":"high"}
+{"type":"symbol","address":"0x010abd8c","original":"FUN_010abd8c","proposed":"ValidateRaceTeamTrackRequirements","confidence":"high"}
+{"type":"symbol","address":"0x010aa814","original":"FUN_010aa814","proposed":"SerializeRaceTeamCachedScore","confidence":"high"}
+{"type":"symbol","address":"0x010c64b8","original":"FUN_010c64b8","proposed":"GetOrInsertNumericHandleMapEntry","confidence":"medium"}
+{"type":"symbol","address":"0x0119f730","original":"FUN_0119f730","proposed":"LogDiagnostic","confidence":"high"}
+{"type":"symbol","address":"0x011b07f4","original":"FUN_011b07f4","proposed":"InitializeTrackCatalog","confidence":"high"}
+{"type":"symbol","address":"0x01522398","original":"FUN_01522398","proposed":"TrackManager_CreateGlobal","confidence":"high"}
+{"type":"symbol","address":"0x01522478","original":"FUN_01522478","proposed":"TrackManager_DestroyGlobal","confidence":"high"}
+{"type":"symbol","address":"0x015224b4","original":"FUN_015224b4","proposed":"TrackManager_Initialize","confidence":"high"}
+{"type":"symbol","address":"0x01522580","original":"FUN_01522580","proposed":"TrackManager_Destroy","confidence":"high"}
+{"type":"symbol","address":"0x0152268c","original":"FUN_0152268c","proposed":"TrackManager_LoadAndRegisterTrack","confidence":"high"}
+{"type":"symbol","address":"0x015229c0","original":"FUN_015229c0","proposed":"TrackManager_LoadCollisionHashes","confidence":"high"}
+{"type":"symbol","address":"0x01522ca8","original":"FUN_01522ca8","proposed":"TrackManager_ClearCollisionHashes","confidence":"high"}
+{"type":"symbol","address":"0x01522d00","original":"FUN_01522d00","proposed":"TrackManager_SelectById","confidence":"high"}
+{"type":"symbol","address":"0x01522da4","original":"FUN_01522da4","proposed":"TrackManager_FindById","confidence":"high"}
+{"type":"symbol","address":"0x01522e28","original":"FUN_01522e28","proposed":"TrackManager_SelectByDerivedName","confidence":"medium"}
+{"type":"symbol","address":"0x01522e60","original":"FUN_01522e60","proposed":"TrackManager_FindByDerivedName","confidence":"medium"}
+{"type":"symbol","address":"0x01522f94","original":"FUN_01522f94","proposed":"TrackManager_SelectByName","confidence":"high"}
+{"type":"symbol","address":"0x0152305c","original":"FUN_0152305c","proposed":"TrackManager_FindByName","confidence":"high"}
+{"type":"symbol","address":"0x0152311c","original":"FUN_0152311c","proposed":"TrackManager_SelectSecondaryById","confidence":"medium"}
+{"type":"symbol","address":"0x01523298","original":"FUN_01523298","proposed":"TrackManager_GetByIndexUnchecked","confidence":"high"}
+{"type":"symbol","address":"0x015232a4","original":"FUN_015232a4","proposed":"TrackManager_CheckCollisionHash","confidence":"high"}
+{"type":"symbol","address":"0x015233a4","original":"FUN_015233a4","proposed":"TrackDesc_HasLeMansPrefix","confidence":"medium"}
+{"type":"symbol","address":"0x0152343c","original":"FUN_0152343c","proposed":"TrackManager_UpdateClosestLightList","confidence":"high"}
+{"type":"symbol","address":"0x01519c88","original":"FUN_01519c88","proposed":"TrackDesc_Initialize","confidence":"high"}
+{"type":"symbol","address":"0x01519f2c","original":"FUN_01519f2c","proposed":"TrackDesc_Destroy","confidence":"high"}
+{"type":"symbol","address":"0x0151b1e0","original":"FUN_0151b1e0","proposed":"TrackDesc_Load","confidence":"high"}
+{"type":"symbol","address":"0x014756b8","original":"FUN_014756b8","proposed":"Reader_Initialize","confidence":"high"}
+{"type":"symbol","address":"0x014756d4","original":"FUN_014756d4","proposed":"Reader_HasRemaining","confidence":"high"}
+{"type":"symbol","address":"0x014756e4","original":"FUN_014756e4","proposed":"Reader_Advance","confidence":"high"}
+{"type":"symbol","address":"0x014756f4","original":"FUN_014756f4","proposed":"Reader_ReadNullTerminatedView","confidence":"high"}
+{"type":"symbol","address":"0x014757b8","original":"FUN_014757b8","proposed":"Reader_ReadAllocatedCString","confidence":"high"}
+{"type":"symbol","address":"0x01475978","original":"FUN_01475978","proposed":"Reader_ReadString","confidence":"high"}
+{"type":"symbol","address":"0x0147590c","original":"FUN_0147590c","proposed":"Reader_ReadStringInto","confidence":"high"}
+{"type":"symbol","address":"0x01475a80","original":"FUN_01475a80","proposed":"Reader_ReadBufferView","confidence":"high"}
+{"type":"symbol","address":"0x01475b70","original":"FUN_01475b70","proposed":"Reader_ReadBytes","confidence":"high"}
+{"type":"symbol","address":"0x01475be8","original":"FUN_01475be8","proposed":"Reader_ReadBool","confidence":"high"}
+{"type":"symbol","address":"0x00e35494","original":"FUN_00e35494","proposed":"String_EndsWith","confidence":"high"}
+{"type":"symbol","address":"0x00e34ea0","original":"FUN_00e34ea0","proposed":"HashCString32","confidence":"high"}
+{"type":"symbol","address":"0x013c0eec","original":"FUN_013c0eec","proposed":"Resource_ListDirectory","confidence":"high"}
+{"type":"symbol","address":"0x00a91c8c","original":"FUN_00a91c8c","proposed":"ResolveNumericHandle","confidence":"medium"}
+{"type":"structure","name":"TrackManager","size_bytes":128,"source_file":"rr3_1520000.c"}
+{"type":"structure_field","structure":"TrackManager","offset":"0x00","description":"Descriptor seleccionado"}
+{"type":"structure_field","structure":"TrackManager","offset":"0x08","description":"Descriptor secundario seleccionado"}
+{"type":"structure_field","structure":"TrackManager","offset":"0x10","description":"Inicio del vector de punteros a descriptores"}
+{"type":"structure_field","structure":"TrackManager","offset":"0x18","description":"Final del vector"}
+{"type":"structure_field","structure":"TrackManager","offset":"0x20","description":"Capacidad del vector"}
+{"type":"structure_field","structure":"TrackManager","offset":"0x28","description":"Segundo vector de descriptores según flag TrackDesc+0x60"}
+{"type":"structure_field","structure":"TrackManager","offset":"0x48","description":"Colección relacionada con luces cercanas"}
+{"type":"structure_field","structure":"TrackManager","offset":"0x60","description":"Indicador de comprobación de hashes de colisión"}
+{"type":"structure_field","structure":"TrackManager","offset":"0x68","description":"Vector de registros de hashes de 32 bytes"}
+{"type":"structure","name":"TrackDesc","size_bytes":1320,"source_file":"rr3_1510000.c"}
+{"type":"structure_field","structure":"TrackDesc","offset":"0x18","description":"Primera propiedad string, File_Name"}
+{"type":"structure_field","structure":"TrackDesc","offset":"0x30","description":"Handle numérico de circuito"}
+{"type":"structure_field","structure":"TrackDesc","offset":"0x48","description":"Nombre utilizado para búsqueda"}
+{"type":"structure_field","structure":"TrackDesc","offset":"0x60","description":"Flag booleano, semántica exacta pendiente"}
+{"type":"structure_field","structure":"TrackDesc","offset":"0x61","description":"Flag relacionado con comprobación de colisiones"}
+{"type":"structure_field","structure":"TrackDesc","offset":"0x64","description":"Campo entero sin identificar"}
+{"type":"structure","name":"Reader","size_bytes_inferred":16}
+{"type":"structure_field","structure":"Reader","offset":"0x00","type_name":"uint32","description":"Tamaño del buffer"}
+{"type":"structure_field","structure":"Reader","offset":"0x04","type_name":"uint32","description":"Cursor"}
+{"type":"structure_field","structure":"Reader","offset":"0x08","type_name":"pointer","description":"Buffer de datos"}
+{"type":"format","name":"LengthPrefixedString","layout":["uint32_le length","byte[length] data"],"maximum_supported_length":2048}
+{"type":"format","name":"TrackDesc decoded stream","layout":["uint32 property_hash","uint32 string_length","byte[string_length] value"],"repetition":"until end of stream","status":"inferred from loader"}
+{"type":"finding","description":"No está confirmado si los archivos .nct físicos contienen directamente este stream o requieren una transformación previa."}
+{"type":"finding","address":"0x01fd3788","description":"Tabla de 125 punteros a nombres de propiedades TrackDesc.","elf_virtual_address":"0x01ed3788","table_bytes":1000,"status":"pending extraction"}
+{"type":"method","description":"Recuperar la tabla de propiedades desde .data.rel.ro y resolver relocaciones R_AARCH64_RELATIVE tipo 1027."}
+{"type":"algorithm","name":"HashCString32","address":"0x00e34ea0","initialization":"first_byte * 0x7a12180 XOR first_byte","iteration":"hash * 0xf4243 XOR next_byte","finalization":"hash XOR string_length","arithmetic":"uint32 wraparound","limitations":"Confirmar tratamiento de char firmado y cadena vacía."}
+{"type":"finding","address":"0x011b07f4","description":"Enumera Tracks/data/, filtra nombres terminados en .bin.nct y registra los descriptores."}
+{"type":"finding","address":"0x0152268c","description":"Reserva 0x528 bytes para TrackDesc, carga el descriptor y rechaza IDs duplicados."}
+{"type":"finding","address":"0x0152305c","description":"Compara nombres de descriptores en el vector de TrackManager y devuelve el puntero coincidente o null."}
+{"type":"finding","address":"0x015229c0","description":"Carga ttk.dat.nct con versión esperada 1 y registros de ID más cadena de hash."}
+{"type":"finding","address":"0x013c0eec","description":"Enumera recursos, ordena y elimina duplicados."}
+{"type":"finding","address":"0x01475b70","description":"Copia bytes desde buffer. El original puede avanzar el cursor incluso cuando no hay suficientes bytes."}
+{"type":"finding","address":"0x00a91c8c","description":"Resuelve un handle numérico y actualiza su representación; no es un getter simple."}
+{"type":"research_target","address":"0x013bc330","description":"Apertura y carga de recursos"}
+{"type":"research_target","address":"0x00ca9d74","description":"Enumeración de recursos subyacente"}
+{"type":"research_target","address":"0x0163ebb0","description":"Posible búsqueda de vehículo"}
+{"type":"research_target","address":"0x00da4650","description":"Información de mejoras de vehículos"}
+{"type":"research_target","address":"0x0109fd88","description":"Serialización de niveles"}
+{"type":"research_target","address":"0x0126c140","description":"Dependencia de validación de objetivos RaceTeam"}
+{"type":"subsystem","name":"UpgradeAnalysisManager","source":"GameModes/Metagame/QuestManager/UpgradeAnalysisManager.cpp","fields":["m_nCarId","m_bLegacy","nQuestType","m_vAnalysisData","m_vAreaData","m_eAreaType","m_veLevelData","m_veAnalysingAreas","m_veLockedUpgrades","m_llAnalysisEndTime","m_nAnalysisLength"],"serialization_version":2}
+{"type":"structure","name":"UpgradeAnalysisLevel","size_bytes_inferred":24,"fields":[{"offset":0,"type":"int32","name":"state"},{"offset":4,"type":"unknown","name":"unknown_or_padding"},{"offset":8,"type":"int64","name":"analysisEndTime"},{"offset":16,"type":"int64","name":"analysisLength"}]}
+{"type":"structure","name":"UpgradeAnalysisArea","size_bytes_inferred":32}
+{"type":"structure","name":"CarAnalysisRecord","size_bytes_inferred":40}
+{"type":"subsystem","name":"RaceTeamManager","objectives":["laps completed","distance travelled","cars overtaken","fastest time","highest speed","events won","events completed","cars lapped"],"cache_fields":["m_nOfflineWarningDismissedGoalId","m_nCachedPersonalScore","m_nCachedScoreGoalId"]}
+{"type":"library","name":"Skia","description":"Biblioteca gráfica 2D integrada; no demuestra que todo el renderizado 3D utilice Skia."}
+{"type":"symbol","address":"0x017eee3c","proposed":"SkCanvas_drawRect"}
+{"type":"symbol","address":"0x017ef7b8","proposed":"SkCanvas_drawOval"}
+{"type":"symbol","address":"0x017f5aec","proposed":"SkCanvas_drawText"}
+{"type":"symbol","address":"0x017f61d0","proposed":"SkCanvas_drawTextBlob"}
+{"type":"symbol","address":"0x017f6318","proposed":"SkCanvas_drawVertices"}
+{"type":"symbol","address":"0x017f7d98","proposed":"SkCanvas_drawLine"}
+{"type":"symbol","address":"0x017f8040","proposed":"SkCanvas_drawCircle"}
+{"type":"symbol","address":"0x017f8508","proposed":"SkCanvas_drawArc"}
+{"type":"symbol","address":"0x017f8848","proposed":"SkCanvas_drawPicture"}
+{"type":"symbol","address":"0x0180bc48","proposed":"SkData_AllocateAndCopy"}
+{"type":"symbol","address":"0x0182044c","proposed":"SkGeometry_FindUnitQuadraticRoots"}
+{"type":"symbol","address":"0x0185072c","proposed":"SkPaint_DumpHtmlProperties"}
+{"type":"symbol","address":"0x0185824c","proposed":"SkPath_DumpCommands"}
+{"type":"symbol","address":"0x018700f8","proposed":"SkRegion_OpRect"}
+{"type":"symbol","address":"0x01874d40","proposed":"SkReadBuffer_ReadBitmap"}
+{"type":"symbol","address":"0x0187fe30","proposed":"SkRegion_ReadFromMemory"}
+{"type":"symbol","address":"0x01892b10","proposed":"SkString_FormatHex32"}
+{"type":"library","name":"OpenSSL","version":"3.3.0","release_date":"2024-04-09","embedded_build_date":"2024-05-23","version_function":"0x01c3b54c","candidate_symbols":1316}
+{"type":"library","name":"libcurl"}
+{"type":"library","name":"Expat"}
+{"type":"library","name":"libpng"}
+{"type":"library","name":"SQLite"}
+{"type":"library","name":"FMOD","filename":"libfmodex.so"}
+{"type":"library","name":"Nimble","filename":"libNimble.so"}
+{"type":"library","name":"C++ standard library","filename":"libc++_shared.so"}
+{"type":"symbol","address":"0x01dd1440","proposed":"CC_AssetManager_LoadCacheList"}
+{"type":"symbol","address":"0x01dd3a54","proposed":"CC_AssetManager_LoadAssetList"}
+{"type":"symbol","address":"0x01dd53ac","proposed":"CC_AssetManager_SyncAndClose"}
+{"type":"symbol","address":"0x01dd5770","proposed":"CC_AssetManager_StartListDownload"}
+{"type":"symbol","address":"0x01dd64b4","proposed":"CC_AssetManager_SaveCacheList"}
+{"type":"symbol","address":"0x01dd8820","proposed":"CC_AssetManager_AssetDownloadError"}
+{"type":"symbol","address":"0x01dd99c4","proposed":"CC_AssetManager_PartialsToSingleDownload"}
+{"type":"symbol","address":"0x01ddc7ac","proposed":"CC_AssetManager_ProcessAssetServerFile"}
+{"type":"symbol","address":"0x01ddd760","proposed":"CC_AssetManager_FinaliseDownloadedAssetFile"}
+{"type":"symbol","address":"0x01dddea4","proposed":"CC_AssetManager_HttpPost_Destroy"}
+{"type":"symbol","address":"0x01d70200","proposed":"CC_FileManager_Construct"}
+{"type":"symbol","address":"0x01d724a8","proposed":"CC_FileManager_CreateDir"}
+{"type":"symbol","address":"0x01d73184","proposed":"CC_FileManager_CloseFile"}
+{"type":"symbol","address":"0x01d739c0","proposed":"CC_FileManager_WriteData"}
+{"type":"symbol","address":"0x01d64cd8","proposed":"AndroidAssetManagerService_ProcessDownloads"}
+{"type":"symbol","address":"0x01dbd66c","proposed":"CC_BinaryBlob_BoxData"}
+{"type":"symbol","address":"0x01dbd8f0","proposed":"CC_BinaryBlob_UnboxData"}
+{"type":"symbol","address":"0x01dbe028","proposed":"CC_Cloudcell_Construct"}
+{"type":"symbol","address":"0x01e32484","proposed":"NimbleCppTrackingDbManager_open"}
+{"type":"symbol","address":"0x01e3bd78","proposed":"NimbleCppTrackingDbManager_createTables"}
+{"type":"symbol","address":"0x01e3c074","proposed":"NimbleCppTrackingDbManager_getStatement"}
+{"type":"finding","description":"FinaliseDownloadedAssetFile reconoce la cabecera FMASZ1. El formato exacto necesita archivos de muestra."}
+{"type":"database","name":"Nimble tracker","purpose":"Telemetry","tables":["session","context","event"],"relationships":["session -> context","context -> event"],"cascade_delete":true}
+{"type":"limitation","description":"No está demostrado que el progreso del jugador se almacene en la base SQLite de telemetría."}
+{"type":"apk","filename":"rr3-b62.apk","files":1760,"minimum_android_api":26,"target_android_api":36,"architectures":["armeabi-v7a","arm64-v8a"]}
+{"type":"apk_resource","path":"res/raw/res.zip","files":1516,"manifests":1236,"catalog_paths":114307}
+{"type":"inventory","source":"APK manifests","vehicles":42866,"tracks":36029,"gui_assets":28101,"interfaces":2383,"sponsorship":2254,"audio":1735,"others":939}
+{"type":"inventory","source":"menus.zip","xml_files":2291,"parsed":2129,"nonstandard_xml":162}
+{"type":"inventory","source":"JNI exports","matched_ghidra_functions":124}
+{"type":"inventory","source":"userdata.zip","files":549,"version_control":false}
+{"type":"gui","name":"DebugRaceSelectScreen.xml","controls":["BTN_PLAY","SCROLL_TRACK","SCROLL_MODE","SLIDER_LAPS","SLIDER_OPPONENTS"],"related_files":["rr3_15b0000.c","rr3_eb0000.c"],"registration_function":"FUN_015a6158","commercial_access_confirmed":false}
+{"type":"cache_format","filename":"asset_list_base.txtCache.txt","magic":"0xA4F6F39D","version":4,"header_bytes":8,"context_value":7469,"record_layout":"path TAB hash LF","records":37293,"slash_prefixed_paths":37292}
+{"type":"cache_format","description":"El valor 7469 no es el número de archivos. Su significado exacto está pendiente."}
+{"type":"inventory","source":"asset_list_updates.txt","records":790}
+{"type":"inventory","source":"first depot batch","files_received":2519,"matched_cache_records":2347,"event_files":313}
+{"type":"inventory","source":"WinDirStat","root":"com.ea.games.r3_row","files":47438,"directories":6675,"logical_bytes":13071227011}
+{"type":"inventory","path":"files/.depot","files":45863,"directories":6619,"logical_bytes":13035260597}
+{"type":"inventory","path":"files/.depot/Tracks","files":18090,"logical_bytes":5900850842,"version_control":false}
+{"type":"inventory","path":"files/.depot/vehicles","files":16765,"logical_bytes":5007818384,"version_control":false}
+{"type":"inventory","path":"files/.depot/gui_assets","files":4668,"logical_bytes":1726137388,"version_control":false}
+{"type":"inventory","path":"files/.depot/gui","files":2388,"logical_bytes":25077829,"version_control":false}
+{"type":"inventory","path":"files/.depot/data","files":31,"logical_bytes":19975252,"version_control":false}
+{"type":"inventory","path":"files/.depot/gamemodes","files":360,"logical_bytes":4005447,"version_control":false}
+{"type":"inventory","path":"files/.depot/Shaders","files":625,"logical_bytes":3359550,"version_control":false}
+{"type":"inventory","path":"files/.depot/Tracks/data","files":181,"logical_bytes":479910,"version_control":false}
+{"type":"inventory","path":"files/.depot/audio","files":1752,"logical_bytes":218190496,"version_control":false}
+{"type":"inventory","path":"files/apk","files":1519,"logical_bytes":35135162}
+{"type":"inventory","path":"files/doc","files":52,"logical_bytes":821292,"private":true}
+{"type":"inventory","path":"files/mb","files":2,"logical_bytes":8192}
+{"type":"upload_batch","name":"general files","archives":1}
+{"type":"upload_batch","name":"depot","parts":[0,1,2]}
+{"type":"upload_batch","name":"gui_assets","rar_parts":[1]}
+{"type":"upload_batch","name":"gui_assets/2048x1536/ltd_timed_series","parts":[1,2]}
+{"type":"upload_batch","name":"Tracks","parts":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}
+{"type":"upload_batch","name":"vehicles","parts":[1,2,3,4,5,6,7,8,9,10]}
+{"type":"upload_status","archives":32,"zip":31,"rar":1,"all_parts_reported_received":true,"full_path_and_crc_verification":false}
+{"type":"user_constraint","description":"Los ZIP originales fueron eliminados del PC por falta de espacio. No solicitar nuevamente esos archivos sin necesidad justificada."}
+{"type":"track","name":"RRCE Stadium","id_from_path":219}
+{"type":"track","name":"Nordschleife","id_from_path":220}
+{"type":"track","name":"Nordschleife normal","ids_from_path":[221,222,223,224,225]}
+{"type":"track","name":"Nordschleife Autumn","id_from_path":226}
+{"type":"track","name":"Nordschleife Winter","id_from_path":227}
+{"type":"track","name":"Nordschleife Snow","id_from_path":228}
+{"type":"track","name":"Nordschleife BTG","id_from_path":229}
+{"type":"track","name":"Nordschleife Modern Full","id_from_path":230}
+{"type":"track","name":"Nordschleife Modern BTG","id_from_path":231}
+{"type":"finding","description":"Los identificadores de las variantes RRCE se infieren de los nombres de subdirectorios y descriptores, no de una lectura binaria confirmada."}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-219.bin.nct","bytes":2586}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-220.bin.nct","bytes":2563}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-221.bin.nct","bytes":2575}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-222.bin.nct","bytes":2590}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-223.bin.nct","bytes":2608}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-224.bin.nct","bytes":2608}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-225.bin.nct","bytes":2593}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-226.bin.nct","bytes":2597}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-227.bin.nct","bytes":2576}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-228.bin.nct","bytes":2572}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-229.bin.nct","bytes":2577}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-230.bin.nct","bytes":2594}
+{"type":"track_descriptor","path":"Tracks/data/custom-track-231.bin.nct","bytes":2592}
+{"type":"track_comparison","filename":"richmond.m3g","original_bytes":17391722,"nordschleife_snow_bytes":252497547}
+{"type":"track_comparison","filename":"richmond.fmc","original_bytes":157380,"nordschleife_snow_bytes":7817976}
+{"type":"track_comparison","filename":"richmond.spline","original_bytes":9324,"nordschleife_snow_bytes":324886}
+{"type":"track_comparison","filename":"richmond.rr_ai","original_bytes":186673,"nordschleife_snow_bytes":186673}
+{"type":"track_comparison","filename":"richmond_minimap.m3g","original_bytes":12672,"nordschleife_snow_bytes":583472}
+{"type":"track_comparison","filename":"richmond_variation.m3g","original_bytes":94,"nordschleife_snow_bytes":94}
+{"type":"hypothesis","description":"RRCE utiliza Richmond como plantilla para los circuitos personalizados.","confidence":"high","binary_validation":"pending"}
+{"type":"limitation","description":"El mismo tamaño de dos archivos no confirma que tengan contenido idéntico."}
+{"type":"finding","description":"Existen 39 archivos EVT personalizados: tres variantes para cada identificador RRCE 219-231."}
+{"type":"finding","description":"Los eventos personalizados siguen el patrón richmond-rrce<ID>.evt, richmond-rrce<ID>_mp.evt y richmond-rrce<ID>_speedsnap.evt."}
+{"type":"symbol_candidate","address":"0x0100b660","proposed":"StandardRaceIntro_Initialize"}
+{"type":"symbol_candidate","address":"0x0100beb4","proposed":"StandardRaceIntro_SetupGridAnimation"}
+{"type":"symbol_candidate","address":"0x0100c2e8","proposed":"StandardRaceIntro_FindHookTransform"}
+{"type":"symbol_candidate","address":"0x00d74fb8","description":"Cargador relacionado con events.dat.nct"}
+{"type":"user_message_summary","description":"El usuario desea excluir del repositorio los recursos originales descargados y utilizar los archivos pesados solamente como referencia."}
+{"type":"decision","description":"Utilizar C++20 para reconstrucción semántica, CMake para compilación multiplataforma y Python para herramientas."}
+{"type":"decision","description":"Mantener todos los recursos originales descargados fuera de Git, independientemente del tamaño."}
+{"type":"decision","description":"Mantener datos personales, partidas guardadas, bibliotecas originales y APK fuera de Git."}
+{"type":"decision","description":"Versionar código propio, documentación, inventarios no sensibles, esquemas, herramientas y pruebas sintéticas."}
+{"type":"decision","description":"No declarar una licencia MIT global sobre material propietario. Considerar licencias independientes para herramientas propias."}
+{"type":"decision","description":"Conservar los volcados originales de Ghidra localmente y versionar los símbolos y reconstrucciones autorizadas."}
+{"type":"decision","description":"No subir automáticamente ningún archivo a GitHub."}
+{"type":"repository","name":"RR3-Reconstruction","initial_version":"0.1.0","branch":"main","status":"scaffold proposed; not created remotely"}
+{"type":"repository_directory","path":"src/core","purpose":"Reader, Writer, Hash, Memory"}
+{"type":"repository_directory","path":"src/resources","purpose":"AssetManager, ResourceManager, FileManager"}
+{"type":"repository_directory","path":"src/tracks","purpose":"TrackManager, TrackDesc, TrackCollision, TrackSpline"}
+{"type":"repository_directory","path":"src/vehicles","purpose":"CarManager, CarDesc, upgrades"}
+{"type":"repository_directory","path":"src/physics","purpose":"Physics and collision systems"}
+{"type":"repository_directory","path":"src/race","purpose":"RaceManager, modes and events"}
+{"type":"repository_directory","path":"src/gui","purpose":"ScreenManager, menus, HUD"}
+{"type":"repository_directory","path":"src/metagame","purpose":"Career, objectives and progression"}
+{"type":"repository_directory","path":"src/platform","purpose":"Platform abstraction"}
+{"type":"repository_directory","path":"include/rr3","purpose":"Public headers and recovered types"}
+{"type":"repository_directory","path":"reverse_engineering/symbols","purpose":"Address and semantic name mappings"}
+{"type":"repository_directory","path":"reverse_engineering/structures","purpose":"Recovered object layouts"}
+{"type":"repository_directory","path":"reverse_engineering/signatures","purpose":"Function signatures"}
+{"type":"repository_directory","path":"reverse_engineering/ghidra_scripts","purpose":"Repeatable Ghidra tooling"}
+{"type":"repository_directory","path":"reverse_engineering/analysis","purpose":"Evidence and research"}
+{"type":"repository_directory","path":"docs/architecture","purpose":"Engine architecture"}
+{"type":"repository_directory","path":"docs/formats","purpose":"File format specifications"}
+{"type":"repository_directory","path":"docs/subsystems","purpose":"Subsystem documentation"}
+{"type":"repository_directory","path":"docs/decisions","purpose":"Architecture decision records"}
+{"type":"repository_directory","path":"tools/inventory","purpose":"Inventory utilities"}
+{"type":"repository_directory","path":"tools/parsers","purpose":"Binary and XML parsers"}
+{"type":"repository_directory","path":"tools/converters","purpose":"Format converters"}
+{"type":"repository_directory","path":"tests/unit","purpose":"Unit tests"}
+{"type":"repository_directory","path":"tests/integration","purpose":"Integration tests"}
+{"type":"repository_directory","path":"tests/fixtures","purpose":"Synthetic test data"}
+{"type":"repository_directory","path":"resources/gui","purpose":"Original or authorized reconstructed interfaces only"}
+{"type":"repository_directory","path":"resources/schemas","purpose":"Recovered schemas"}
+{"type":"repository_directory","path":"resources/config","purpose":"Own configuration files"}
+{"type":"repository_directory","path":"manifests/assets","purpose":"Resource metadata"}
+{"type":"repository_directory","path":"manifests/dependencies","purpose":"Dependency graphs"}
+{"type":"repository_directory","path":"patches","purpose":"Reproducible authorized modifications"}
+{"type":"repository_directory","path":"reference","purpose":"All original materials","git_ignored":true}
+{"type":"repository_directory","path":"build","purpose":"Build output","git_ignored":true}
+{"type":"repository_files","files":["README.md","AGENTS.md","ROADMAP.md","CONTRIBUTING.md","CHANGELOG.md","CMakeLists.txt","CMakePresets.json",".gitignore",".gitattributes",".editorconfig"]}
+{"type":"implementation","name":"rr3::core::Reader","status":"draft","language":"C++20","methods":["position","remaining","readBytes","readU8","readU32","readString"],"dependencies":["std::span","std::byte","std::string"],"tests_executed":false}
+{"type":"implementation_decision","description":"Reader independiente lanza excepciones ante desbordamientos y restaura el cursor si falla una lectura de cadena. Es una herramienta segura, no un reemplazo binariamente compatible."}
+{"type":"test","name":"ReaderLittleEndianU32","input_hex":"78563412","expected":"0x12345678","executed":false}
+{"type":"test","name":"ReaderLengthPrefixedString","input_hex":"03000000525233","expected":"RR3","executed":false}
+{"type":"test","name":"ReaderTruncatedString","input_hex":"0500000041","expected":"out_of_range and cursor restored","executed":false}
+{"type":"symbol_status","values":["UNKNOWN","IDENTIFIED","RENAMED","TYPED","RECONSTRUCTED","COMPILED","TESTED","VERIFIED"]}
+{"type":"agent_rule","description":"Toda reconstrucción debe conservar dirección original, nombre Ghidra, nombre propuesto, evidencia, confianza y estado de validación."}
+{"type":"agent_rule","description":"No inventar campos de clases ni firmas de funciones."}
+{"type":"agent_rule","description":"No considerar un módulo verificado sin pruebas correspondientes."}
+{"type":"agent_rule","description":"Mantener las dependencias de terceros separadas del motor."}
+{"type":"agent_rule","description":"No modificar directamente el directorio de referencia."}
+{"type":"agent_rule","description":"Trabajar incrementalmente y registrar los descubrimientos."}
+{"type":"command","shell":"PowerShell","command":"git init -b main","status":"proposed"}
+{"type":"command","shell":"PowerShell","command":"cmake --preset dev","status":"proposed"}
+{"type":"command","shell":"PowerShell","command":"cmake --build --preset dev","status":"proposed"}
+{"type":"command","shell":"PowerShell","command":"ctest --preset dev","status":"proposed"}
+{"type":"command","shell":"PowerShell","command":"git diff --cached --stat","status":"proposed"}
+{"type":"command","shell":"PowerShell","command":"git commit -m \"feat: initialize RR3 reconstruction project\"","status":"proposed"}
+{"type":"command","shell":"PowerShell","command":"$env:RR3_DATA_DIR = \"C:\\Games\\RealRacing3PC\\data\\com.ea.games.r3_row\\files\"","status":"proposed"}
+{"type":"command","shell":"Bash","command":"readelf -SW libRealRacing3.so","purpose":"Inspect ELF sections","status":"previously executed"}
+{"type":"command","shell":"Bash","command":"file libRealRacing3.so","purpose":"Identify architecture and binary format","status":"previously executed"}
+{"type":"roadmap","priority":1,"task":"Construir repositorio inicial y validar compilación del lector binario"}
+{"type":"roadmap","priority":2,"task":"Importar los 151 símbolos acumulados desde rr3_analysis_v3.zip"}
+{"type":"roadmap","priority":3,"task":"Extraer y validar los 125 nombres de propiedades TrackDesc"}
+{"type":"roadmap","priority":4,"task":"Recuperar RTTI, vtables y jerarquías de clases"}
+{"type":"roadmap","priority":5,"task":"Reconstruir el sistema de carga de recursos y formato NCT"}
+{"type":"roadmap","priority":6,"task":"Analizar descriptores originales y personalizados de pistas"}
+{"type":"roadmap","priority":7,"task":"Documentar los formatos M3G, FMC, spline y RR_AI"}
+{"type":"roadmap","priority":8,"task":"Relacionar interfaces XML con controladores C++"}
+{"type":"roadmap","priority":9,"task":"Reconstruir sistemas de vehículos, física y conducción IA"}
+{"type":"roadmap","priority":10,"task":"Integrar componentes independientes mediante pruebas"}
+{"type":"blocker","error":"ClientError","description":"Los entornos Python y container no pudieron inicializarse después de los envíos masivos de archivos. La causa exacta no está confirmada."}
+{"type":"blocker","description":"No se pudo crear un ZIP consolidado ni verificar integralmente los archivos de recursos."}
+{"type":"handoff","description":"Continuar preferentemente desde rr3_analysis_v3.zip, rr3_resource_inventory.zip y rr3_depot_inventory_v1.zip, conservando el JSON de WinDirStat como inventario maestro."}
+{"type":"handoff","description":"No repetir el análisis desde cero. Consultar los diccionarios de símbolos y verificar cada reconstrucción contra su evidencia."}
+{"type":"export_limitation","description":"Este JSONL contiene un traspaso técnico ampliado basado en el contexto disponible. No constituye una transcripción íntegra literal de todos los mensajes, herramientas ni razonamiento interno."}

@@ -1,0 +1,152 @@
+address	original	proposed	confidence	file	line	evidence
+0xa91c8c	FUN_00a91c8c	ResolveNumericHandle	media	rr3_a90000.c	980	Resolves numeric value and refreshes handle; mutates input
+0xe34ea0	FUN_00e34ea0	HashCString32	alta	rr3_e30000.c	2723	32-bit arithmetic over characters and length
+0xe35494	FUN_00e35494	String_EndsWith	alta	rr3_e30000.c	3091	Compares suffix using string length and compare
+0x10a0168	FUN_010a0168	GetUpgradeLevelState	alta	rr3_10a0000.c	3	Bounds check; records of 24 bytes
+0x10a0400	FUN_010a0400	SerializeCarAnalysisData	alta	rr3_10a0000.c	73	Named fields and legacy migration
+0x10a0cf0	FUN_010a0cf0	SerializeUpgradeAreaVector	alta	rr3_10a0000.c	456	m_eAreaType and m_veLevelData
+0x10a1118	FUN_010a1118	AppendUpgradeArea	alta	rr3_10a0000.c	629	Appends area with initialized level vector
+0x10a133c	FUN_010a133c	ClearCarAnalysisVector	media	rr3_10a0000.c	747	Destroys nested vectors and resets end
+0x10a1774	FUN_010a1774	EraseCarAnalysisEntry	media	rr3_10a0000.c	1006	Shifts 40-byte entries and destroys tail
+0x10a8ff4	FUN_010a8ff4	LoadRaceTeamTrackRules	alta	rr3_10a0000.c	7030	Track lookup and ten flags
+0x10aa814	FUN_010aa814	SerializeRaceTeamCachedScore	alta	rr3_10a0000.c	8078	Named cached score fields
+0x10abd8c	FUN_010abd8c	ValidateRaceTeamTrackRequirements	alta	rr3_10a0000.c	9009	Diagnostic and score type validation
+0x10c64b8	FUN_010c64b8	GetOrInsertNumericHandleMapEntry	media	rr3_10c0000.c	3916	Tree lookup/insertion by resolved numeric handle, track rules are one use
+0x119f730	FUN_0119f730	LogDiagnostic	alta	rr3_1190000.c	10726	Formats diagnostic with severity and source path
+0x11b07f4	FUN_011b07f4	InitializeTrackCatalog	alta	rr3_11b0000.c	282	Enumerates resource folder, suffix .bin.nct; loads each descriptor
+0x13c0eec	FUN_013c0eec	Resource_ListDirectory	alta	rr3_13c0000.c	693	Resource folder diagnostic; outputs string vectors
+0x14756b8	FUN_014756b8	Reader_Initialize	alta	rr3_1470000.c	3453	Stores size, zero cursor, buffer pointer
+0x14756d4	FUN_014756d4	Reader_HasRemaining	alta	rr3_1470000.c	3486	cursor < size
+0x14756e4	FUN_014756e4	Reader_Advance	alta	rr3_1470000.c	3495	Adds delta to cursor
+0x14756f4	FUN_014756f4	Reader_ReadNullTerminatedView	alta	rr3_1470000.c	3505	strlen at cursor and advances by length+1
+0x14757b8	FUN_014757b8	Reader_ReadAllocatedCString	alta	rr3_1470000.c	3548	Reads 32-bit length, allocates and null terminates; Reader.cpp:71
+0x147590c	FUN_0147590c	Reader_ReadStringInto	alta	rr3_1470000.c	3608	Moves string result into existing destination
+0x1475978	FUN_01475978	Reader_ReadString	alta	rr3_1470000.c	3636	Reader.cpp:100,105; 32-bit length and max 2048
+0x1475a80	FUN_01475a80	Reader_ReadBufferView	alta	rr3_1470000.c	3677	Returns pointer at cursor and advances
+0x1475b70	FUN_01475b70	Reader_ReadBytes	alta	rr3_1470000.c	3740	Reader.cpp:157; memcpy and cursor increment
+0x1475be8	FUN_01475be8	Reader_ReadBool	alta	rr3_1470000.c	3761	Reader.cpp:169; reads byte and validates boolean
+0x1519c88	FUN_01519c88	TrackDesc_Initialize	alta	rr3_1510000.c	5765	Constructor-like initialization before load
+0x1519f2c	FUN_01519f2c	TrackDesc_Destroy	alta	rr3_1510000.c	5938	Called before delete and cleans fields
+0x151b1e0	FUN_0151b1e0	TrackDesc_Load	alta	rr3_1510000.c	7166	Explicit TrackDesc::load diagnostic; hashed field dispatch
+0x1522398	FUN_01522398	TrackManager_CreateGlobal	alta	rr3_1520000.c	1581	Allocates 0x80 and stores it through PTR_DAT_0206d648
+0x1522478	FUN_01522478	TrackManager_DestroyGlobal	alta	rr3_1520000.c	1648	Destroys global object and clears pointer
+0x15224b4	FUN_015224b4	TrackManager_Initialize	alta	rr3_1520000.c	1667	Same initialization as global creation
+0x1522580	FUN_01522580	TrackManager_Destroy	alta	rr3_1520000.c	1731	Destroys descriptors and vectors
+0x152268c	FUN_0152268c	TrackManager_LoadAndRegisterTrack	alta	rr3_1520000.c	1802	Allocates 0x528 descriptor, loads it and rejects duplicate numeric IDs
+0x15229c0	FUN_015229c0	TrackManager_LoadCollisionHashes	alta	rr3_1520000.c	1986	TrackManager.cpp:134,140,147; reads version, count and ID/string records
+0x1522ca8	FUN_01522ca8	TrackManager_ClearCollisionHashes	alta	rr3_1520000.c	2123	Clears vector at +0x68 used by hash loader
+0x1522d00	FUN_01522d00	TrackManager_SelectById	alta	rr3_1520000.c	2145	Finds numeric ID and assigns +0x00; -1 clears
+0x1522da4	FUN_01522da4	TrackManager_FindById	alta	rr3_1520000.c	2184	Searches descriptors by numeric ID at +0x30
+0x1522e28	FUN_01522e28	TrackManager_SelectByDerivedName	media	rr3_1520000.c	2214	Calls name lookup and updates +0x00
+0x1522e60	FUN_01522e60	TrackManager_FindByDerivedName	media	rr3_1520000.c	2229	Compares generated names with two boolean parameters
+0x1522f94	FUN_01522f94	TrackManager_SelectByName	alta	rr3_1520000.c	2296	Compares string +0x48 then assigns +0x00
+0x152305c	FUN_0152305c	TrackManager_FindByName	alta	rr3_1520000.c	2351	Exact string comparison at descriptor +0x48; returns pointer or zero
+0x152311c	FUN_0152311c	TrackManager_SelectSecondaryById	media	rr3_1520000.c	2401	Compares IDs, writes pointer +0x08
+0x1523298	FUN_01523298	TrackManager_GetByIndexUnchecked	alta	rr3_1520000.c	2492	Direct pointer array indexing, no bound check
+0x15232a4	FUN_015232a4	TrackManager_CheckCollisionHash	alta	rr3_1520000.c	2501	Compares expected string for track ID; hash vector +0x68
+0x15233a4	FUN_015233a4	TrackDesc_HasLeMansPrefix	media	rr3_1520000.c	2572	Generated name compared with lemans; decompiler lost return type
+0x152343c	FUN_0152343c	TrackManager_UpdateClosestLightList	alta	rr3_1520000.c	2603	TrackManager.cpp:493; compares spline track, gets ai_spline
+0x17eacf8	FUN_017eacf8	SkRasterClip_OpRect	alta	rr3_17e0000.c	8610	SkRasterClip.cpp; maps rectangle and selects binary region or antialiased clipping
+0x17ec148	FUN_017ec148	SkRasterClip_OpPath	media	rr3_17e0000.c	9879	SkRasterClip.cpp; constructs and transforms path before updating clipping region
+0x17ed3c8	FUN_017ed3c8	SkCanvas_drawDRRect	alta	rr3_17e0000.c	10765	Explicit trace: SkCanvas::drawDRRect()
+0x17ee868	FUN_017ee868	SkCanvas_drawPoints	alta	rr3_17e0000.c	11577	Explicit trace: SkCanvas::drawPoints()
+0x17eee3c	FUN_017eee3c	SkCanvas_drawRect	alta	rr3_17e0000.c	11883	Explicit trace: SkCanvas::drawRect()
+0x17ef7b8	FUN_017ef7b8	SkCanvas_drawOval	alta	rr3_17e0000.c	12422	Explicit trace: SkCanvas::drawOval()
+0x17f2c7c	FUN_017f2c7c	SkCanvas_drawImageNine	alta	rr3_17f0000.c	414	Explicit trace: SkCanvas::drawImageNine()
+0x17f3158	FUN_017f3158	SkCanvas_drawBitmapNine	alta	rr3_17f0000.c	676	Explicit trace: SkCanvas::drawBitmapNine()
+0x17f5aec	FUN_017f5aec	SkCanvas_drawText	alta	rr3_17f0000.c	1651	Explicit trace: SkCanvas::drawText()
+0x17f5c50	FUN_017f5c50	SkCanvas_drawPosText	alta	rr3_17f0000.c	1698	Explicit trace: SkCanvas::drawPosText()
+0x17f5da4	FUN_017f5da4	SkCanvas_drawPosTextH	alta	rr3_17f0000.c	1746	Explicit trace: SkCanvas::drawPosTextH()
+0x17f5f08	FUN_017f5f08	SkCanvas_drawTextOnPath	alta	rr3_17f0000.c	1794	Explicit trace: SkCanvas::drawTextOnPath()
+0x17f606c	FUN_017f606c	SkCanvas_drawTextRSXform	alta	rr3_17f0000.c	1842	Explicit trace: SkCanvas::drawTextRSXform()
+0x17f61d0	FUN_017f61d0	SkCanvas_drawTextBlob	alta	rr3_17f0000.c	1890	Explicit trace: SkCanvas::drawTextBlob()
+0x17f6318	FUN_017f6318	SkCanvas_drawVertices	alta	rr3_17f0000.c	1936	Explicit trace: SkCanvas::drawVertices()
+0x17f66a4	FUN_017f66a4	SkCanvas_drawPatch	alta	rr3_17f0000.c	2112	Explicit trace: SkCanvas::drawPatch()
+0x17f795c	FUN_017f795c	SkCanvas_drawColor	alta	rr3_17f0000.c	3126	Explicit trace: SkCanvas::drawColor()
+0x17f7d98	FUN_017f7d98	SkCanvas_drawLine	alta	rr3_17f0000.c	3201	Explicit trace: SkCanvas::drawLine()
+0x17f8040	FUN_017f8040	SkCanvas_drawCircle	alta	rr3_17f0000.c	3252	Explicit trace: SkCanvas::drawCircle()
+0x17f8508	FUN_017f8508	SkCanvas_drawArc	alta	rr3_17f0000.c	3446	Explicit trace: SkCanvas::drawArc()
+0x17f8848	FUN_017f8848	SkCanvas_drawPicture	alta	rr3_17f0000.c	3500	Explicit trace: SkCanvas::drawPicture()
+0x180bc48	FUN_0180bc48	SkData_AllocateAndCopy	alta	rr3_1800000.c	8480	SkData.cpp; allocates 0x28+size, copies bytes when non-null, returns shared empty data for zero size
+0x182044c	FUN_0182044c	SkGeometry_FindUnitQuadraticRoots	alta	rr3_1820000.c	3	Discriminant b*b-4*a*c; stable q formula; filters strictly 0<t<1, sorts and deduplicates roots
+0x185072c	FUN_0185072c	SkPaint_DumpHtmlProperties	alta	rr3_1850000.c	154	Outputs HTML SkPaint, TextSize, TextScaleX, Hinting and other properties
+0x185824c	FUN_0185824c	SkPath_DumpCommands	alta	rr3_1850000.c	5578	Formats path.moveTo, lineTo, quadTo, conicTo, cubicTo and UNKNOWN VERB
+0x1858c38	FUN_01858c38	SkPath_UpdateContourDirection	media	rr3_1850000.c	6080	SkPath.cpp line 0x95f; computes direction and updates cached direction flags
+0x1858cf8	FUN_01858cf8	SkPath_UpdateDirectionWithPoint	media	rr3_1850000.c	6124	SkPath.cpp; accumulates changes in direction from successive points and updates flags
+0x185ace8	FUN_0185ace8	SkPathMeasure_EvaluateSegment	media	rr3_1850000.c	6238	SkPathMeasure.cpp; branches by curve type and interpolates segment using two scalar parameters
+0x18700f8	FUN_018700f8	SkRegion_OpRect	alta	rr3_1870000.c	3	Rect intersection fast path for operation 1; otherwise delegates region operation
+0x1874d40	FUN_01874d40	SkReadBuffer_ReadBitmap	alta	rr3_1870000.c	2960	Reads serialized bitmap, logs decode failures and unsupported bitmap heap
+0x187e474	FUN_0187e474	SkRegion_SetRuns	alta	rr3_1870000.c	4385	Normalizes run sentinels, allocates run data, updates bounds or empty region
+0x187e718	FUN_0187e718	SkRegion_EnsureUniqueRunHead	alta	rr3_1870000.c	4568	Copies reference-counted run storage only when refcount >= 2, releases old reference
+0x187fe30	FUN_0187fe30	SkRegion_ReadFromMemory	alta	rr3_1870000.c	5579	Reads signed run count, rectangle, optional run data from size-limited buffer; returns bytes consumed
+0x1892b10	FUN_01892b10	SkString_FormatHex32	alta	rr3_1890000.c	1310	Uses uppercase hexadecimal digits, optional zero padding capped at 8 digits
+0x189999c	FUN_0189999c	SkTextBlob_ComputeRunBounds	media	rr3_1890000.c	5567	SkTextBlob.cpp; font metrics, positioning modes, glyph-related bounds calculation
+0x1a8b450	FUN_01a8b450	NimbleCppNetworkClientManager_addClient	alta	rr3_1a80000.c	8026	Entry trace: void EA::Nimble::Base::NimbleCppNetworkClientManager::addClient(nimstl::shared_ptr<NimbleCppNetworkClientImpl>)
+0x1a8cea8	FUN_01a8cea8	NimbleCppNetworkClientManager_removeClient	alta	rr3_1a80000.c	8618	Entry trace: void EA::Nimble::Base::NimbleCppNetworkClientManager::removeClient(nimstl::shared_ptr<NimbleCppNetworkClientImpl>)
+0x1a8ee84	FUN_01a8ee84	NimbleCppNetworkClientManager_startWorkThread	alta	rr3_1a80000.c	8939	Entry trace: void EA::Nimble::Base::NimbleCppNetworkClientManager::startWorkThread()
+0x1a90844	FUN_01a90844	NimbleCppSocketClientImpl_closePipe	alta	rr3_1a90000.c	295	Entry trace: void EA::Nimble::Base::NimbleCppSocketClientImpl::closePipe()
+0x1a90c48	FUN_01a90c48	NimbleCppSocketClientImpl_setupPipe	alta	rr3_1a90000.c	332	Entry trace: void EA::Nimble::Base::NimbleCppSocketClientImpl::setupPipe()
+0x1a90d94	FUN_01a90d94	NimbleCppSocketClientImpl_startWorkThread	alta	rr3_1a90000.c	377	Entry trace: void EA::Nimble::Base::NimbleCppSocketClientImpl::startWorkThread()
+0x1a91b70	FUN_01a91b70	NimbleCppSocketClientImpl_onError	alta	rr3_1a90000.c	437	Entry trace: void EA::Nimble::Base::NimbleCppSocketClientImpl::onError(CURLcode)
+0x1a91e38	FUN_01a91e38	NimbleCppSocketClientImpl_waitOnSocket	alta	rr3_1a90000.c	548	Entry trace: int EA::Nimble::Base::NimbleCppSocketClientImpl::waitOnSocket(curl_socket_t, int)
+0x1a92288	FUN_01a92288	NimbleCppSocketClientImpl_signalPipe	alta	rr3_1a90000.c	749	Entry trace: void EA::Nimble::Base::NimbleCppSocketClientImpl::signalPipe()
+0x1a92788	FUN_01a92788	NimbleCppAgeComplianceImpl_isCompliant	alta	rr3_1a90000.c	991	Entry trace: static bool EA::Nimble::Base::NimbleCppAgeComplianceImpl::isCompliant(const time_t, unsigned int)
+0x1a92ea8	FUN_01a92ea8	NimbleCppAgeComplianceImpl_loadRequirementsFromPersistence	alta	rr3_1a90000.c	1248	Entry trace: void EA::Nimble::Base::NimbleCppAgeComplianceImpl::loadRequirementsFromPersistence()
+0x1a93540	FUN_01a93540	NimbleCppAgeComplianceImpl_updateRequirements	alta	rr3_1a90000.c	1551	Entry trace: void EA::Nimble::Base::NimbleCppAgeComplianceImpl::updateRequirements(UpdateRequirementsCallback)
+0x1a948b8	FUN_01a948b8	NimbleCppAgeComplianceImpl_refreshRequirements	alta	rr3_1a90000.c	1969	Entry trace: void EA::Nimble::Base::NimbleCppAgeComplianceImpl::refreshRequirements(UpdateRequirementsCallback)
+0x1a956cc	FUN_01a956cc	NimbleCppAgeComplianceImpl_saveRequirementsToPersistence	alta	rr3_1a90000.c	2527	Entry trace: void EA::Nimble::Base::NimbleCppAgeComplianceImpl::saveRequirementsToPersistence()
+0x1a9bd48	FUN_01a9bd48	NimbleCppComponentManagerImpl_getComponentIdList	alta	rr3_1a90000.c	6793	Entry trace: void EA::Nimble::BaseInternal::NimbleCppComponentManagerImpl::getComponentIdList(const nimstl::string &, nimstl::vector<nimstl::string> &)
+0x1a9ca7c	FUN_01a9ca7c	NimbleCppApplicationConfigurationBridge_configValueExists	alta	rr3_1a90000.c	7415	Entry trace: static bool EA::Nimble::Base::NimbleCppApplicationConfigurationBridge::configValueExists(const nimstl::string &)
+0x1c3b54c	FUN_01c3b54c	OpenSSL_version	alta	rr3_1c30000.c	7433	Version switch returns OpenSSL 3.3.0, compiler, platform, build date and directories.
+0x1d64cd8	FUN_01d64cd8	AndroidAssetManagerService_ProcessDownloads	alta	rr3_1d60000.c	3462	Exact entry/exit log labels; download processing loop.
+0x1d70200	FUN_01d70200	CC_FileManager_Construct	alta	rr3_1d70000.c	20	Constructing FileManager and Filemanager constructed logs; seed and directory initialization.
+0x1d724a8	FUN_01d724a8	CC_FileManager_CreateDir	alta	rr3_1d70000.c	744	Exact diagnostic label and mkdir calls.
+0x1d73184	FUN_01d73184	CC_FileManager_CloseFile	alta	rr3_1d70000.c	845	Exact assertion name and invalid-handle diagnostic.
+0x1d739c0	FUN_01d739c0	CC_FileManager_WriteData	alta	rr3_1d70000.c	974	Exact assertion name and invalid-handle diagnostic.
+0x1dbd66c	FUN_01dbd66c	CC_BinaryBlob_BoxData	alta	rr3_1db0000.c	8324	Exact diagnostic names for compression failures.
+0x1dbd8f0	FUN_01dbd8f0	CC_BinaryBlob_UnboxData	alta	rr3_1db0000.c	8447	Exact assertion and decompression failure names.
+0x1dbe028	FUN_01dbe028	CC_Cloudcell_Construct	alta	rr3_1db0000.c	8958	Constructing / constructed log pair.
+0x1dd1440	FUN_01dd1440	CC_AssetManager_LoadCacheList	alta	rr3_1dd0000.c	580	Exact log, opens asset_list_base.txtCache.txt and reads entries.
+0x1dd3a54	FUN_01dd3a54	CC_AssetManager_LoadAssetList	alta	rr3_1dd0000.c	1466	Exact assertion and error names, opens manifest and parses entries.
+0x1dd53ac	FUN_01dd53ac	CC_AssetManager_SyncAndClose	alta	rr3_1dd0000.c	2540	Exact log and fflush, fsync, fclose.
+0x1dd5770	FUN_01dd5770	CC_AssetManager_StartListDownload	alta	rr3_1dd0000.c	2615	Exact assertion and download log names.
+0x1dd64b4	FUN_01dd64b4	CC_AssetManager_SaveCacheList	alta	rr3_1dd0000.c	3322	Exact log and manifest write operations.
+0x1dd8820	FUN_01dd8820	CC_AssetManager_AssetDownloadError	alta	rr3_1dd0000.c	3570	Exact download error diagnostic.
+0x1dd99c4	FUN_01dd99c4	CC_AssetManager_PartialsToSingleDownload	alta	rr3_1dd0000.c	4016	Exact diagnostic and partial file management.
+0x1ddc7ac	FUN_01ddc7ac	CC_AssetManager_ProcessAssetServerFile	alta	rr3_1dd0000.c	5209	Exact success diagnostic with asset name.
+0x1ddd760	FUN_01ddd760	CC_AssetManager_FinaliseDownloadedAssetFile	alta	rr3_1dd0000.c	5958	Exact assertion name, FMASZ1 comparison and decompression operations.
+0x1dddea4	FUN_01dddea4	CC_AssetManager_HttpPost_Destroy	alta	rr3_1dd0000.c	6145	Destructor diagnostic with open file check.
+0x1e2e614	FUN_01e2e614	NimbleCppAppLifeCycleEventLogger_parseLaunchMethod	alta	rr3_1e20000.c	8151	Entry trace: void EA::Nimble::Tracking::NimbleCppAppLifeCycleEventLogger::parseLaunchMethod(const nimstl::map<nimstl::string, nimstl::string> &)
+0x1e307c8	FUN_01e307c8	NimbleCppTrackerBase_schedulePostTimer	alta	rr3_1e30000.c	301	Entry trace: bool EA::Nimble::Tracking::NimbleCppTrackerBase::schedulePostTimer(std::chrono::seconds)
+0x1e30a80	FUN_01e30a80	NimbleCppTrackerBase_cancelPostTimer	alta	rr3_1e30000.c	409	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackerBase::cancelPostTimer()
+0x1e30bb8	FUN_01e30bb8	NimbleCppTrackerBase_canPost	alta	rr3_1e30000.c	454	Entry trace: bool EA::Nimble::Tracking::NimbleCppTrackerBase::canPost()
+0x1e30cfc	FUN_01e30cfc	NimbleCppTrackerBase_onSynergyStartupComplete	alta	rr3_1e30000.c	510	Entry trace: virtual void EA::Nimble::Tracking::NimbleCppTrackerBase::onSynergyStartupComplete(const nimstl::string &, const Json::Value &, const Base::NotificationListener &)
+0x1e30e80	FUN_01e30e80	NimbleCppTrackerBase_onNetworkStatusChange	alta	rr3_1e30000.c	576	Entry trace: virtual void EA::Nimble::Tracking::NimbleCppTrackerBase::onNetworkStatusChange(const nimstl::string &, const Json::Value &, const Base::NotificationListener &)
+0x1e314ec	FUN_01e314ec	NimbleCppTrackerBase_isPostTimerActive	alta	rr3_1e30000.c	611	Entry trace: bool EA::Nimble::Tracking::NimbleCppTrackerBase::isPostTimerActive()
+0x1e315ec	FUN_01e315ec	NimbleCppTrackerBase_generateGuid	alta	rr3_1e30000.c	648	Entry trace: nimstl::string EA::Nimble::Tracking::NimbleCppTrackerBase::generateGuid()
+0x1e31918	FUN_01e31918	NimbleCppTrackerBase_getDeviceHash	alta	rr3_1e30000.c	727	Entry trace: size_t EA::Nimble::Tracking::NimbleCppTrackerBase::getDeviceHash()
+0x1e32484	FUN_01e32484	NimbleCppTrackingDbManager_open	alta	rr3_1e30000.c	989	Entry trace: bool EA::Nimble::Tracking::NimbleCppTrackingDbManager::open()
+0x1e32dc4	FUN_01e32dc4	NimbleCppTrackerPin_setupNewSession	alta	rr3_1e30000.c	1225	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackerPin::setupNewSession()
+0x1e354a0	FUN_01e354a0	NimbleCppTrackerPin_setContextAttribute2	alta	rr3_1e30000.c	2713	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackerPin::setContextAttribute2(const nimstl::string &, const Json::Value &)
+0x1e35640	FUN_01e35640	NimbleCppTrackerPin_addSynergyAttributes	alta	rr3_1e30000.c	2766	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackerPin::addSynergyAttributes(Json::Value &, Json::Value &)
+0x1e35914	FUN_01e35914	NimbleCppTrackingDbManager_addSession	alta	rr3_1e30000.c	2859	Entry trace: int64_t EA::Nimble::Tracking::NimbleCppTrackingDbManager::addSession(const Json::Value &)
+0x1e35d60	FUN_01e35d60	NimbleCppTrackerPin_setupNewContext	alta	rr3_1e30000.c	3029	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackerPin::setupNewContext(const Json::Value &)
+0x1e35fd8	FUN_01e35fd8	NimbleCppTrackingDbManager_flushSession	alta	rr3_1e30000.c	3070	Entry trace: bool EA::Nimble::Tracking::NimbleCppTrackingDbManager::flushSession(int64_t)
+0x1e36384	FUN_01e36384	NimbleCppTrackingDbManager_addContext	alta	rr3_1e30000.c	3237	Entry trace: int64_t EA::Nimble::Tracking::NimbleCppTrackingDbManager::addContext(int64_t, const Json::Value &)
+0x1e3677c	FUN_01e3677c	NimbleCppTrackerPin_getGameSessionId	alta	rr3_1e30000.c	3352	Entry trace: nimstl::string EA::Nimble::Tracking::NimbleCppTrackerPin::getGameSessionId()
+0x1e36850	FUN_01e36850	NimbleCppTrackerPin_getQueuedEvents	alta	rr3_1e30000.c	3382	Entry trace: Json::Value EA::Nimble::Tracking::NimbleCppTrackerPin::getQueuedEvents()
+0x1e36a70	FUN_01e36a70	NimbleCppTrackingDbManager_getSessionList	alta	rr3_1e30000.c	3464	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackingDbManager::getSessionList(nimstl::vector<int64_t> &)
+0x1e36e14	FUN_01e36e14	NimbleCppTrackingDbManager_getContextList	alta	rr3_1e30000.c	3641	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackingDbManager::getContextList(int64_t, nimstl::vector<int64_t> &)
+0x1e371c8	FUN_01e371c8	NimbleCppTrackingDbManager_getContextAttributes	alta	rr3_1e30000.c	3820	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackingDbManager::getContextAttributes(int64_t, Json::Value &)
+0x1e37688	FUN_01e37688	NimbleCppTrackingDbManager_getEvents	alta	rr3_1e30000.c	4049	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackingDbManager::getEvents(int64_t, Json::Value &)
+0x1e37bc4	FUN_01e37bc4	NimbleCppTrackingDbManager_updateContextAttributes	alta	rr3_1e30000.c	4257	Entry trace: bool EA::Nimble::Tracking::NimbleCppTrackingDbManager::updateContextAttributes(int64_t, const Json::Value &)
+0x1e381ac	FUN_01e381ac	NimbleCppTrackerPin_validateEvent	alta	rr3_1e30000.c	4376	Entry trace: nimstl::string EA::Nimble::Tracking::NimbleCppTrackerPin::validateEvent(const Json::Value &, nimstl::string &)
+0x1e38dd0	FUN_01e38dd0	NimbleCppTrackingDbManager_addEvent	alta	rr3_1e30000.c	4837	Entry trace: int64_t EA::Nimble::Tracking::NimbleCppTrackingDbManager::addEvent(int64_t, const Json::Value &)
+0x1e39874	FUN_01e39874	NimbleCppTrackingDbManager_getSessionHeaders	alta	rr3_1e30000.c	4996	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackingDbManager::getSessionHeaders(int64_t, Json::Value &)
+0x1e3af48	FUN_01e3af48	NimbleCppTrackerPin_setupPlatformSessionHeaders	alta	rr3_1e30000.c	6345	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackerPin::setupPlatformSessionHeaders(Json::Value &)
+0x1e3bd78	FUN_01e3bd78	NimbleCppTrackingDbManager_createTables	alta	rr3_1e30000.c	6999	Entry trace: int EA::Nimble::Tracking::NimbleCppTrackingDbManager::createTables()
+0x1e3c074	FUN_01e3c074	NimbleCppTrackingDbManager_getStatement	alta	rr3_1e30000.c	7138	Entry trace: sqlite3_stmt *EA::Nimble::Tracking::NimbleCppTrackingDbManager::getStatement(StatementType, const char *)
+0x1e511f8	FUN_01e511f8	NimbleCppTrackingWrangler_saveConfig	alta	rr3_1e50000.c	26	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackingWrangler::saveConfig()
+0x1e514c4	FUN_01e514c4	NimbleCppTrackingWrangler_refreshTrackers	alta	rr3_1e50000.c	157	Entry trace: void EA::Nimble::Tracking::NimbleCppTrackingWrangler::refreshTrackers()
+0x1e52640	FUN_01e52640	NimbleCppTrackingWrangler_setEnable	alta	rr3_1e50000.c	662	Entry trace: virtual void EA::Nimble::Tracking::NimbleCppTrackingWrangler::setEnable(bool)
+0x1e56764	FUN_01e56764	NimbleCppTrackerBase_getPostInterval	alta	rr3_1e50000.c	1516	Entry trace: std::chrono::seconds EA::Nimble::Tracking::NimbleCppTrackerBase::getPostInterval()

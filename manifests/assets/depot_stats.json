@@ -1,0 +1,19 @@
+{
+  "depot_files": 2519,
+  "cache_entries": 37293,
+  "cache_present": 2347,
+  "cache_pending": 34946,
+  "apk_catalog": 114307,
+  "updates": 790,
+  "cache_in_apk": 37061,
+  "cache_in_apk_or_updates": 37292,
+  "depot_in_manifest": 2355,
+  "depot_size_match": 2340,
+  "tracks_apk": 167,
+  "tracks_cache": 167,
+  "tracks_received": 0,
+  "evt_files": 313,
+  "magic": "0xa4f6f39d",
+  "cache_format_version": 4,
+  "cache_context_value": "7469"
+}

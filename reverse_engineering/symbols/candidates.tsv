@@ -1,0 +1,11 @@
+address	proposed	kind	description
+0x013bc330		research_target	Apertura y carga de recursos
+0x00ca9d74		research_target	Enumeración de recursos subyacente
+0x0163ebb0		research_target	Posible búsqueda de vehículo
+0x00da4650		research_target	Información de mejoras de vehículos
+0x0109fd88		research_target	Serialización de niveles
+0x0126c140		research_target	Dependencia de validación de objetivos RaceTeam
+0x0100b660	StandardRaceIntro_Initialize	symbol_candidate	
+0x0100beb4	StandardRaceIntro_SetupGridAnimation	symbol_candidate	
+0x0100c2e8	StandardRaceIntro_FindHookTransform	symbol_candidate	
+0x00d74fb8		symbol_candidate	Cargador relacionado con events.dat.nct

@@ -1,0 +1,10 @@
+name	version	where	evidence
+Skia	unknown	libRealRacing3.so	SkCanvas_*/SkPath_*/SkRegion_* (reverse_engineering/analysis/batch_02_skia.md); no demuestra que el render 3D la use
+OpenSSL	3.3.0 (release 2024-04-09, build embebida 2024-05-23)	libRealRacing3.so	funcion de version 0x01c3b54c; 1316 candidatos en reverse_engineering/symbols/openssl_candidates.tsv
+libcurl	unknown	libRealRacing3.so	traspaso tecnico
+Expat	unknown	libRealRacing3.so	traspaso tecnico
+libpng	unknown	libRealRacing3.so	traspaso tecnico
+SQLite	unknown	libRealRacing3.so	base de telemetria Nimble
+FMOD Ex	unknown	libfmodex.so	biblioteca separada
+Nimble	unknown	libNimble.so	biblioteca separada (CppTrackingDbManager)
+C++ standard library	libc++	libc++_shared.so	biblioteca separada

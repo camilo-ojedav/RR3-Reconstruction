@@ -1,0 +1,131 @@
+{
+  "schema": "rr3-structures/1",
+  "status_note": "Layouts inferidos de pseudocodigo Ghidra (rr3_analysis_v3). Ninguno verificado en ejecucion.",
+  "structures": {
+    "TrackManager": {
+      "size_bytes": 128,
+      "source_file": "rr3_1520000.c",
+      "fields": [
+        {
+          "offset": "0x00",
+          "description": "Descriptor seleccionado"
+        },
+        {
+          "offset": "0x08",
+          "description": "Descriptor secundario seleccionado"
+        },
+        {
+          "offset": "0x10",
+          "description": "Inicio del vector de punteros a descriptores"
+        },
+        {
+          "offset": "0x18",
+          "description": "Final del vector"
+        },
+        {
+          "offset": "0x20",
+          "description": "Capacidad del vector"
+        },
+        {
+          "offset": "0x28",
+          "description": "Segundo vector de descriptores según flag TrackDesc+0x60"
+        },
+        {
+          "offset": "0x48",
+          "description": "Colección relacionada con luces cercanas"
+        },
+        {
+          "offset": "0x60",
+          "description": "Indicador de comprobación de hashes de colisión"
+        },
+        {
+          "offset": "0x68",
+          "description": "Vector de registros de hashes de 32 bytes"
+        }
+      ]
+    },
+    "TrackDesc": {
+      "size_bytes": 1320,
+      "source_file": "rr3_1510000.c",
+      "fields": [
+        {
+          "offset": "0x18",
+          "description": "Primera propiedad string, File_Name"
+        },
+        {
+          "offset": "0x30",
+          "description": "Handle numérico de circuito"
+        },
+        {
+          "offset": "0x48",
+          "description": "Nombre utilizado para búsqueda"
+        },
+        {
+          "offset": "0x60",
+          "description": "Flag booleano, semántica exacta pendiente"
+        },
+        {
+          "offset": "0x61",
+          "description": "Flag relacionado con comprobación de colisiones"
+        },
+        {
+          "offset": "0x64",
+          "description": "Campo entero sin identificar"
+        }
+      ]
+    },
+    "Reader": {
+      "size_bytes_inferred": 16,
+      "fields": [
+        {
+          "offset": "0x00",
+          "type_name": "uint32",
+          "description": "Tamaño del buffer"
+        },
+        {
+          "offset": "0x04",
+          "type_name": "uint32",
+          "description": "Cursor"
+        },
+        {
+          "offset": "0x08",
+          "type_name": "pointer",
+          "description": "Buffer de datos"
+        }
+      ]
+    },
+    "UpgradeAnalysisLevel": {
+      "size_bytes_inferred": 24,
+      "fields": [
+        {
+          "offset": 0,
+          "type": "int32",
+          "name": "state"
+        },
+        {
+          "offset": 4,
+          "type": "unknown",
+          "name": "unknown_or_padding"
+        },
+        {
+          "offset": 8,
+          "type": "int64",
+          "name": "analysisEndTime"
+        },
+        {
+          "offset": 16,
+          "type": "int64",
+          "name": "analysisLength"
+        }
+      ]
+    },
+    "UpgradeAnalysisArea": {
+      "size_bytes_inferred": 32,
+      "fields": []
+    },
+    "CarAnalysisRecord": {
+      "size_bytes_inferred": 40,
+      "fields": []
+    }
+  }
+}
