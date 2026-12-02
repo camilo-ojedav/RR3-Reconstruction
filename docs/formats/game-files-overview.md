@@ -12,7 +12,7 @@ Compilado de los volcados, inventarios y sesiones de trabajo. Cada afirmación i
 | `doc/` | **Privado**: partidas y perfil (`character.2.dat`, `player_profile.2.dat`, `loadout`, replays…) |
 | `mb/` | Puente multijugador (`.mbridge`) |
 
-Dataset de referencia: 47 438 archivos, 6 675 directorios, 13,07 GB (inventario WinDirStat, `reference/files/inventories/`).
+Dataset de referencia: 47 438 archivos, 6 675 directorios, 13,07 GB (inventario WinDirStat, `reference/inventories/`).
 
 ## Formatos
 | Extensión | Qué es | Origen |

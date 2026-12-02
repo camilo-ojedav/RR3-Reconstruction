@@ -1,6 +1,6 @@
 # AGENTS.md — reglas para agentes y colaboradores
 
-Estas reglas vienen del traspaso técnico original (`docs/history/chatgpt_handoff.jsonl`, registros `agent_rule` y `decision`).
+Estas reglas vienen del traspaso técnico original (`docs/research/history/chatgpt_handoff.jsonl`, registros `agent_rule` y `decision`).
 
 ## Reglas de trabajo
 
@@ -8,7 +8,7 @@ Estas reglas vienen del traspaso técnico original (`docs/history/chatgpt_handof
 2. **No inventar.** No inventar campos de clases ni firmas de funciones. Lo inferido se marca como inferido.
 3. **Verificado = con pruebas.** Un módulo no se considera verificado sin pruebas correspondientes.
 4. **Terceros separados.** Las dependencias de terceros (OpenSSL, Skia, libcurl, FMOD…) se mantienen separadas del motor.
-5. **Referencia de solo lectura.** No modificar directamente `../reference/`.
+5. **Referencia de solo lectura.** No modificar directamente `reference/`. Nunca ejecutar `git clean -x`/`-fdx` (borraría `reference/`).
 6. **Incremental.** Trabajar en pasos pequeños y registrar cada descubrimiento (`reverse_engineering/analysis/`, `CHANGELOG.md`).
 7. **Nada a GitHub automáticamente.** Ningún archivo se sube a ningún remoto sin que lo pida explícitamente el usuario.
 

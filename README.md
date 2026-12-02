@@ -5,7 +5,7 @@ Proyecto de ingeniería inversa y reconstrucción progresiva del motor de **Real
 Objetivo: un repositorio mantenible que permita **comprender, documentar, reconstruir, probar y modificar** componentes del motor, e investigar los formatos de recursos y la incorporación de circuitos personalizados.
 
 > Este repositorio contiene **solo trabajo propio**: código, documentación, esquemas, herramientas, símbolos y pruebas sintéticas.
-> Los materiales originales (APK, `libRealRacing3.so`, datos del juego, volcados de Ghidra, partidas guardadas) **nunca se versionan**; viven en `../reference/`. Ver [ADR 0002](docs/decisions/0002-reference-outside-git.md).
+> Los materiales originales (APK, `libRealRacing3.so`, datos del juego, volcados de Ghidra, partidas guardadas) **nunca se versionan**; viven en `reference/`. Ver [ADR 0002](docs/decisions/0002-reference-outside-git.md).
 
 ## Estado
 
@@ -17,7 +17,7 @@ Objetivo: un repositorio mantenible que permita **comprender, documentar, recons
 | Código reconstruido | `rr3::core::Reader`, `rr3::core::hashCString32` (con pruebas) |
 | Verificación contra el binario en ejecución | **ninguna todavía** |
 
-Detalle y prioridades en [ROADMAP.md](ROADMAP.md). Historial de cómo se llegó aquí en [docs/history/](docs/history/).
+Detalle y prioridades en [ROADMAP.md](ROADMAP.md). Historial de cómo se llegó aquí en [docs/research/history/](docs/research/history/).
 
 ## Estructura
 
@@ -53,12 +53,10 @@ ctest --preset dev
 
 ## Material de referencia
 
-El repo espera encontrar el material original en `../reference/` (o donde apunte `RR3_REFERENCE_DIR`).
-Mapa completo en [`../reference/README.md`](../reference/README.md) (fuera de git).
+El material original vive en `reference/`, **dentro del repo pero excluido de git**: `apk/`, `native/`, `ghidra/`, `game_data/`, `userdata/` y además `repos/` (port de PC y toolkit), `inventories/`, `menus_xml/` y `chat_sessions/`. La salida de compilaciones va a `build/` (también excluida).
+El mapa completo está en `reference/README.md` (solo existe en el equipo local).
 
-```powershell
-$env:RR3_REFERENCE_DIR = "S:\rr3-rebuild\reference"
-```
+> **No ejecutes `git clean -x` / `-fdx`** en este repo: borraría `reference/` (≈ 25 GB que no están en ningún remoto).
 
 ## Licencia
 

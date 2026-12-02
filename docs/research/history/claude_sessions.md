@@ -1,6 +1,6 @@
 # Sesiones de Claude Code
 
-Resumen de tres transcripciones (`reference/files/claude-sessions/*.jsonl`), sobre el proyecto que vivía en `C:\Users\camilo\Desktop\rr3`.
+Resumen de tres transcripciones (`reference/chat_sessions/*.jsonl`), sobre el proyecto que vivía en `C:\Users\camilo\Desktop\rr3`.
 
 ## 1. 2026-11-18 — análisis de APK (`d3b6609c`)
 - Herramientas instaladas (scoop): apktool 3.0.3, jadx 1.5.6, radare2 6.2.6, Ghidra 12.2 (+ JDK).
@@ -26,7 +26,7 @@ Mayormente C++ (mt3D), GLES 2/3, POSIX + zlib, JNI de 124 funciones, audio FMOD.
 - **Ghidra 12.2 headless** (JDK 25) sobre `libRealRacing3.so`: 41 921 funciones iniciales → 41 250 exportadas a `re/engine_src` (34 fallos). Un `.c` por 64 KB de código + `_indice.tsv`.
 - **Port compilado desde fuente** (VS 2022 Build Tools, Ninja): dependencias con `get_deps.sh` (zlib v1.4, azahar ext-boost, azahar dynarmic, SDL2 2.30.11, ANGLE mmozeiko 2026-11-29, rg_etc1, stb_image). Primer cambio nativo: `[game] language=es_ES` en `rr3_pc.ini`. Cambios **sin commit** en su repo.
 - **Contenido en el proyecto**: copia de 43 751 archivos / 14,7 GB en `Real-Racing-3-PC-Port\com.ea.games.r3_row` (con el mod y el save). Sin hacer: que el juego lea el contenido desde ahí (`readonly_files_dir` en el `.ini`).
-- Estado al cierre: ver [../../ROADMAP.md](../../ROADMAP.md).
+- Estado al cierre: ver [ROADMAP](../../../ROADMAP.md).
 
 ## Pendientes arrastrados desde las sesiones
 - Probar en juego el modo práctica (serie Nordschleife convertida) y el español.

@@ -33,7 +33,7 @@ annotated/
 
 # Sesiones de chat y datos personales
 *.jsonl
-!docs/history/chatgpt_handoff.jsonl
+!docs/research/history/chatgpt_handoff.jsonl
 device_uid.txt
 .env
 

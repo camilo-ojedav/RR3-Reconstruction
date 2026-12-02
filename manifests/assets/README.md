@@ -12,6 +12,6 @@ Derivados del APK `rr3-b62.apk`, de los manifiestos y de la copia local de datos
 | `menus.tsv`, `menu_tags.tsv`, `menu_parse_errors.tsv` | 2 291 XML de interfaz: 2 129 analizados, 162 no estándar |
 | `userdata_summary.tsv` | Solo recuentos agregados de la carpeta de usuario; sin contenido de partidas |
 
-Los catálogos grandes **no** se versionan (18 MB + 4 MB): `asset_catalog.tsv` (114 307 registros de 1 236 manifiestos) y `cache_catalog.tsv` (37 293 rutas + hash) están en `reference/files/inventories/`.
+Los catálogos grandes **no** se versionan (18 MB + 4 MB): `asset_catalog.tsv` (114 307 registros de 1 236 manifiestos) y `cache_catalog.tsv` (37 293 rutas + hash) están en `reference/inventories/`.
 
 Advertencia heredada: el catálogo no demuestra que un recurso esté instalado ni que un circuito adicional pueda cargarse. "Nordschleife" no aparece literalmente en las rutas de los manifiestos (Nürburgring sí: GP, sprint, mullenbach).

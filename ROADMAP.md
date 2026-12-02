@@ -1,6 +1,6 @@
 # ROADMAP
 
-Prioridades heredadas del traspaso técnico (`docs/history/chatgpt_handoff.jsonl`, registros `roadmap`), con su estado real.
+Prioridades heredadas del traspaso técnico (`docs/research/history/chatgpt_handoff.jsonl`, registros `roadmap`), con su estado real.
 
 | # | Tarea | Estado |
 |---|---|---|
@@ -20,7 +20,7 @@ Prioridades heredadas del traspaso técnico (`docs/history/chatgpt_handoff.jsonl
 - 41 921 funciones iniciales vs 41 250 exportadas: la diferencia requiere verificación.
 - 671 stubs `halt_baddata` están en los registros exportados; no son funciones reconstruidas.
 - Los nombres de símbolo son sugerencias respaldadas por pseudocódigo, no símbolos originales.
-- No hay verificación contra el binario en ejecución. El port de PC (`../reference/repos/`) permitiría enganchar funciones y comparar comportamiento: es la vía prevista para pasar de `TESTED` a `VERIFIED`.
+- No hay verificación contra el binario en ejecución. El port de PC (`reference/repos/`) permitiría enganchar funciones y comparar comportamiento: es la vía prevista para pasar de `TESTED` a `VERIFIED`.
 
 ## Idea de método (de las sesiones de trabajo)
 

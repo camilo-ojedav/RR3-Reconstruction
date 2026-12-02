@@ -21,10 +21,10 @@
 ## Artefactos que menciona y dónde están
 | Artefacto | Estado ahora |
 |---|---|
-| `rr3_analysis_v3.zip` (327 archivos, 41 250 funciones, 151 símbolos) | Extraído íntegro a `reference/files/ghidra/rr3_analysis_v3/` (inmutable). Copias mantenidas en este repo: símbolos, docs, scripts y borradores |
-| `rr3_analysis_v1.zip`, `rr3_analysis_v2.zip` | Superados por v3 (sus símbolos son subconjunto exacto de v3) → `reference/files/ghidra/_superseded/` |
-| `rr3_resource_inventory.zip`, `rr3_depot_inventory_v1.zip` | Extraídos íntegros a `reference/files/inventories/`; las partes pequeñas se versionan además en `manifests/assets/` |
-| JSON de WinDirStat | `reference/files/inventories/` (inventario maestro, 47 438 archivos) |
+| `rr3_analysis_v3.zip` (327 archivos, 41 250 funciones, 151 símbolos) | Extraído íntegro a `reference/ghidra/rr3_analysis_v3/` (inmutable). Copias mantenidas en este repo: símbolos, docs, scripts y borradores |
+| `rr3_analysis_v1.zip`, `rr3_analysis_v2.zip` | Superados por v3 (sus símbolos son subconjunto exacto de v3) → `reference/ghidra/_superseded/` |
+| `rr3_resource_inventory.zip`, `rr3_depot_inventory_v1.zip` | Extraídos íntegros a `reference/inventories/`; las partes pequeñas se versionan además en `manifests/assets/` |
+| JSON de WinDirStat | `reference/inventories/` (inventario maestro, 47 438 archivos) |
 
 ## Hallazgos de esta revisión sobre el propio traspaso
 - Los 85 símbolos del jsonl coinciden con `functions.tsv` de v3 (0 discrepancias de nombre).

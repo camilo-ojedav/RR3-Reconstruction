@@ -2,12 +2,12 @@
 rem Genera los archivos para abrir el port en un IDE:
 rem   out\compile_commands.json  -> VS Code (clangd / C++), CLion, etc.
 rem   vs\rr3_pc.sln              -> Visual Studio (C++)
-rem Rutas relativas a este script (ver build.cmd). Variable opcional: RR3_WS.
+rem Rutas relativas a este script (ver build.cmd). Variable opcional: RR3_REPO.
 setlocal
-if not defined RR3_WS for %%I in ("%~dp0..\..\..") do set "RR3_WS=%%~fI"
+if not defined RR3_REPO for %%I in ("%~dp0..\..") do set "RR3_REPO=%%~fI"
 set "BT=C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools"
-set "SRC=%RR3_WS%\reference\repos\Real-Racing-3-PC-Port\port"
-set "ROOT=%RR3_WS%\workbench\port-build"
+set "SRC=%RR3_REPO%\reference\repos\Real-Racing-3-PC-Port\port"
+set "ROOT=%RR3_REPO%\build\port-build"
 call "%BT%\VC\Auxiliary\Build\vcvars64.bat" >nul
 set "CMAKE=%BT%\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe"
 set "NINJA=%BT%\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja\ninja.exe"

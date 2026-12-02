@@ -1,5 +1,5 @@
 // Pruebas unitarias de rr3::core. Sin dependencias externas: un mini-runner.
-// Los vectores de Reader provienen del traspaso tecnico (docs/history/chatgpt_handoff.jsonl);
+// Los vectores de Reader provienen del traspaso tecnico (docs/research/history/chatgpt_handoff.jsonl);
 // los de hash se calcularon con una implementacion independiente en Python a partir del
 // pseudocodigo de HashCString32 (0x00e34ea0), no con el binario original.
 #include <array>

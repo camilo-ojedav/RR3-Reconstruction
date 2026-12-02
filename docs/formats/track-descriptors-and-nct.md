@@ -1,6 +1,6 @@
 # Descriptores de pista (`Tracks/data/*.bin.nct`) y flujo `TrackDesc`
 
-Fuentes: `TrackManager_*` / `TrackDesc_*` / `Reader_*` (ver `reverse_engineering/symbols/functions.tsv`), pseudocódigo en `reference/files/ghidra/rr3_analysis_v3/annotated/rr3_1510000.c` y `rr3_1520000.c`.
+Fuentes: `TrackManager_*` / `TrackDesc_*` / `Reader_*` (ver `reverse_engineering/symbols/functions.tsv`), pseudocódigo en `reference/ghidra/rr3_analysis_v3/annotated/rr3_1510000.c` y `rr3_1520000.c`.
 
 ## Carga
 1. `InitializeTrackCatalog` (`0x011b07f4`) enumera `Tracks/data/`, filtra nombres terminados en `.bin.nct` y registra los descriptores.

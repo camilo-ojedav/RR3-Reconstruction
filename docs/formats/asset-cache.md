@@ -1,6 +1,6 @@
 # Caché de listas de assets (`asset_list_base.txtCache.txt`)
 
-Fuente: jsonl de traspaso + `reference/files/inventories/depot_inventory/`. Reconstruido por `CC_AssetManager_LoadCacheList` (`0x01dd1440`) / `SaveCacheList` (`0x01dd64b4`).
+Fuente: jsonl de traspaso + `reference/inventories/depot_inventory/`. Reconstruido por `CC_AssetManager_LoadCacheList` (`0x01dd1440`) / `SaveCacheList` (`0x01dd64b4`).
 
 | Campo | Valor |
 |---|---|

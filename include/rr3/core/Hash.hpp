@@ -1,7 +1,7 @@
 // rr3::core::hashCString32 - hash de cadenas de 32 bits observado en el motor.
 //
 // Origen: HashCString32 @ 0x00e34ea0 (Ghidra 0x00e34ea0, 120 bytes), cuerpo en
-// reference/files/ghidra/rr3_analysis_v3/annotated/rr3_e30000.c. Pseudocodigo:
+// reference/ghidra/rr3_analysis_v3/annotated/rr3_e30000.c. Pseudocodigo:
 //
 //   n = strlen(s); h = (int)s[0];              // char con signo (ARM64 Android: char firmado en Ghidra)
 //   if (n == 0) return h << 7;                 // h == 0 (terminador), asi que devuelve 0
