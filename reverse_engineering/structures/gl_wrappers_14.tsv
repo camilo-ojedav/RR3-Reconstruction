@@ -1,0 +1,523 @@
+address	slot	gl_function	kind	signature	callers	confidence
+0x138b0bc		glGetString	custom	(unsigned int)	3	media
+0x138b0c0	0x2077860	glGenTextures	custom	(int, unsigned int*)	1	media
+0x138b0d0	0x2077868	glDeleteTextures	custom	(int, unsigned int const*)	1	media
+0x138b0e0	0x2077000	glTexImage2D	custom	(unsigned int, int, int, int, int, int, unsigned int, unsigned int, void const*)	1	media
+0x138b0f8	0x2077878	glCompressedTexImage2D	custom	(unsigned int, int, unsigned int, int, int, int, int, void const*)	1	media
+0x138b108	0x2077880	glActiveTexture	wrapper	(unsigned int, char const*, int)	4	media
+0x138b118	0x2077888	glAttachShader	wrapper	(unsigned int, unsigned int, char const*, int)	2	media
+0x138b128	0x2077890	glBindAttribLocation	wrapper	(unsigned int, unsigned int, char const*, char const*, int)	1	media
+0x138b138	0x2077898	glBindBuffer	wrapper	(unsigned int, unsigned int, char const*, int)	10	media
+0x138b148	0x20778a0	glBindFramebuffer	wrapper	(unsigned int, unsigned int, char const*, int)	6	media
+0x138b158	0x20778a8	glBindRenderbuffer	wrapper	(unsigned int, unsigned int, char const*, int)	3	media
+0x138b168	0x20778b0	glBindTexture	wrapper	(unsigned int, unsigned int, char const*, int)	10	media
+0x138b178	0x20778b8	glBlendColor	wrapper	(float, float, float, float, char const*, int)	0	media
+0x138b188	0x20778c0	glBlendEquation	wrapper	(unsigned int, char const*, int)	2	media
+0x138b198	0x20778c8	glBlendEquationSeparate	wrapper	(unsigned int, unsigned int, char const*, int)	2	media
+0x138b1a8	0x20778d0	glBlendFunc	wrapper	(unsigned int, unsigned int, char const*, int)	2	media
+0x138b1b8	0x20778d8	glBlendFuncSeparate	wrapper	(unsigned int, unsigned int, unsigned int, unsigned int, char const*, int)	1	media
+0x138b1c8	0x20778e0	glBufferData	wrapper	(unsigned int, long, void const*, unsigned int, char const*, int)	5	media
+0x138b1d8	0x20778e8	glBufferSubData	wrapper	(unsigned int, long, long, void const*, char const*, int)	0	media
+0x138b1e8	0x20778f0	glCheckFramebufferStatus	wrapper	(unsigned int, char const*, int)	1	media
+0x138b1f8	0x20778f8	glClear	wrapper	(unsigned int, char const*, int)	6	media
+0x138b208	0x2077900	glClearColor	wrapper	(float, float, float, float, char const*, int)	7	media
+0x138b218	0x2077908	glClearDepthf	wrapper	(float, char const*, int)	2	media
+0x138b228	0x2077910	glClearStencil	wrapper	(int, char const*, int)	0	media
+0x138b238	0x2077918	glColorMask	wrapper	(unsigned char, unsigned char, unsigned char, unsigned char, char const*, int)	6	media
+0x138b248	0x2077920	glCompileShader	wrapper	(unsigned int, char const*, int)	2	media
+0x138b258		glCompressedTexImage2D	wrapper	(unsigned int, int, unsigned int, int, int, int, int, void const*, char const*, int)	2	media
+0x138b25c	0x2077000	glCompressedTexSubImage2D	wrapper	(unsigned int, int, int, int, int, int, unsigned int, int, void const*, char const*, int)	1	media
+0x138b274	0x2077930	glCopyTexImage2D	wrapper	(unsigned int, int, unsigned int, int, int, int, int, int, char const*, int)	0	media
+0x138b284	0x2077938	glCopyTexSubImage2D	wrapper	(unsigned int, int, int, int, int, int, int, int, char const*, int)	0	media
+0x138b294	0x2077940	glCreateProgram	wrapper	(char const*, int)	3	media
+0x138b2a4	0x2077948	glCreateShader	wrapper	(unsigned int, char const*, int)	2	media
+0x138b2b4	0x2077950	glCullFace	wrapper	(unsigned int, char const*, int)	1	media
+0x138b2c4	0x2077958	glDeleteBuffers	wrapper	(int, unsigned int const*, char const*, int)	8	media
+0x138b2d4	0x2077960	glDeleteFramebuffers	wrapper	(int, unsigned int const*, char const*, int)	1	media
+0x138b2e4	0x2077968	glDeleteProgram	wrapper	(unsigned int, char const*, int)	9	media
+0x138b2f4	0x2077970	glDeleteRenderbuffers	wrapper	(int, unsigned int const*, char const*, int)	6	media
+0x138b304	0x2077978	glDeleteShader	wrapper	(unsigned int, char const*, int)	4	media
+0x138b314		glDeleteTextures	wrapper	(int, unsigned int const*, char const*, int)	2	media
+0x138b318	0x2077980	glDepthFunc	wrapper	(unsigned int, char const*, int)	3	media
+0x138b328	0x2077988	glDepthMask	wrapper	(unsigned char, char const*, int)	3	media
+0x138b338	0x2077990	glDepthRangef	wrapper	(float, float, char const*, int)	2	media
+0x138b348	0x2077998	glDetachShader	wrapper	(unsigned int, unsigned int, char const*, int)	1	media
+0x138b358	0x20779a0	glDisable	wrapper	(unsigned int, char const*, int)	8	media
+0x138b368	0x20779a8	glDisableVertexAttribArray	wrapper	(unsigned int, char const*, int)	1	media
+0x138b378	0x20779b0	glDrawArrays	wrapper	(unsigned int, int, int, char const*, int)	1	media
+0x138b388	0x20779b8	glDrawElements	wrapper	(unsigned int, int, unsigned int, void const*, char const*, int)	2	media
+0x138b398	0x20779c0	glEnable	wrapper	(unsigned int, char const*, int)	11	media
+0x138b3a8	0x20779c8	glEnableVertexAttribArray	wrapper	(unsigned int, char const*, int)	2	media
+0x138b3b8	0x20779d0	glFinish	wrapper	(char const*, int)	1	media
+0x138b3c8	0x20779d8	glFlush	wrapper	(char const*, int)	0	media
+0x138b3d8	0x20779e0	glFramebufferRenderbuffer	wrapper	(unsigned int, unsigned int, unsigned int, unsigned int, char const*, int)	3	media
+0x138b3e8	0x20779e8	glFramebufferTexture2D	wrapper	(unsigned int, unsigned int, unsigned int, unsigned int, int, char const*, int)	3	media
+0x138b3f8	0x20779f0	glFrontFace	wrapper	(unsigned int, char const*, int)	2	media
+0x138b408	0x20779f8	glGenBuffers	wrapper	(int, unsigned int*, char const*, int)	5	media
+0x138b418	0x2077a00	glGenerateMipmap	wrapper	(unsigned int, char const*, int)	1	media
+0x138b428	0x2077a08	glGenFramebuffers	wrapper	(int, unsigned int*, char const*, int)	1	media
+0x138b438	0x2077a10	glGenRenderbuffers	wrapper	(int, unsigned int*, char const*, int)	1	media
+0x138b448		glGenTextures	wrapper	(int, unsigned int*, char const*, int)	9	media
+0x138b44c	0x2077a18	glGetActiveAttrib	wrapper	(unsigned int, unsigned int, int, int*, int*, unsigned int*, char*, char const*, int)	2	media
+0x138b45c	0x2077a20	glGetActiveUniform	wrapper	(unsigned int, unsigned int, int, int*, int*, unsigned int*, char*, char const*, int)	2	media
+0x138b46c	0x2077a28	glGetAttachedShaders	wrapper	(unsigned int, int, int*, unsigned int*, char const*, int)	0	media
+0x138b47c	0x2077a30	glGetAttribLocation	wrapper	(unsigned int, char const*, char const*, int)	3	media
+0x138b48c	0x2077a38	glGetBooleanv	wrapper	(unsigned int, unsigned char*, char const*, int)	0	media
+0x138b49c	0x2077a40	glGetBufferParameteriv	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138b4ac	0x2077a48	glGetError	wrapper	(char const*, int)	8	media
+0x138b4bc	0x2077a50	glGetFloatv	wrapper	(unsigned int, float*, char const*, int)	1	media
+0x138b4cc	0x2077a58	glGetFramebufferAttachmentParameteriv	wrapper	(unsigned int, unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138b4dc	0x2077a60	glGetIntegerv	wrapper	(unsigned int, int*, char const*, int)	14	media
+0x138b4ec	0x2077a68	glGetProgramiv	wrapper	(unsigned int, unsigned int, int*, char const*, int)	8	media
+0x138b4fc	0x2077a70	glGetProgramInfoLog	wrapper	(unsigned int, int, int*, char*, char const*, int)	2	media
+0x138b50c	0x2077a78	glGetRenderbufferParameteriv	wrapper	(unsigned int, unsigned int, int*, char const*, int)	1	media
+0x138b51c	0x2077a80	glGetShaderiv	wrapper	(unsigned int, unsigned int, int*, char const*, int)	3	media
+0x138b52c	0x2077a88	glGetShaderInfoLog	wrapper	(unsigned int, int, int*, char*, char const*, int)	3	media
+0x138b53c	0x2077a90	glGetShaderPrecisionFormat	wrapper	(unsigned int, unsigned int, int*, int*, char const*, int)	0	media
+0x138b54c	0x2077a98	glGetShaderSource	wrapper	(unsigned int, int, int*, char*, char const*, int)	0	media
+0x138b55c		glGetString	wrapper	(unsigned int, char const*, int)	3	media
+0x138b560	0x2077aa0	glGetTexParameterfv	wrapper	(unsigned int, unsigned int, float*, char const*, int)	0	media
+0x138b570	0x2077aa8	glGetTexParameteriv	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138b580	0x2077ab0	glGetUniformfv	wrapper	(unsigned int, int, float*, char const*, int)	0	media
+0x138b590	0x2077ab8	glGetUniformiv	wrapper	(unsigned int, int, int*, char const*, int)	0	media
+0x138b5a0	0x2077ac0	glGetUniformLocation	wrapper	(unsigned int, char const*, char const*, int)	3	media
+0x138b5b0	0x2077ac8	glGetVertexAttribfv	wrapper	(unsigned int, unsigned int, float*, char const*, int)	0	media
+0x138b5c0	0x2077ad0	glGetVertexAttribiv	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138b5d0	0x2077ad8	glGetVertexAttribPointerv	wrapper	(unsigned int, unsigned int, void**, char const*, int)	0	media
+0x138b5e0	0x2077ae0	glHint	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138b5f0	0x2077ae8	glIsBuffer	wrapper	(unsigned int, char const*, int)	0	media
+0x138b600	0x2077af0	glIsEnabled	wrapper	(unsigned int, char const*, int)	1	media
+0x138b610	0x2077af8	glIsFramebuffer	wrapper	(unsigned int, char const*, int)	0	media
+0x138b620	0x2077b00	glIsProgram	wrapper	(unsigned int, char const*, int)	1	media
+0x138b630	0x2077b08	glIsRenderbuffer	wrapper	(unsigned int, char const*, int)	0	media
+0x138b640	0x2077b10	glIsShader	wrapper	(unsigned int, char const*, int)	0	media
+0x138b650	0x2077b18	glIsTexture	wrapper	(unsigned int, char const*, int)	0	media
+0x138b660	0x2077b20	glLineWidth	wrapper	(float, char const*, int)	0	media
+0x138b670	0x2077b28	glLinkProgram	wrapper	(unsigned int, char const*, int)	2	media
+0x138b680	0x2077b30	glPixelStorei	wrapper	(unsigned int, int, char const*, int)	9	media
+0x138b690	0x2077b38	glPolygonOffset	wrapper	(float, float, char const*, int)	0	media
+0x138b6a0	0x2077b40	glReadPixels	wrapper	(int, int, int, int, unsigned int, unsigned int, void*, char const*, int)	2	media
+0x138b6b0	0x2077b48	glReleaseShaderCompiler	wrapper	(char const*, int)	0	media
+0x138b6c0	0x2077b50	glRenderbufferStorage	wrapper	(unsigned int, unsigned int, int, int, char const*, int)	1	media
+0x138b6d0	0x2077b58	glSampleCoverage	wrapper	(float, unsigned char, char const*, int)	0	media
+0x138b6e0	0x2077b60	glScissor	wrapper	(int, int, int, int, char const*, int)	2	media
+0x138b6f0	0x2077b68	glShaderBinary	wrapper	(int, unsigned int const*, unsigned int, void const*, int, char const*, int)	0	media
+0x138b700	0x2077b70	glShaderSource	wrapper	(unsigned int, int, char const* const*, int const*, char const*, int)	2	media
+0x138b710	0x2077b78	glStencilFunc	wrapper	(unsigned int, int, unsigned int, char const*, int)	0	media
+0x138b720	0x2077b80	glStencilFuncSeparate	wrapper	(unsigned int, unsigned int, int, unsigned int, char const*, int)	1	media
+0x138b730	0x2077b88	glStencilMask	wrapper	(unsigned int, char const*, int)	2	media
+0x138b740	0x2077b90	glStencilMaskSeparate	wrapper	(unsigned int, unsigned int, char const*, int)	2	media
+0x138b750	0x2077b98	glStencilOp	wrapper	(unsigned int, unsigned int, unsigned int, char const*, int)	0	media
+0x138b760	0x2077ba0	glStencilOpSeparate	wrapper	(unsigned int, unsigned int, unsigned int, unsigned int, char const*, int)	1	media
+0x138b770		glTexImage2D	wrapper	(unsigned int, int, int, int, int, int, unsigned int, unsigned int, void const*, char const*, int)	8	media
+0x138b77c	0x2077ba8	glTexParameterf	wrapper	(unsigned int, unsigned int, float, char const*, int)	1	media
+0x138b78c	0x2077bb0	glTexParameterfv	wrapper	(unsigned int, unsigned int, float const*, char const*, int)	0	media
+0x138b79c	0x2077bb8	glTexParameteri	wrapper	(unsigned int, unsigned int, int, char const*, int)	10	media
+0x138b7ac	0x2077bc0	glTexParameteriv	wrapper	(unsigned int, unsigned int, int const*, char const*, int)	0	media
+0x138b7bc	0x2077000	glTexSubImage2D	wrapper	(unsigned int, int, int, int, int, int, unsigned int, unsigned int, void const*, char const*, int)	5	media
+0x138b7d4	0x2077bd0	glUniform1f	wrapper	(int, float, char const*, int)	0	media
+0x138b7e4	0x2077bd8	glUniform1fv	wrapper	(int, int, float const*, char const*, int)	24	media
+0x138b7f4	0x2077be0	glUniform1i	wrapper	(int, int, char const*, int)	1	media
+0x138b804	0x2077be8	glUniform1iv	wrapper	(int, int, int const*, char const*, int)	49	media
+0x138b814	0x2077bf0	glUniform2f	wrapper	(int, float, float, char const*, int)	0	media
+0x138b824	0x2077bf8	glUniform2fv	wrapper	(int, int, float const*, char const*, int)	24	media
+0x138b834	0x2077c00	glUniform2i	wrapper	(int, int, int, char const*, int)	0	media
+0x138b844	0x2077c08	glUniform2iv	wrapper	(int, int, int const*, char const*, int)	0	media
+0x138b854	0x2077c10	glUniform3f	wrapper	(int, float, float, float, char const*, int)	0	media
+0x138b864	0x2077c18	glUniform3fv	wrapper	(int, int, float const*, char const*, int)	24	media
+0x138b874	0x2077c20	glUniform3i	wrapper	(int, int, int, int, char const*, int)	0	media
+0x138b884	0x2077c28	glUniform3iv	wrapper	(int, int, int const*, char const*, int)	0	media
+0x138b894	0x2077c30	glUniform4f	wrapper	(int, float, float, float, float, char const*, int)	0	media
+0x138b8a4	0x2077c38	glUniform4fv	wrapper	(int, int, float const*, char const*, int)	24	media
+0x138b8b4	0x2077c40	glUniform4i	wrapper	(int, int, int, int, int, char const*, int)	0	media
+0x138b8c4	0x2077c48	glUniform4iv	wrapper	(int, int, int const*, char const*, int)	0	media
+0x138b8d4	0x2077c50	glUniformMatrix2fv	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138b8e4	0x2077c58	glUniformMatrix3fv	wrapper	(int, int, unsigned char, float const*, char const*, int)	23	media
+0x138b8f4	0x2077c60	glUniformMatrix4fv	wrapper	(int, int, unsigned char, float const*, char const*, int)	25	media
+0x138b904	0x2077c68	glUseProgram	wrapper	(unsigned int, char const*, int)	3	media
+0x138b914	0x2077c70	glValidateProgram	wrapper	(unsigned int, char const*, int)	0	media
+0x138b924	0x2077c78	glVertexAttrib1f	wrapper	(unsigned int, float, char const*, int)	0	media
+0x138b934	0x2077c80	glVertexAttrib1fv	wrapper	(unsigned int, float const*, char const*, int)	0	media
+0x138b944	0x2077c88	glVertexAttrib2f	wrapper	(unsigned int, float, float, char const*, int)	0	media
+0x138b954	0x2077c90	glVertexAttrib2fv	wrapper	(unsigned int, float const*, char const*, int)	0	media
+0x138b964	0x2077c98	glVertexAttrib3f	wrapper	(unsigned int, float, float, float, char const*, int)	0	media
+0x138b974	0x2077ca0	glVertexAttrib3fv	wrapper	(unsigned int, float const*, char const*, int)	0	media
+0x138b984	0x2077ca8	glVertexAttrib4f	wrapper	(unsigned int, float, float, float, float, char const*, int)	0	media
+0x138b994	0x2077cb0	glVertexAttrib4fv	wrapper	(unsigned int, float const*, char const*, int)	0	media
+0x138b9a4	0x2077cb8	glVertexAttribPointer	wrapper	(unsigned int, int, unsigned int, unsigned char, int, void const*, char const*, int)	2	media
+0x138b9b4	0x2077cc0	glViewport	wrapper	(int, int, int, int, char const*, int)	2	media
+0x138b9c4	0x2077cc8	glReadBuffer	wrapper	(unsigned int, char const*, int)	1	media
+0x138b9d4	0x2077cd0	glDrawRangeElements	wrapper	(unsigned int, unsigned int, unsigned int, int, unsigned int, void const*, char const*, int)	0	media
+0x138b9e4	0x2077008	glTexImage3D	wrapper	(unsigned int, int, int, int, int, int, int, unsigned int, unsigned int, void const*, char const*, int)	0	media
+0x138ba04	0x2077010	glTexSubImage3D	wrapper	(unsigned int, int, int, int, int, int, int, int, unsigned int, unsigned int, void const*, char const*, int)	0	media
+0x138ba2c		glCopyTexSubImage3D	wrapper	(unsigned int, int, int, int, int, int, int, int, int, char const*, int)	0	media
+0x138ba44	0x2077000	glCompressedTexImage3D	wrapper	(unsigned int, int, unsigned int, int, int, int, int, int, void const*, char const*, int)	0	media
+0x138ba5c	0x2077010	glCompressedTexSubImage3D	wrapper	(unsigned int, int, int, int, int, int, int, int, unsigned int, int, void const*, char const*, int)	0	media
+0x138ba84	0x2077d00	glGenQueries	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138ba94	0x2077d08	glDeleteQueries	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138baa4	0x2077d10	glIsQuery	wrapper	(unsigned int, char const*, int)	0	media
+0x138bab4	0x2077d18	glBeginQuery	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138bac4	0x2077d20	glEndQuery	wrapper	(unsigned int, char const*, int)	0	media
+0x138bad4	0x2077d28	glGetQueryiv	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138bae4	0x2077d30	glGetQueryObjectuiv	wrapper	(unsigned int, unsigned int, unsigned int*, char const*, int)	0	media
+0x138baf4	0x2077d38	glUnmapBuffer	wrapper	(unsigned int, char const*, int)	0	media
+0x138bb04	0x2077d40	glGetBufferPointerv	wrapper	(unsigned int, unsigned int, void**, char const*, int)	0	media
+0x138bb14	0x2077d48	glDrawBuffers	wrapper	(int, unsigned int const*, char const*, int)	1	media
+0x138bb24	0x2077d50	glUniformMatrix2x3fv	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138bb34	0x2077d58	glUniformMatrix3x2fv	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138bb44	0x2077d60	glUniformMatrix2x4fv	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138bb54	0x2077d68	glUniformMatrix4x2fv	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138bb64	0x2077d70	glUniformMatrix3x4fv	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138bb74	0x2077d78	glUniformMatrix4x3fv	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138bb84		glBlitFramebuffer	wrapper	(int, int, int, int, int, int, int, int, unsigned int, unsigned int, char const*, int)	0	media
+0x138bba4	0x2077d88	glRenderbufferStorageMultisample	wrapper	(unsigned int, int, unsigned int, int, int, char const*, int)	0	media
+0x138bbb4	0x2077d90	glFramebufferTextureLayer	wrapper	(unsigned int, unsigned int, unsigned int, int, int, char const*, int)	0	media
+0x138bbc4	0x2077d98	glMapBufferRange	wrapper	(unsigned int, long, long, unsigned int, char const*, int)	0	media
+0x138bbd4	0x2077da0	glFlushMappedBufferRange	wrapper	(unsigned int, long, long, char const*, int)	0	media
+0x138bbe4	0x2077da8	glBindVertexArray	wrapper	(unsigned int, char const*, int)	0	media
+0x138bbf4	0x2077db0	glDeleteVertexArrays	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138bc04	0x2077db8	glGenVertexArrays	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138bc14	0x2077dc0	glIsVertexArray	wrapper	(unsigned int, char const*, int)	0	media
+0x138bc24	0x2077dc8	glGetIntegeri_v	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138bc34	0x2077dd0	glBeginTransformFeedback	wrapper	(unsigned int, char const*, int)	0	media
+0x138bc44	0x2077dd8	glEndTransformFeedback	wrapper	(char const*, int)	0	media
+0x138bc54	0x2077de0	glBindBufferRange	wrapper	(unsigned int, unsigned int, unsigned int, long, long, char const*, int)	0	media
+0x138bc64	0x2077de8	glBindBufferBase	wrapper	(unsigned int, unsigned int, unsigned int, char const*, int)	0	media
+0x138bc74	0x2077df0	glTransformFeedbackVaryings	wrapper	(unsigned int, int, char const* const*, unsigned int, char const*, int)	0	media
+0x138bc84	0x2077df8	glGetTransformFeedbackVarying	wrapper	(unsigned int, unsigned int, int, int*, int*, unsigned int*, char*, char const*, int)	0	media
+0x138bc94	0x2077e00	glVertexAttribIPointer	wrapper	(unsigned int, int, unsigned int, int, void const*, char const*, int)	0	media
+0x138bca4	0x2077e08	glGetVertexAttribIiv	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138bcb4	0x2077e10	glGetVertexAttribIuiv	wrapper	(unsigned int, unsigned int, unsigned int*, char const*, int)	0	media
+0x138bcc4	0x2077e18	glVertexAttribI4i	wrapper	(unsigned int, int, int, int, int, char const*, int)	0	media
+0x138bcd4	0x2077e20	glVertexAttribI4ui	wrapper	(unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, char const*, int)	0	media
+0x138bce4	0x2077e28	glVertexAttribI4iv	wrapper	(unsigned int, int const*, char const*, int)	0	media
+0x138bcf4	0x2077e30	glVertexAttribI4uiv	wrapper	(unsigned int, unsigned int const*, char const*, int)	0	media
+0x138bd04	0x2077e38	glGetUniformuiv	wrapper	(unsigned int, int, unsigned int*, char const*, int)	0	media
+0x138bd14	0x2077e40	glGetFragDataLocation	wrapper	(unsigned int, char const*, char const*, int)	0	media
+0x138bd24	0x2077e48	glUniform1ui	wrapper	(int, unsigned int, char const*, int)	0	media
+0x138bd34	0x2077e50	glUniform2ui	wrapper	(int, unsigned int, unsigned int, char const*, int)	0	media
+0x138bd44	0x2077e58	glUniform3ui	wrapper	(int, unsigned int, unsigned int, unsigned int, char const*, int)	0	media
+0x138bd54	0x2077e60	glUniform4ui	wrapper	(int, unsigned int, unsigned int, unsigned int, unsigned int, char const*, int)	0	media
+0x138bd64	0x2077e68	glUniform1uiv	wrapper	(int, int, unsigned int const*, char const*, int)	0	media
+0x138bd74	0x2077e70	glUniform2uiv	wrapper	(int, int, unsigned int const*, char const*, int)	0	media
+0x138bd84	0x2077e78	glUniform3uiv	wrapper	(int, int, unsigned int const*, char const*, int)	0	media
+0x138bd94	0x2077e80	glUniform4uiv	wrapper	(int, int, unsigned int const*, char const*, int)	0	media
+0x138bda4	0x2077e88	glClearBufferiv	wrapper	(unsigned int, int, int const*, char const*, int)	0	media
+0x138bdb4	0x2077e90	glClearBufferuiv	wrapper	(unsigned int, int, unsigned int const*, char const*, int)	0	media
+0x138bdc4	0x2077e98	glClearBufferfv	wrapper	(unsigned int, int, float const*, char const*, int)	0	media
+0x138bdd4	0x2077ea0	glClearBufferfi	wrapper	(unsigned int, int, float, int, char const*, int)	0	media
+0x138bde4	0x2077ea8	glGetStringi	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138bdf4	0x2077eb0	glCopyBufferSubData	wrapper	(unsigned int, unsigned int, long, long, long, char const*, int)	0	media
+0x138be04	0x2077eb8	glGetUniformIndices	wrapper	(unsigned int, int, char const* const*, unsigned int*, char const*, int)	0	media
+0x138be14	0x2077ec0	glGetActiveUniformsiv	wrapper	(unsigned int, int, unsigned int const*, unsigned int, int*, char const*, int)	0	media
+0x138be24	0x2077ec8	glGetUniformBlockIndex	wrapper	(unsigned int, char const*, char const*, int)	0	media
+0x138be34	0x2077ed0	glGetActiveUniformBlockiv	wrapper	(unsigned int, unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138be44	0x2077ed8	glGetActiveUniformBlockName	wrapper	(unsigned int, unsigned int, int, int*, char*, char const*, int)	0	media
+0x138be54	0x2077ee0	glUniformBlockBinding	wrapper	(unsigned int, unsigned int, unsigned int, char const*, int)	0	media
+0x138be64	0x2077ee8	glDrawArraysInstanced	wrapper	(unsigned int, int, int, int, char const*, int)	0	media
+0x138be74	0x2077ef0	glDrawElementsInstanced	wrapper	(unsigned int, int, unsigned int, void const*, int, char const*, int)	0	media
+0x138be84	0x2077ef8	glFenceSync	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138be94	0x2077f00	glIsSync	wrapper	(__GLsync*, char const*, int)	0	media
+0x138bea4	0x2077f08	glDeleteSync	wrapper	(__GLsync*, char const*, int)	0	media
+0x138beb4	0x2077f10	glClientWaitSync	wrapper	(__GLsync*, unsigned int, unsigned long, char const*, int)	0	media
+0x138bec4	0x2077f18	glWaitSync	wrapper	(__GLsync*, unsigned int, unsigned long, char const*, int)	0	media
+0x138bed4	0x2077f20	glGetInteger64v	wrapper	(unsigned int, long*, char const*, int)	0	media
+0x138bee4	0x2077f28	glGetSynciv	wrapper	(__GLsync*, unsigned int, int, int*, int*, char const*, int)	0	media
+0x138bef4	0x2077f30	glGetInteger64i_v	wrapper	(unsigned int, unsigned int, long*, char const*, int)	0	media
+0x138bf04	0x2077f38	glGetBufferParameteri64v	wrapper	(unsigned int, unsigned int, long*, char const*, int)	0	media
+0x138bf14	0x2077f40	glGenSamplers	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138bf24	0x2077f48	glDeleteSamplers	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138bf34	0x2077f50	glIsSampler	wrapper	(unsigned int, char const*, int)	0	media
+0x138bf44	0x2077f58	glBindSampler	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138bf54	0x2077f60	glSamplerParameteri	wrapper	(unsigned int, unsigned int, int, char const*, int)	0	media
+0x138bf64	0x2077f68	glSamplerParameteriv	wrapper	(unsigned int, unsigned int, int const*, char const*, int)	0	media
+0x138bf74	0x2077f70	glSamplerParameterf	wrapper	(unsigned int, unsigned int, float, char const*, int)	0	media
+0x138bf84	0x2077f78	glSamplerParameterfv	wrapper	(unsigned int, unsigned int, float const*, char const*, int)	0	media
+0x138bf94	0x2077f80	glGetSamplerParameteriv	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138bfa4	0x2077f88	glGetSamplerParameterfv	wrapper	(unsigned int, unsigned int, float*, char const*, int)	0	media
+0x138bfb4	0x2077f90	glVertexAttribDivisor	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138bfc4	0x2077f98	glBindTransformFeedback	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138bfd4	0x2077fa0	glDeleteTransformFeedbacks	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138bfe4	0x2077fa8	glGenTransformFeedbacks	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138bff4	0x2077fb0	glIsTransformFeedback	wrapper	(unsigned int, char const*, int)	0	media
+0x138c004	0x2077fb8	glPauseTransformFeedback	wrapper	(char const*, int)	0	media
+0x138c014	0x2077fc0	glResumeTransformFeedback	wrapper	(char const*, int)	0	media
+0x138c024	0x2077fc8	glGetProgramBinary	wrapper	(unsigned int, int, int*, unsigned int*, void*, char const*, int)	1	media
+0x138c034	0x20777f8	glProgramBinary	wrapper	(unsigned int, unsigned int, void const*, int, char const*, int)	1	media
+0x138c044	0x2077fd0	glProgramParameteri	wrapper	(unsigned int, unsigned int, int, char const*, int)	0	media
+0x138c054	0x2077fd8	glInvalidateFramebuffer	wrapper	(unsigned int, int, unsigned int const*, char const*, int)	1	media
+0x138c064	0x2077fe0	glInvalidateSubFramebuffer	wrapper	(unsigned int, int, unsigned int const*, int, int, int, int, char const*, int)	0	media
+0x138c074	0x2077fe8	glTexStorage2D	wrapper	(unsigned int, int, unsigned int, int, int, char const*, int)	0	media
+0x138c084	0x2077ff0	glTexStorage3D	wrapper	(unsigned int, int, unsigned int, int, int, int, char const*, int)	0	media
+0x138c094	0x2077ff8	glGetInternalformativ	wrapper	(unsigned int, unsigned int, unsigned int, int, int*, char const*, int)	0	media
+0x138c0a4	0x2078000	glDebugMessageControlKHR	wrapper	(unsigned int, unsigned int, unsigned int, int, unsigned int const*, unsigned char, char const*, int)	0	media
+0x138c0b4	0x2078008	glDebugMessageInsertKHR	wrapper	(unsigned int, unsigned int, unsigned int, unsigned int, int, char const*, char const*, int)	0	media
+0x138c0c4	0x2078010	glDebugMessageCallbackKHR	wrapper	(void (*)(unsigned int, unsigned int, unsigned int, unsigned int, int, char const*, void const*), void const*, char const*, int)	0	media
+0x138c0d4	0x2078018	glGetDebugMessageLogKHR	wrapper	(unsigned int, int, unsigned int*, unsigned int*, unsigned int*, unsigned int*, int*, char*, char const*, int)	0	media
+0x138c0e4	0x2078020	glPushDebugGroupKHR	wrapper	(unsigned int, unsigned int, int, char const*, char const*, int)	0	media
+0x138c0f4	0x2078028	glPopDebugGroupKHR	wrapper	(char const*, int)	0	media
+0x138c104	0x2078030	glObjectLabelKHR	wrapper	(unsigned int, unsigned int, int, char const*, char const*, int)	0	media
+0x138c114	0x2078038	glGetObjectLabelKHR	wrapper	(unsigned int, unsigned int, int, int*, char*, char const*, int)	0	media
+0x138c124	0x2078040	glObjectPtrLabelKHR	wrapper	(void const*, int, char const*, char const*, int)	0	media
+0x138c134	0x2078048	glGetObjectPtrLabelKHR	wrapper	(void const*, int, int*, char*, char const*, int)	0	media
+0x138c144	0x2078050	glGetPointervKHR	wrapper	(unsigned int, void**, char const*, int)	0	media
+0x138c154	0x2078058	glEGLImageTargetTexture2DOES	wrapper	(unsigned int, void*, char const*, int)	0	media
+0x138c164	0x2078060	glEGLImageTargetRenderbufferStorageOES	wrapper	(unsigned int, void*, char const*, int)	0	media
+0x138c174	0x2077808	glGetProgramBinaryOES	wrapper	(unsigned int, int, int*, unsigned int*, void*, char const*, int)	1	media
+0x138c184	0x2077800	glProgramBinaryOES	wrapper	(unsigned int, unsigned int, void const*, int, char const*, int)	1	media
+0x138c194	0x2078068	glMapBufferOES	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138c1a4	0x2078070	glUnmapBufferOES	wrapper	(unsigned int, char const*, int)	0	media
+0x138c1b4	0x2078078	glGetBufferPointervOES	wrapper	(unsigned int, unsigned int, void**, char const*, int)	0	media
+0x138c1c4	0x2078008	glTexImage3DOES	wrapper	(unsigned int, int, unsigned int, int, int, int, int, unsigned int, unsigned int, void const*, char const*, int)	0	media
+0x138c1e4	0x2078010	glTexSubImage3DOES	wrapper	(unsigned int, int, int, int, int, int, int, int, unsigned int, unsigned int, void const*, char const*, int)	0	media
+0x138c20c		glCopyTexSubImage3DOES	wrapper	(unsigned int, int, int, int, int, int, int, int, int, char const*, int)	0	media
+0x138c224	0x2078000	glCompressedTexImage3DOES	wrapper	(unsigned int, int, unsigned int, int, int, int, int, int, void const*, char const*, int)	0	media
+0x138c23c	0x2078010	glCompressedTexSubImage3DOES	wrapper	(unsigned int, int, int, int, int, int, int, int, unsigned int, int, void const*, char const*, int)	0	media
+0x138c264	0x20780a8	glFramebufferTexture3DOES	wrapper	(unsigned int, unsigned int, unsigned int, unsigned int, int, int, char const*, int)	0	media
+0x138c274	0x20780b0	glBindVertexArrayOES	wrapper	(unsigned int, char const*, int)	0	media
+0x138c284	0x20780b8	glDeleteVertexArraysOES	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138c294	0x20780c0	glGenVertexArraysOES	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138c2a4	0x20780c8	glIsVertexArrayOES	wrapper	(unsigned int, char const*, int)	0	media
+0x138c2b4	0x20780d0	glGetPerfMonitorGroupsAMD	wrapper	(int*, int, unsigned int*, char const*, int)	0	media
+0x138c2c4	0x20780d8	glGetPerfMonitorCountersAMD	wrapper	(unsigned int, int*, int*, int, unsigned int*, char const*, int)	0	media
+0x138c2d4	0x20780e0	glGetPerfMonitorGroupStringAMD	wrapper	(unsigned int, int, int*, char*, char const*, int)	0	media
+0x138c2e4	0x20780e8	glGetPerfMonitorCounterStringAMD	wrapper	(unsigned int, unsigned int, int, int*, char*, char const*, int)	0	media
+0x138c2f4	0x20780f0	glGetPerfMonitorCounterInfoAMD	wrapper	(unsigned int, unsigned int, unsigned int, void*, char const*, int)	0	media
+0x138c304	0x20780f8	glGenPerfMonitorsAMD	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138c314	0x2078100	glDeletePerfMonitorsAMD	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138c324	0x2078108	glSelectPerfMonitorCountersAMD	wrapper	(unsigned int, unsigned char, unsigned int, int, unsigned int*, char const*, int)	0	media
+0x138c334	0x2078110	glBeginPerfMonitorAMD	wrapper	(unsigned int, char const*, int)	0	media
+0x138c344	0x2078118	glEndPerfMonitorAMD	wrapper	(unsigned int, char const*, int)	0	media
+0x138c354	0x2078120	glGetPerfMonitorCounterDataAMD	wrapper	(unsigned int, unsigned int, int, unsigned int*, int*, char const*, int)	0	media
+0x138c364		glBlitFramebufferANGLE	wrapper	(int, int, int, int, int, int, int, int, unsigned int, unsigned int, char const*, int)	0	media
+0x138c384	0x2078130	glRenderbufferStorageMultisampleANGLE	wrapper	(unsigned int, int, unsigned int, int, int, char const*, int)	0	media
+0x138c394	0x2078138	glDrawArraysInstancedANGLE	wrapper	(unsigned int, int, int, int, char const*, int)	0	media
+0x138c3a4	0x2078140	glDrawElementsInstancedANGLE	wrapper	(unsigned int, int, unsigned int, void const*, int, char const*, int)	0	media
+0x138c3b4	0x2078148	glVertexAttribDivisorANGLE	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138c3c4	0x2078150	glGetTranslatedShaderSourceANGLE	wrapper	(unsigned int, int, int*, char*, char const*, int)	0	media
+0x138c3d4	0x2078158	glCopyTextureLevelsAPPLE	wrapper	(unsigned int, unsigned int, int, int, char const*, int)	0	media
+0x138c3e4	0x2078160	glRenderbufferStorageMultisampleAPPLE	wrapper	(unsigned int, int, unsigned int, int, int, char const*, int)	0	media
+0x138c3f4	0x2078168	glResolveMultisampleFramebufferAPPLE	wrapper	(char const*, int)	0	media
+0x138c404	0x2078170	glFenceSyncAPPLE	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138c414	0x2078178	glIsSyncAPPLE	wrapper	(__GLsync*, char const*, int)	0	media
+0x138c424	0x2078180	glDeleteSyncAPPLE	wrapper	(__GLsync*, char const*, int)	0	media
+0x138c434	0x2078188	glClientWaitSyncAPPLE	wrapper	(__GLsync*, unsigned int, unsigned long, char const*, int)	0	media
+0x138c444	0x2078190	glWaitSyncAPPLE	wrapper	(__GLsync*, unsigned int, unsigned long, char const*, int)	0	media
+0x138c454	0x2078198	glGetInteger64vAPPLE	wrapper	(unsigned int, long*, char const*, int)	0	media
+0x138c464	0x20781a0	glGetSyncivAPPLE	wrapper	(__GLsync*, unsigned int, int, int*, int*, char const*, int)	0	media
+0x138c474	0x20781a8	glLabelObjectEXT	wrapper	(unsigned int, unsigned int, int, char const*, char const*, int)	0	media
+0x138c484	0x20781b0	glGetObjectLabelEXT	wrapper	(unsigned int, unsigned int, int, int*, char*, char const*, int)	0	media
+0x138c494	0x20781b8	glInsertEventMarkerEXT	wrapper	(int, char const*, char const*, int)	0	media
+0x138c4a4	0x20781c0	glPushGroupMarkerEXT	wrapper	(int, char const*, char const*, int)	0	media
+0x138c4b4	0x20781c8	glPopGroupMarkerEXT	wrapper	(char const*, int)	0	media
+0x138c4c4	0x20781d0	glDiscardFramebufferEXT	wrapper	(unsigned int, int, unsigned int const*, char const*, int)	1	media
+0x138c4d4	0x20781d8	glGenQueriesEXT	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138c4e4	0x20781e0	glDeleteQueriesEXT	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138c4f4	0x20781e8	glIsQueryEXT	wrapper	(unsigned int, char const*, int)	0	media
+0x138c504	0x20781f0	glBeginQueryEXT	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138c514	0x20781f8	glEndQueryEXT	wrapper	(unsigned int, char const*, int)	0	media
+0x138c524	0x2078200	glQueryCounterEXT	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138c534	0x2078208	glGetQueryivEXT	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138c544	0x2078210	glGetQueryObjectivEXT	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138c554	0x2078218	glGetQueryObjectuivEXT	wrapper	(unsigned int, unsigned int, unsigned int*, char const*, int)	0	media
+0x138c564	0x2078220	glGetQueryObjecti64vEXT	wrapper	(unsigned int, unsigned int, long*, char const*, int)	0	media
+0x138c574	0x2078228	glGetQueryObjectui64vEXT	wrapper	(unsigned int, unsigned int, unsigned long*, char const*, int)	0	media
+0x138c584	0x2078230	glDrawBuffersEXT	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138c594	0x2078238	glDrawArraysInstancedEXT	wrapper	(unsigned int, int, int, int, char const*, int)	0	media
+0x138c5a4	0x2078240	glDrawElementsInstancedEXT	wrapper	(unsigned int, int, unsigned int, void const*, int, char const*, int)	0	media
+0x138c5b4	0x2078248	glVertexAttribDivisorEXT	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138c5c4	0x2078250	glMapBufferRangeEXT	wrapper	(unsigned int, long, long, unsigned int, char const*, int)	0	media
+0x138c5d4	0x2078258	glFlushMappedBufferRangeEXT	wrapper	(unsigned int, long, long, char const*, int)	0	media
+0x138c5e4	0x2078260	glMultiDrawArraysEXT	wrapper	(unsigned int, int const*, int const*, int, char const*, int)	0	media
+0x138c5f4	0x2078268	glMultiDrawElementsEXT	wrapper	(unsigned int, int const*, unsigned int, void const* const*, int, char const*, int)	0	media
+0x138c604	0x2078270	glRenderbufferStorageMultisampleEXT	wrapper	(unsigned int, int, unsigned int, int, int, char const*, int)	0	media
+0x138c614	0x2078278	glFramebufferTexture2DMultisampleEXT	wrapper	(unsigned int, unsigned int, unsigned int, unsigned int, int, int, char const*, int)	0	media
+0x138c624	0x2078280	glReadBufferIndexedEXT	wrapper	(unsigned int, int, char const*, int)	0	media
+0x138c634	0x2078288	glDrawBuffersIndexedEXT	wrapper	(int, unsigned int const*, int const*, char const*, int)	0	media
+0x138c644	0x2078290	glGetIntegeri_vEXT	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138c654	0x2078298	glGetGraphicsResetStatusEXT	wrapper	(char const*, int)	0	media
+0x138c664	0x20782a0	glReadnPixelsEXT	wrapper	(int, int, int, int, unsigned int, unsigned int, int, void*, char const*, int)	0	media
+0x138c674	0x20782a8	glGetnUniformfvEXT	wrapper	(unsigned int, int, int, float*, char const*, int)	0	media
+0x138c684	0x20782b0	glGetnUniformivEXT	wrapper	(unsigned int, int, int, int*, char const*, int)	0	media
+0x138c694	0x20782b8	glActiveShaderProgramEXT	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138c6a4	0x20782c0	glBindProgramPipelineEXT	wrapper	(unsigned int, char const*, int)	0	media
+0x138c6b4	0x20782c8	glCreateShaderProgramvEXT	wrapper	(unsigned int, int, char const**, char const*, int)	0	media
+0x138c6c4	0x20782d0	glDeleteProgramPipelinesEXT	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138c6d4	0x20782d8	glGenProgramPipelinesEXT	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138c6e4	0x20782e0	glGetProgramPipelineInfoLogEXT	wrapper	(unsigned int, int, int*, char*, char const*, int)	0	media
+0x138c6f4	0x20782e8	glGetProgramPipelineivEXT	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138c704	0x20782f0	glIsProgramPipelineEXT	wrapper	(unsigned int, char const*, int)	0	media
+0x138c714	0x20782f8	glProgramParameteriEXT	wrapper	(unsigned int, unsigned int, int, char const*, int)	0	media
+0x138c724	0x2078300	glProgramUniform1fEXT	wrapper	(unsigned int, int, float, char const*, int)	0	media
+0x138c734	0x2078308	glProgramUniform1fvEXT	wrapper	(unsigned int, int, int, float const*, char const*, int)	0	media
+0x138c744	0x2078310	glProgramUniform1iEXT	wrapper	(unsigned int, int, int, char const*, int)	0	media
+0x138c754	0x2078318	glProgramUniform1ivEXT	wrapper	(unsigned int, int, int, int const*, char const*, int)	0	media
+0x138c764	0x2078320	glProgramUniform2fEXT	wrapper	(unsigned int, int, float, float, char const*, int)	0	media
+0x138c774	0x2078328	glProgramUniform2fvEXT	wrapper	(unsigned int, int, int, float const*, char const*, int)	0	media
+0x138c784	0x2078330	glProgramUniform2iEXT	wrapper	(unsigned int, int, int, int, char const*, int)	0	media
+0x138c794	0x2078338	glProgramUniform2ivEXT	wrapper	(unsigned int, int, int, int const*, char const*, int)	0	media
+0x138c7a4	0x2078340	glProgramUniform3fEXT	wrapper	(unsigned int, int, float, float, float, char const*, int)	0	media
+0x138c7b4	0x2078348	glProgramUniform3fvEXT	wrapper	(unsigned int, int, int, float const*, char const*, int)	0	media
+0x138c7c4	0x2078350	glProgramUniform3iEXT	wrapper	(unsigned int, int, int, int, int, char const*, int)	0	media
+0x138c7d4	0x2078358	glProgramUniform3ivEXT	wrapper	(unsigned int, int, int, int const*, char const*, int)	0	media
+0x138c7e4	0x2078360	glProgramUniform4fEXT	wrapper	(unsigned int, int, float, float, float, float, char const*, int)	0	media
+0x138c7f4	0x2078368	glProgramUniform4fvEXT	wrapper	(unsigned int, int, int, float const*, char const*, int)	0	media
+0x138c804	0x2078370	glProgramUniform4iEXT	wrapper	(unsigned int, int, int, int, int, int, char const*, int)	0	media
+0x138c814	0x2078378	glProgramUniform4ivEXT	wrapper	(unsigned int, int, int, int const*, char const*, int)	0	media
+0x138c824	0x2078380	glProgramUniformMatrix2fvEXT	wrapper	(unsigned int, int, int, unsigned char, float const*, char const*, int)	0	media
+0x138c834	0x2078388	glProgramUniformMatrix3fvEXT	wrapper	(unsigned int, int, int, unsigned char, float const*, char const*, int)	0	media
+0x138c844	0x2078390	glProgramUniformMatrix4fvEXT	wrapper	(unsigned int, int, int, unsigned char, float const*, char const*, int)	0	media
+0x138c854	0x2078398	glUseProgramStagesEXT	wrapper	(unsigned int, unsigned int, unsigned int, char const*, int)	0	media
+0x138c864	0x20783a0	glValidateProgramPipelineEXT	wrapper	(unsigned int, char const*, int)	0	media
+0x138c874	0x20783a8	glProgramUniform1uiEXT	wrapper	(unsigned int, int, unsigned int, char const*, int)	0	media
+0x138c884	0x20783b0	glProgramUniform2uiEXT	wrapper	(unsigned int, int, unsigned int, unsigned int, char const*, int)	0	media
+0x138c894	0x20783b8	glProgramUniform3uiEXT	wrapper	(unsigned int, int, unsigned int, unsigned int, unsigned int, char const*, int)	0	media
+0x138c8a4	0x20783c0	glProgramUniform4uiEXT	wrapper	(unsigned int, int, unsigned int, unsigned int, unsigned int, unsigned int, char const*, int)	0	media
+0x138c8b4	0x20783c8	glProgramUniform1uivEXT	wrapper	(unsigned int, int, int, unsigned int const*, char const*, int)	0	media
+0x138c8c4	0x20783d0	glProgramUniform2uivEXT	wrapper	(unsigned int, int, int, unsigned int const*, char const*, int)	0	media
+0x138c8d4	0x20783d8	glProgramUniform3uivEXT	wrapper	(unsigned int, int, int, unsigned int const*, char const*, int)	0	media
+0x138c8e4	0x20783e0	glProgramUniform4uivEXT	wrapper	(unsigned int, int, int, unsigned int const*, char const*, int)	0	media
+0x138c8f4	0x20783e8	glProgramUniformMatrix2x3fvEXT	wrapper	(unsigned int, int, int, unsigned char, float const*, char const*, int)	0	media
+0x138c904	0x20783f0	glProgramUniformMatrix3x2fvEXT	wrapper	(unsigned int, int, int, unsigned char, float const*, char const*, int)	0	media
+0x138c914	0x20783f8	glProgramUniformMatrix2x4fvEXT	wrapper	(unsigned int, int, int, unsigned char, float const*, char const*, int)	0	media
+0x138c924	0x2078400	glProgramUniformMatrix4x2fvEXT	wrapper	(unsigned int, int, int, unsigned char, float const*, char const*, int)	0	media
+0x138c934	0x2078408	glProgramUniformMatrix3x4fvEXT	wrapper	(unsigned int, int, int, unsigned char, float const*, char const*, int)	0	media
+0x138c944	0x2078410	glProgramUniformMatrix4x3fvEXT	wrapper	(unsigned int, int, int, unsigned char, float const*, char const*, int)	0	media
+0x138c954	0x2078418	glTexStorage1DEXT	wrapper	(unsigned int, int, unsigned int, int, char const*, int)	0	media
+0x138c964	0x2078420	glTexStorage2DEXT	wrapper	(unsigned int, int, unsigned int, int, int, char const*, int)	0	media
+0x138c974	0x2078428	glTexStorage3DEXT	wrapper	(unsigned int, int, unsigned int, int, int, int, char const*, int)	0	media
+0x138c984	0x2078430	glTextureStorage1DEXT	wrapper	(unsigned int, unsigned int, int, unsigned int, int, char const*, int)	0	media
+0x138c994	0x2078438	glTextureStorage2DEXT	wrapper	(unsigned int, unsigned int, int, unsigned int, int, int, char const*, int)	0	media
+0x138c9a4	0x2078440	glTextureStorage3DEXT	wrapper	(unsigned int, unsigned int, int, unsigned int, int, int, int, char const*, int)	0	media
+0x138c9b4	0x2078448	glRenderbufferStorageMultisampleIMG	wrapper	(unsigned int, int, unsigned int, int, int, char const*, int)	0	media
+0x138c9c4	0x2078450	glFramebufferTexture2DMultisampleIMG	wrapper	(unsigned int, unsigned int, unsigned int, unsigned int, int, int, char const*, int)	0	media
+0x138c9d4	0x2078458	glBeginPerfQueryINTEL	wrapper	(unsigned int, char const*, int)	0	media
+0x138c9e4	0x2078460	glCreatePerfQueryINTEL	wrapper	(unsigned int, unsigned int*, char const*, int)	0	media
+0x138c9f4	0x2078468	glDeletePerfQueryINTEL	wrapper	(unsigned int, char const*, int)	0	media
+0x138ca04	0x2078470	glEndPerfQueryINTEL	wrapper	(unsigned int, char const*, int)	0	media
+0x138ca14	0x2078478	glGetFirstPerfQueryIdINTEL	wrapper	(unsigned int*, char const*, int)	0	media
+0x138ca24	0x2078480	glGetNextPerfQueryIdINTEL	wrapper	(unsigned int, unsigned int*, char const*, int)	0	media
+0x138ca34	0x2078010	glGetPerfCounterInfoINTEL	wrapper	(unsigned int, unsigned int, unsigned int, char*, unsigned int, char*, unsigned int*, unsigned int*, unsigned int*, unsigned int*, unsigned long*, char const*, int)	0	media
+0x138ca54	0x2078490	glGetPerfQueryDataINTEL	wrapper	(unsigned int, unsigned int, int, void*, unsigned int*, char const*, int)	0	media
+0x138ca64	0x2078498	glGetPerfQueryIdByNameINTEL	wrapper	(char*, unsigned int*, char const*, int)	0	media
+0x138ca74	0x20784a0	glGetPerfQueryInfoINTEL	wrapper	(unsigned int, unsigned int, char*, unsigned int*, unsigned int*, unsigned int*, unsigned int*, char const*, int)	0	media
+0x138ca84	0x20784a8	glBlendParameteriNV	wrapper	(unsigned int, int, char const*, int)	0	media
+0x138ca94	0x20784b0	glBlendBarrierNV	wrapper	(char const*, int)	0	media
+0x138caa4	0x20784b8	glCopyBufferSubDataNV	wrapper	(unsigned int, unsigned int, long, long, long, char const*, int)	0	media
+0x138cab4	0x20784c0	glCoverageMaskNV	wrapper	(unsigned char, char const*, int)	0	media
+0x138cac4	0x20784c8	glCoverageOperationNV	wrapper	(unsigned int, char const*, int)	0	media
+0x138cad4	0x20784d0	glDrawBuffersNV	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138cae4	0x20784d8	glDrawArraysInstancedNV	wrapper	(unsigned int, int, int, int, char const*, int)	0	media
+0x138caf4	0x20784e0	glDrawElementsInstancedNV	wrapper	(unsigned int, int, unsigned int, void const*, int, char const*, int)	0	media
+0x138cb04	0x20784e8	glDeleteFencesNV	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138cb14	0x20784f0	glGenFencesNV	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138cb24	0x20784f8	glIsFenceNV	wrapper	(unsigned int, char const*, int)	0	media
+0x138cb34	0x2078500	glTestFenceNV	wrapper	(unsigned int, char const*, int)	0	media
+0x138cb44	0x2078508	glGetFenceivNV	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138cb54	0x2078510	glFinishFenceNV	wrapper	(unsigned int, char const*, int)	0	media
+0x138cb64	0x2078518	glSetFenceNV	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138cb74		glBlitFramebufferNV	wrapper	(int, int, int, int, int, int, int, int, unsigned int, unsigned int, char const*, int)	0	media
+0x138cb94	0x2078528	glRenderbufferStorageMultisampleNV	wrapper	(unsigned int, int, unsigned int, int, int, char const*, int)	0	media
+0x138cba4	0x2078530	glVertexAttribDivisorNV	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138cbb4	0x2078538	glUniformMatrix2x3fvNV	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138cbc4	0x2078540	glUniformMatrix3x2fvNV	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138cbd4	0x2078548	glUniformMatrix2x4fvNV	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138cbe4	0x2078550	glUniformMatrix4x2fvNV	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138cbf4	0x2078558	glUniformMatrix3x4fvNV	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138cc04	0x2078560	glUniformMatrix4x3fvNV	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138cc14	0x2078568	glReadBufferNV	wrapper	(unsigned int, char const*, int)	0	media
+0x138cc24	0x2078570	glAlphaFuncQCOM	wrapper	(unsigned int, float, char const*, int)	0	media
+0x138cc34	0x2078578	glGetDriverControlsQCOM	wrapper	(int*, int, unsigned int*, char const*, int)	0	media
+0x138cc44	0x2078580	glGetDriverControlStringQCOM	wrapper	(unsigned int, int, int*, char*, char const*, int)	0	media
+0x138cc54	0x2078588	glEnableDriverControlQCOM	wrapper	(unsigned int, char const*, int)	0	media
+0x138cc64	0x2078590	glDisableDriverControlQCOM	wrapper	(unsigned int, char const*, int)	0	media
+0x138cc74	0x2078598	glExtGetTexturesQCOM	wrapper	(unsigned int*, int, int*, char const*, int)	0	media
+0x138cc84	0x20785a0	glExtGetBuffersQCOM	wrapper	(unsigned int*, int, int*, char const*, int)	0	media
+0x138cc94	0x20785a8	glExtGetRenderbuffersQCOM	wrapper	(unsigned int*, int, int*, char const*, int)	0	media
+0x138cca4	0x20785b0	glExtGetFramebuffersQCOM	wrapper	(unsigned int*, int, int*, char const*, int)	0	media
+0x138ccb4	0x20785b8	glExtGetTexLevelParameterivQCOM	wrapper	(unsigned int, unsigned int, int, unsigned int, int*, char const*, int)	0	media
+0x138ccc4	0x20785c0	glExtTexObjectStateOverrideiQCOM	wrapper	(unsigned int, unsigned int, int, char const*, int)	0	media
+0x138ccd4	0x2078010	glExtGetTexSubImageQCOM	wrapper	(unsigned int, int, int, int, int, int, int, int, unsigned int, unsigned int, void*, char const*, int)	0	media
+0x138ccfc	0x20785d0	glExtGetBufferPointervQCOM	wrapper	(unsigned int, void**, char const*, int)	0	media
+0x138cd0c	0x20785d8	glExtGetShadersQCOM	wrapper	(unsigned int*, int, int*, char const*, int)	0	media
+0x138cd1c	0x20785e0	glExtGetProgramsQCOM	wrapper	(unsigned int*, int, int*, char const*, int)	0	media
+0x138cd2c	0x20785e8	glExtIsProgramBinaryQCOM	wrapper	(unsigned int, char const*, int)	0	media
+0x138cd3c	0x20785f0	glExtGetProgramBinarySourceQCOM	wrapper	(unsigned int, unsigned int, char*, int*, char const*, int)	0	media
+0x138cd4c	0x20785f8	glStartTilingQCOM	wrapper	(unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, char const*, int)	0	media
+0x138cd5c	0x2078600	glEndTilingQCOM	wrapper	(unsigned int, char const*, int)	0	media
+0x138cd6c		glBlitFramebufferEXT	wrapper	(int, int, int, int, int, int, int, int, unsigned int, unsigned int, char const*, int)	0	media
+0x138cd8c	0x2078610	glGenQueriesARB	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138cd9c	0x2078618	glDeleteQueriesARB	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138cdac	0x2078620	glIsQueryARB	wrapper	(unsigned int, char const*, int)	0	media
+0x138cdbc	0x2078628	glBeginQueryARB	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138cdcc	0x2078630	glEndQueryARB	wrapper	(unsigned int, char const*, int)	0	media
+0x138cddc	0x2078638	glGetQueryivARB	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138cdec	0x2078640	glGetQueryObjectivARB	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138cdfc	0x2078648	glGetQueryObjectuivARB	wrapper	(unsigned int, unsigned int, unsigned int*, char const*, int)	0	media
+0x138ce0c	0x2078650	glBindBufferARB	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138ce1c	0x2078658	glDeleteBuffersARB	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138ce2c	0x2078660	glGenBuffersARB	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138ce3c	0x2078668	glIsBufferARB	wrapper	(unsigned int, char const*, int)	0	media
+0x138ce4c	0x2078670	glBufferDataARB	wrapper	(unsigned int, long, void const*, unsigned int, char const*, int)	0	media
+0x138ce5c	0x2078678	glBufferSubDataARB	wrapper	(unsigned int, long, long, void const*, char const*, int)	0	media
+0x138ce6c	0x2078680	glGetBufferSubDataARB	wrapper	(unsigned int, long, long, void*, char const*, int)	0	media
+0x138ce7c	0x2078688	glMapBufferARB	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138ce8c	0x2078690	glUnmapBufferARB	wrapper	(unsigned int, char const*, int)	0	media
+0x138ce9c	0x2078698	glGetBufferParameterivARB	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138ceac	0x20786a0	glGetBufferPointervARB	wrapper	(unsigned int, unsigned int, void**, char const*, int)	0	media
+0x138cebc	0x20786a8	glClampColorARB	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138cecc	0x20786b0	glBufferStorage	wrapper	(unsigned int, long, void const*, unsigned int, char const*, int)	0	media
+0x138cedc	0x2078010	glCompressedTexSubImage3DMT	wrapper	(unsigned int, int, int, int, int, int, int, int, unsigned int, int, void const*, char const*, int)	0	media
+0x138cf04	0x20786c0	glGetIntegeri_vMT	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138cf14	0x20786c8	glIsBufferMT	wrapper	(unsigned int, char const*, int)	0	media
+0x138cf24	0x20786d0	glUniformMatrix3x2fvMT	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138cf34	0x20786d8	glWaitSyncMT	wrapper	(__GLsync*, unsigned int, unsigned long, char const*, int)	0	media
+0x138cf44	0x20786e0	glUniformMatrix4x3fvMT	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138cf54	0x20786e8	glGetBufferParameterivMT	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138cf64	0x20786f0	glGenVertexArraysMT	wrapper	(int, unsigned int*, char const*, int)	1	media
+0x138cf74	0x20786f8	glTexStorage3DMT	wrapper	(unsigned int, int, unsigned int, int, int, int, char const*, int)	0	media
+0x138cf84	0x206f948	glProgramParameteriMT	wrapper	(unsigned int, unsigned int, int, char const*, int)	2	media
+0x138cf94	0x2078700	glMapBufferRangeMT	wrapper	(unsigned int, long, long, unsigned int, char const*, int)	0	media
+0x138cfa4	0x2078708	glIsVertexArrayMT	wrapper	(unsigned int, char const*, int)	0	media
+0x138cfb4	0x2078710	glGetQueryivMT	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138cfc4	0x2078718	glDrawElementsInstancedMT	wrapper	(unsigned int, int, unsigned int, void const*, int, char const*, int)	0	media
+0x138cfd4	0x2078720	glFenceSyncMT	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138cfe4	0x2078728	glDeleteVertexArraysMT	wrapper	(int, unsigned int const*, char const*, int)	1	media
+0x138cff4	0x2078730	glIsSyncMT	wrapper	(__GLsync*, char const*, int)	0	media
+0x138d004	0x2078738	glFlushMappedBufferRangeMT	wrapper	(unsigned int, long, long, char const*, int)	0	media
+0x138d014	0x2078740	glTexStorage2DMT	wrapper	(unsigned int, int, unsigned int, int, int, char const*, int)	0	media
+0x138d024	0x2078748	glGenQueriesMT	wrapper	(int, unsigned int*, char const*, int)	1	media
+0x138d034	0x2078010	glTexSubImage3DMT	wrapper	(unsigned int, int, int, int, int, int, int, int, unsigned int, unsigned int, void const*, char const*, int)	0	media
+0x138d05c		glBlitFramebufferMT	wrapper	(int, int, int, int, int, int, int, int, unsigned int, unsigned int, char const*, int)	2	media
+0x138d07c	0x2078760	glMapBufferMT	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138d08c	0x2078768	glDeleteSyncMT	wrapper	(__GLsync*, char const*, int)	0	media
+0x138d09c		glCopyTexSubImage3DMT	wrapper	(unsigned int, int, int, int, int, int, int, int, int, char const*, int)	0	media
+0x138d0b4	0x2078778	glDrawBuffersMT	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138d0c4	0x2078780	glBindVertexArrayMT	wrapper	(unsigned int, char const*, int)	2	media
+0x138d0d4	0x2078788	glGetInteger64vMT	wrapper	(unsigned int, long*, char const*, int)	0	media
+0x138d0e4	0x2078000	glCompressedTexImage3DMT	wrapper	(unsigned int, int, unsigned int, int, int, int, int, int, void const*, char const*, int)	0	media
+0x138d0fc	0x2078798	glGetObjectLabelMT	wrapper	(unsigned int, unsigned int, int, int*, char*, char const*, int)	0	media
+0x138d10c	0x20787a0	glEndQueryMT	wrapper	(unsigned int, char const*, int)	1	media
+0x138d11c	0x20787a8	glDeleteQueriesMT	wrapper	(int, unsigned int const*, char const*, int)	2	media
+0x138d12c	0x20787b0	glUniformMatrix3x4fvMT	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138d13c	0x20787b8	glGetQueryObjectivMT	wrapper	(unsigned int, unsigned int, int*, char const*, int)	0	media
+0x138d14c	0x20787c0	glReadBufferMT	wrapper	(unsigned int, char const*, int)	0	media
+0x138d15c	0x20787c8	glDrawArraysInstancedMT	wrapper	(unsigned int, int, int, int, char const*, int)	0	media
+0x138d16c	0x20787d0	glUnmapBufferMT	wrapper	(unsigned int, char const*, int)	0	media
+0x138d17c	0x20787d8	glFramebufferTexture2DMultisampleMT	wrapper	(unsigned int, unsigned int, unsigned int, unsigned int, int, int, char const*, int)	1	media
+0x138d18c	0x20787e0	glRenderbufferStorageMultisampleMT	wrapper	(unsigned int, int, unsigned int, int, int, char const*, int)	1	media
+0x138d19c	0x20787e8	glGenBuffersMT	wrapper	(int, unsigned int*, char const*, int)	0	media
+0x138d1ac	0x20787f0	glDeleteBuffersMT	wrapper	(int, unsigned int const*, char const*, int)	0	media
+0x138d1bc	0x20787f8	glUniformMatrix2x3fvMT	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138d1cc	0x2078800	glClientWaitSyncMT	wrapper	(__GLsync*, unsigned int, unsigned long, char const*, int)	0	media
+0x138d1dc	0x2078808	glVertexAttribDivisorMT	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138d1ec	0x2078810	glUniformMatrix4x2fvMT	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138d1fc	0x2078818	glGetQueryObjectuivMT	wrapper	(unsigned int, unsigned int, unsigned int*, char const*, int)	2	media
+0x138d20c	0x2078820	glGetSyncivMT	wrapper	(__GLsync*, unsigned int, int, int*, int*, char const*, int)	0	media
+0x138d21c	0x2078828	glBeginQueryMT	wrapper	(unsigned int, unsigned int, char const*, int)	1	media
+0x138d22c	0x2078830	glBindBufferMT	wrapper	(unsigned int, unsigned int, char const*, int)	0	media
+0x138d23c	0x2078838	glGetProgramBinaryMT	wrapper	(unsigned int, int, int*, unsigned int*, void*, char const*, int)	0	media
+0x138d24c	0x2078840	glUniformMatrix2x4fvMT	wrapper	(int, int, unsigned char, float const*, char const*, int)	0	media
+0x138d25c	0x2078848	glGetBufferPointervMT	wrapper	(unsigned int, unsigned int, void**, char const*, int)	0	media
+0x138d26c	0x2078850	glIsQueryMT	wrapper	(unsigned int, char const*, int)	0	media
+0x138d27c	0x2078858	glCopyBufferSubDataMT	wrapper	(unsigned int, unsigned int, long, long, long, char const*, int)	0	media

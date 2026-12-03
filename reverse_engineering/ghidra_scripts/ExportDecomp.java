@@ -1,5 +1,6 @@
 // Exporta todas las funciones de libRealRacing3.so como pseudo-C, un archivo por cada 64 KB de direcciones.
-// Uso: analyzeHeadless <proyecto> rr3 -process libRealRacing3.so -noanalysis -scriptPath <esta carpeta> -postScript ExportDecomp.java
+// Uso: analyzeHeadless <proyecto> rr3 -process libRealRacing3.so -noanalysis -scriptPath <esta carpeta> -postScript ExportDecomp.java <carpeta_de_salida>
+// Sin argumento escribe en ./ghidra_export (relativa al directorio de trabajo).
 import ghidra.app.decompiler.DecompInterface;
 import ghidra.app.decompiler.DecompileResults;
 import ghidra.app.script.GhidraScript;
@@ -11,12 +12,12 @@ import java.io.File;
 import java.io.FileWriter;
 
 public class ExportDecomp extends GhidraScript {
-    private static final String OUT = "C:/Users/camilo/Desktop/rr3/re/engine_src";
     private static final int TIMEOUT_S = 25;
 
     @Override
     public void run() throws Exception {
-        File dir = new File(OUT);
+        String[] args = getScriptArgs();
+        File dir = new File(args.length > 0 ? args[0] : "ghidra_export");
         dir.mkdirs();
         DecompInterface di = new DecompInterface();
         di.openProgram(currentProgram);

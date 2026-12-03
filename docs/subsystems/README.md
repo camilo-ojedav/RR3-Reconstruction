@@ -25,3 +25,13 @@ Objetivos: vueltas completadas, distancia, coches adelantados, mejor tiempo, vel
 
 ## Intro de carrera (candidatos)
 `StandardRaceIntro_Initialize` (`0x0100b660`), `_SetupGridAnimation` (`0x0100beb4`), `_FindHookTransform` (`0x0100c2e8`). Sin validar; ver `reverse_engineering/symbols/candidates.tsv`.
+
+## Gráficos mt3D — `mtTextureGL` (reconstruido)
+Primer componente del backend gráfico reconstruido como C++ legible: [`include/rr3/render/TextureGL.hpp`](../../include/rr3/render/TextureGL.hpp), [`src/render/TextureGL.cpp`](../../src/render/TextureGL.cpp), pruebas en `tests/unit/test_render.cpp` (compila con GCC 16 y MSVC 19.44 `/W4`). Trazabilidad función a función en [`reverse_engineering/symbols/reconstructed_v14.tsv`](../../reverse_engineering/symbols/reconstructed_v14.tsv) (23 reconstruidas, 1 parcial, 2 sin reconstruir). Estado: `TESTED`, no `VERIFIED`.
+
+- **Cómo habla con OpenGL**: a través de `wrapper_glXxx(args…, archivo, línea)` (tabla en [`gl_wrappers_14.tsv`](../../reverse_engineering/structures/gl_wrappers_14.tsv)). En la reconstrucción se separa en interfaces (`IGlApi`, `IRenderBackend`, `IFormatInfo`, `ITgaDecoder`, `IMessageSink`) para poder probar la lógica con un GL falso que registra las llamadas.
+- **Campos** (offsets del objeto original, en la cabecera): nombre GL `+0x9c`, `mtTextureTargets` `+0xa0` (0 = 2D, 1 = cubo), destino GL `+0xa4`, almacenamiento `+0x2c/+0x30` frente a tamaño pedido `+0x34/+0x38`, nivel de mip máximo `+0x48`, formato `+0x50`, banderas `+0x5c` (lineal) y `+0x5d` (repeat), `+0xa8` (textura de error).
+- **Hallazgos** (comprobados con el pseudo-C): `load` decide el formato buscando la **subcadena** `.pvr`/`.dds`/`.tga` (no solo el sufijo); `SetTextureSettingsLinearFilter` y `…NearestFilter` terminan llamando a `setRepeat` (ranura virtual `+0x50` de la vtable); la textura de error es un damero 64×64 magenta/negro RGBA4444 que se crea una sola vez y se comparte; los nombres GL se reservan de 32 en 32; `createEmpty` guarda el *índice* del último mip (`floor(log2)`) mientras que `generateMipmaps` guarda el *número* de niveles (`bit_width`), una diferencia del original que se conserva; `loadFromDataTga` no guarda el tamaño en el objeto.
+- **Diferencias con la 2.7.0**: no hay `LoadFromDataDds/Pvr` separados (un único `LoadFromData` con código de formato 1 = PVR, 2 = DDS); `createFromData` pasa de 5 a 7 parámetros (formato interno y de datos separados); se añade un panel de depuración ImGui y desaparece `DrawFullScreen`.
+- **Pendiente**: `LoadFromData` (PVR/DDS, depende de `mtTextureReader`), el cargador genérico, el caso especial de la pista *lemans* (`arc_lemans_pit_02_michelin`) y el registro en `VolatileManager`.
+

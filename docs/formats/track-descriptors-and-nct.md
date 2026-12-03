@@ -23,10 +23,10 @@ Estado: **inferido**. No está confirmado si los `.nct` físicos contienen direc
 `uint32_le length` + `byte[length]`. Longitud máxima admitida: 2048 (`0x800`). Implementada en `rr3::core::Reader::readString`.
 
 ### Tabla de propiedades
-Hay una tabla de **125 punteros** a nombres de propiedades `TrackDesc`: Ghidra `0x01fd3788` (ELF `0x01ed3788`), 1000 bytes. **Pendiente de extracción**: hay que resolver las relocaciones `R_AARCH64_RELATIVE` (tipo 1027) en `.data.rel.ro`, porque los punteros en disco están a cero.
+Hay una tabla de **125 punteros** a nombres de propiedades `TrackDesc`: Ghidra `0x01fd3788` (ELF `0x01ed3788`), 1000 bytes. **Extraída** (125/125): los punteros en disco están a cero y el valor está en el addend de la relocación `R_AARCH64_RELATIVE` (tipo 1027) de cada slot. Tabla con índice, nombre y hash en [`reverse_engineering/structures/trackdesc_properties.tsv`](../../reverse_engineering/structures/trackdesc_properties.tsv) (`File_Name`, `ID`, `Display_Name`, `Playable_Track`, … `glassFresnelFeedbackScale`). El orden del slot es el índice de propiedad. Falta tipar cada campo (cadena, entero, real…) a partir del `switch` de `TrackDesc_Load`.
 
 ### Hash de propiedades
-`HashCString32` (`0x00e34ea0`) — ver `include/rr3/core/Hash.hpp`. Pendiente confirmar que `property_hash` usa exactamente esta función.
+`HashCString32` (`0x00e34ea0`) — ver `include/rr3/core/Hash.hpp`. Pendiente confirmar que `property_hash` usa exactamente esta función: los 125 hashes de la tabla son distintos entre sí (sin colisiones), pero falta compararlos con las claves de un `.bin.nct` descifrado.
 
 ## Descriptores en el inventario
 - `manifests/assets/track_descriptors.tsv`: 167 rutas `Tracks/data/*.bin.nct` referenciadas por los manifiestos del APK (son referencias, no archivos físicos).

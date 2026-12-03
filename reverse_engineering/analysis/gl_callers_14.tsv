@@ -1,0 +1,335 @@
+address	proposed	confidence	method	size	n_gl_calls	gl_functions
+0xc1a950	CGlobal::game_RenderMultipleScenes(int)	media	secuencia	272	1	glClearColor
+0xc7c260				1716	4	glGetActiveAttrib;glGetAttribLocation;glGetIntegerv;glGetProgramiv
+0xc7ce40				1664	2	glDeleteProgram;glDeleteShader
+0xc7d4c0				1084	6	glCompileShader;glCreateShader;glDeleteShader;glGetShaderInfoLog;glGetShaderiv;glShaderSource
+0xc7d8fc				1800	10	glAttachShader;glBindAttribLocation;glCreateProgram;glDeleteProgram;glDetachShader;glGetIntegerv;glGetProgramInfoLog;glGetProgramiv;glLinkProgram;glProgramParameteriMT
+0xc7e104				668	3	glGetActiveUniform;glGetProgramiv;glGetUniformLocation
+0xc7e3a0				64	1	glDeleteProgram
+0xca8d9c				936	13	glBindBuffer;glBindTexture;glBindVertexArrayMT;glEnableVertexAttribArray;glGenBuffers;glGenTextures;glGenVertexArraysMT;glGetAttribLocation;glGetIntegerv;glGetUniformLocation;glTexImage2D;glTexParameteri;glVertexAttribPointer
+0xca9144				280	3	glDeleteBuffers;glDeleteTextures;glDeleteVertexArraysMT
+0xca925c	rr_imgui_RenderDrawLists(ImDrawData*)	media	propagacion	1396	18	glActiveTexture;glBindBuffer;glBindTexture;glBindVertexArrayMT;glBlendEquation;glBlendEquationSeparate;glBlendFunc;glBufferData;glDisable;glDrawElements;glEnable;glGetIntegerv;glIsEnabled;glScissor;glUniform1i;glUniformMatrix4fv;glUseProgram;glViewport
+0xd7e104	CarLiveryBaker::freeFramebuffer()	media	secuencia	1272	1	glBindFramebuffer
+0xd7e894	CarLiveryBaker::initFramebuffer(BakeBufferType, int, int)	media	secuencia	5116	7	glBindFramebuffer;glBindRenderbuffer;glClear;glClearColor;glColorMask;glDepthMask;glStencilMask
+0xd7fc90	CarLiveryBaker::clearDecalFramebuffer()	media	secuencia	168	3	glClear;glClearColor;glColorMask
+0xd83c0c	CarLiveryBaker::extractFinalBaseTexture(VolatileHandler*)	media	secuencia	320	3	glClear;glClearColor;glColorMask
+0xd83d4c	CarLiveryBaker::extractFinalMaskTexture(VolatileHandler*)	media	secuencia	320	3	glClear;glClearColor;glColorMask
+0x12b5080	mtCubeMapManager::GetShadowMapFb()	media	secuencia	552	1	glTexParameteri
+0x12c04e8				64	1	glDeleteQueriesMT
+0x12c0528	mtRenderQuery::begin()	media	secuencia	136	2	glBeginQueryMT;glGenQueriesMT
+0x12c05b0	mtRenderQuery::end()	media	secuencia	104	1	glEndQueryMT
+0x12c0618	mtRenderQuery::isResultAvailable()	media	secuencia	168	1	glGetQueryObjectuivMT
+0x12c06d0	mtRenderQuery::getResult()	media	secuencia	148	2	glDeleteQueriesMT;glGetQueryObjectuivMT
+0x12d6cf8	mtRenderbufferGL::Init(mtRenderbufferType, unsigned int, unsigned int, mtTextureFormat, unsigned int)	media	secuencia	888	5	glBindRenderbuffer;glGenRenderbuffers;glGetIntegerv;glRenderbufferStorage;glRenderbufferStorageMultisampleMT
+0x12d7070	mtRenderbufferGL::Adopt(unsigned int)	media	secuencia	220	2	glBindRenderbuffer;glGetRenderbufferParameteriv
+0x12d714c	mtRenderbufferGL::Free()	media	secuencia	84	1	glDeleteRenderbuffers
+0x12d71a0	mtRenderbufferGL::FreeID()	media	secuencia	84	1	glDeleteRenderbuffers
+0x12d71f4	mtRenderbufferGL::~mtRenderbufferGL()	media	secuencia	116	1	glDeleteRenderbuffers
+0x12d7268	non-virtual thunk to mtRenderbufferGL::~mtRenderbufferGL()	media	secuencia	116	1	glDeleteRenderbuffers
+0x12d72dc	mtRenderbufferGL::~mtRenderbufferGL()	media	secuencia	124	1	glDeleteRenderbuffers
+0x12d7358	non-virtual thunk to mtRenderbufferGL::~mtRenderbufferGL()	media	secuencia	124	1	glDeleteRenderbuffers
+0x12d73d4	mtFramebufferGL::Init(unsigned int, unsigned int)	baja	vtable	84	1	glGenFramebuffers
+0x12d7704	mtFramebufferGL::Adopt(unsigned int)	media	vtable	568	1	glGetIntegerv
+0x12d795c	mtFramebufferGL::AttachInternal(bool, mtFramebufferAttachment, mtRenderbuffer const*)	media	vtable	224	1	glFramebufferRenderbuffer
+0x12d7a3c	mtFramebufferGL::AttachInternal(bool, mtFramebufferAttachment, mtTexture const*, mtCubeFace, int, int)	baja	vtable	400	2	glFramebufferTexture2D;glFramebufferTexture2DMultisampleMT
+0x12d7bcc	mtFramebufferGL::DetachRenderbuffer(mtFramebufferAttachment)	media	vtable	180	1	glFramebufferRenderbuffer
+0x12d7c80	mtFramebufferGL::DetachTexture(mtFramebufferAttachment)	media	vtable	184	1	glFramebufferTexture2D
+0x12d7d38	mtFramebufferGL::Detach(mtFramebufferAttachment)	media	vtable	288	2	glFramebufferRenderbuffer;glFramebufferTexture2D
+0x12d7e58	mtFramebufferGL::IsRenderable() const	media	vtable	248	1	glCheckFramebufferStatus
+0x12f936c				4828	7	glGetActiveUniform;glGetIntegerv;glGetProgramiv;glGetUniformLocation;glIsProgram;glUniform1iv;glUseProgram
+0x12fa648	TexUnitAssigner::calculateTexUnits()	media	secuencia	1496	1	glGetIntegerv
+0x12fd128				244	1	glBindTexture
+0x12fd29c	mtShaderUniformCacheGL<mtSampler2D, 1>::applyFromBuffer(char*)	media	secuencia	164	1	glBindTexture
+0x12fd648				244	1	glBindTexture
+0x12fd7bc	mtShaderUniformCacheGL<mtSampler2DShadow, 1>::applyFromBuffer(char*)	media	vtable	164	1	glBindTexture
+0x12fdb04				244	1	glBindTexture
+0x12fdc78	mtShaderUniformCacheGL<mtSamplerCube, 1>::applyFromBuffer(char*)	media	vtable	164	1	glBindTexture
+0x12fefbc				172	1	glUniform1fv
+0x12ff0e8	mtShaderUniformCacheGL<float, 1>::applyFromBuffer(char*)	media	vtable	60	1	glUniform1fv
+0x12ff3c8				176	1	glUniform1fv
+0x12ff504	mtShaderUniformCacheGL<float, 2>::applyFromBuffer(char*)	media	vtable	96	1	glUniform1fv
+0x12ff7c0				200	1	glUniform1fv
+0x12ff91c	mtShaderUniformCacheGL<float, 3>::applyFromBuffer(char*)	media	vtable	120	1	glUniform1fv
+0x12ffc8c				224	1	glUniform1fv
+0x12ffe08	mtShaderUniformCacheGL<float, 4>::applyFromBuffer(char*)	media	vtable	144	1	glUniform1fv
+0x1300224				248	1	glUniform1fv
+0x13003c0	mtShaderUniformCacheGL<float, 5>::applyFromBuffer(char*)	media	vtable	168	1	glUniform1fv
+0x1300888	mtShaderUniformCacheGL<float, 6>::apply()	baja	vtable	272	1	glUniform1fv
+0x1300a44	mtShaderUniformCacheGL<float, 6>::applyFromBuffer(char*)	media	vtable	192	1	glUniform1fv
+0x1300fb8	mtShaderUniformCacheGL<float, 7>::apply()	baja	vtable	296	1	glUniform1fv
+0x1301194	mtShaderUniformCacheGL<float, 7>::applyFromBuffer(char*)	media	vtable	216	1	glUniform1fv
+0x13017b4	mtShaderUniformCacheGL<float, 8>::apply()	baja	vtable	320	1	glUniform1fv
+0x13019b0	mtShaderUniformCacheGL<float, 8>::applyFromBuffer(char*)	media	vtable	240	1	glUniform1fv
+0x130207c	mtShaderUniformCacheGL<float, 9>::apply()	baja	vtable	344	1	glUniform1fv
+0x1302298	mtShaderUniformCacheGL<float, 9>::applyFromBuffer(char*)	media	vtable	264	1	glUniform1fv
+0x1302700	mtShaderUniformCacheGL<float, 10>::apply()	baja	vtable	368	1	glUniform1fv
+0x130293c	mtShaderUniformCacheGL<float, 10>::applyFromBuffer(char*)	media	vtable	288	1	glUniform1fv
+0x1302ddc	mtShaderUniformCacheGL<float, 11>::apply()	baja	vtable	392	1	glUniform1fv
+0x1303038	mtShaderUniformCacheGL<float, 11>::applyFromBuffer(char*)	media	vtable	312	1	glUniform1fv
+0x1303510	mtShaderUniformCacheGL<float, 12>::apply()	baja	vtable	416	1	glUniform1fv
+0x130378c	mtShaderUniformCacheGL<float, 12>::applyFromBuffer(char*)	media	vtable	336	1	glUniform1fv
+0x1304d60				200	1	glUniform2fv
+0x1304eb4	mtShaderUniformCacheGL<mtVec2D, 1>::applyFromBuffer(char*)	media	vtable	104	1	glUniform2fv
+0x1305268				260	1	glUniform2fv
+0x1305408	mtShaderUniformCacheGL<mtVec2D, 2>::applyFromBuffer(char*)	media	vtable	176	1	glUniform2fv
+0x1305808				324	1	glUniform2fv
+0x13059f8	mtShaderUniformCacheGL<mtVec2D, 3>::applyFromBuffer(char*)	media	vtable	240	1	glUniform2fv
+0x1305f54	mtShaderUniformCacheGL<mtVec2D, 4>::apply()	baja	vtable	388	1	glUniform2fv
+0x1306194	mtShaderUniformCacheGL<mtVec2D, 4>::applyFromBuffer(char*)	media	vtable	304	1	glUniform2fv
+0x1306840	mtShaderUniformCacheGL<mtVec2D, 5>::apply()	baja	vtable	452	1	glUniform2fv
+0x1306ad0	mtShaderUniformCacheGL<mtVec2D, 5>::applyFromBuffer(char*)	media	vtable	368	1	glUniform2fv
+0x13072c0	mtShaderUniformCacheGL<mtVec2D, 6>::apply()	baja	vtable	516	1	glUniform2fv
+0x13075a0	mtShaderUniformCacheGL<mtVec2D, 6>::applyFromBuffer(char*)	media	vtable	432	1	glUniform2fv
+0x1307ee0	mtShaderUniformCacheGL<mtVec2D, 7>::apply()	baja	vtable	580	1	glUniform2fv
+0x1308210	mtShaderUniformCacheGL<mtVec2D, 7>::applyFromBuffer(char*)	media	vtable	496	1	glUniform2fv
+0x13089e4	mtShaderUniformCacheGL<mtVec2D, 8>::apply()	baja	vtable	644	1	glUniform2fv
+0x1308d64	mtShaderUniformCacheGL<mtVec2D, 8>::applyFromBuffer(char*)	media	vtable	560	1	glUniform2fv
+0x13095f8	mtShaderUniformCacheGL<mtVec2D, 9>::apply()	baja	vtable	708	1	glUniform2fv
+0x13099c8	mtShaderUniformCacheGL<mtVec2D, 9>::applyFromBuffer(char*)	media	vtable	624	1	glUniform2fv
+0x130a31c	mtShaderUniformCacheGL<mtVec2D, 10>::apply()	baja	vtable	772	1	glUniform2fv
+0x130a73c	mtShaderUniformCacheGL<mtVec2D, 10>::applyFromBuffer(char*)	media	vtable	688	1	glUniform2fv
+0x130b150	mtShaderUniformCacheGL<mtVec2D, 11>::apply()	baja	vtable	836	1	glUniform2fv
+0x130b5c0	mtShaderUniformCacheGL<mtVec2D, 11>::applyFromBuffer(char*)	media	vtable	752	1	glUniform2fv
+0x130c094	mtShaderUniformCacheGL<mtVec2D, 12>::apply()	baja	vtable	256	1	glUniform2fv
+0x130c2d0	mtShaderUniformCacheGL<mtVec2D, 12>::applyFromBuffer(char*)	media	vtable	176	1	glUniform2fv
+0x130dc94				228	1	glUniform3fv
+0x130de0c	mtShaderUniformCacheGL<mtVec3D, 1>::applyFromBuffer(char*)	media	vtable	128	1	glUniform3fv
+0x130e258	mtShaderUniformCacheGL<mtVec3D, 2>::apply()	baja	vtable	324	1	glUniform3fv
+0x130e448	mtShaderUniformCacheGL<mtVec3D, 2>::applyFromBuffer(char*)	media	vtable	248	1	glUniform3fv
+0x130e940	mtShaderUniformCacheGL<mtVec3D, 3>::apply()	baja	vtable	420	1	glUniform3fv
+0x130eba8	mtShaderUniformCacheGL<mtVec3D, 3>::applyFromBuffer(char*)	media	vtable	348	1	glUniform3fv
+0x130f284	mtShaderUniformCacheGL<mtVec3D, 4>::apply()	baja	vtable	516	1	glUniform3fv
+0x130f564	mtShaderUniformCacheGL<mtVec3D, 4>::applyFromBuffer(char*)	media	vtable	448	1	glUniform3fv
+0x130fe18	mtShaderUniformCacheGL<mtVec3D, 5>::apply()	baja	vtable	612	1	glUniform3fv
+0x1310170	mtShaderUniformCacheGL<mtVec3D, 5>::applyFromBuffer(char*)	media	vtable	548	1	glUniform3fv
+0x1310bf0	mtShaderUniformCacheGL<mtVec3D, 6>::apply()	baja	vtable	708	1	glUniform3fv
+0x1310fc0	mtShaderUniformCacheGL<mtVec3D, 6>::applyFromBuffer(char*)	media	vtable	648	1	glUniform3fv
+0x131197c	mtShaderUniformCacheGL<mtVec3D, 7>::apply()	media	vtable	804	1	glUniform3fv
+0x1311dc4	mtShaderUniformCacheGL<mtVec3D, 7>::applyFromBuffer(char*)	media	vtable	748	1	glUniform3fv
+0x13128ac	mtShaderUniformCacheGL<mtVec3D, 8>::apply()	media	vtable	900	1	glUniform3fv
+0x1312d6c	mtShaderUniformCacheGL<mtVec3D, 8>::applyFromBuffer(char*)	media	vtable	848	1	glUniform3fv
+0x1313980	mtShaderUniformCacheGL<mtVec3D, 9>::apply()	baja	vtable	292	1	glUniform3fv
+0x1313bf8	mtShaderUniformCacheGL<mtVec3D, 9>::applyFromBuffer(char*)	media	vtable	948	1	glUniform3fv
+0x1314938	mtShaderUniformCacheGL<mtVec3D, 10>::apply()	baja	vtable	292	1	glUniform3fv
+0x1314bc8				1048	1	glUniform3fv
+0x1315a34	mtShaderUniformCacheGL<mtVec3D, 11>::apply()	baja	vtable	292	1	glUniform3fv
+0x1315cdc	mtShaderUniformCacheGL<mtVec3D, 11>::applyFromBuffer(char*)	media	vtable	232	1	glUniform3fv
+0x13168e0	mtShaderUniformCacheGL<mtVec3D, 12>::apply()	baja	vtable	292	1	glUniform3fv
+0x1316ba0	mtShaderUniformCacheGL<mtVec3D, 12>::applyFromBuffer(char*)	media	vtable	232	1	glUniform3fv
+0x131819c				248	1	glUniform4fv
+0x1318330	mtShaderUniformCacheGL<mtVec4D, 1>::applyFromBuffer(char*)	media	vtable	144	1	glUniform4fv
+0x1318758	mtShaderUniformCacheGL<mtVec4D, 2>::apply()	baja	vtable	388	1	glUniform4fv
+0x1318998	mtShaderUniformCacheGL<mtVec4D, 2>::applyFromBuffer(char*)	media	vtable	280	1	glUniform4fv
+0x1318f60	mtShaderUniformCacheGL<mtVec4D, 3>::apply()	baja	vtable	516	1	glUniform4fv
+0x1319240	mtShaderUniformCacheGL<mtVec4D, 3>::applyFromBuffer(char*)	media	vtable	396	1	glUniform4fv
+0x1319a60	mtShaderUniformCacheGL<mtVec4D, 4>::apply()	media	vtable	644	1	glUniform4fv
+0x1319de0	mtShaderUniformCacheGL<mtVec4D, 4>::applyFromBuffer(char*)	media	vtable	512	1	glUniform4fv
+0x131a84c	mtShaderUniformCacheGL<mtVec4D, 5>::apply()	media	vtable	772	1	glUniform4fv
+0x131ac6c	mtShaderUniformCacheGL<mtVec4D, 5>::applyFromBuffer(char*)	media	vtable	628	1	glUniform4fv
+0x131b6d4	mtShaderUniformCacheGL<mtVec4D, 6>::apply()	media	vtable	900	1	glUniform4fv
+0x131bb94	mtShaderUniformCacheGL<mtVec4D, 6>::applyFromBuffer(char*)	media	vtable	744	1	glUniform4fv
+0x131c780	mtShaderUniformCacheGL<mtVec4D, 7>::apply()	baja	vtable	320	1	glUniform4fv
+0x131ca1c	mtShaderUniformCacheGL<mtVec4D, 7>::applyFromBuffer(char*)	media	vtable	860	1	glUniform4fv
+0x131d78c	mtShaderUniformCacheGL<mtVec4D, 8>::apply()	baja	vtable	320	1	glUniform4fv
+0x131da48				976	1	glUniform4fv
+0x131e93c	mtShaderUniformCacheGL<mtVec4D, 9>::apply()	baja	vtable	320	1	glUniform4fv
+0x131ec18	mtShaderUniformCacheGL<mtVec4D, 9>::applyFromBuffer(char*)	media	vtable	232	1	glUniform4fv
+0x131f934	mtShaderUniformCacheGL<mtVec4D, 10>::apply()	baja	vtable	320	1	glUniform4fv
+0x131fc30	mtShaderUniformCacheGL<mtVec4D, 10>::applyFromBuffer(char*)	media	vtable	232	1	glUniform4fv
+0x13201e0	mtShaderUniformCacheGL<mtVec4D, 11>::apply()	baja	vtable	320	1	glUniform4fv
+0x13204fc	mtShaderUniformCacheGL<mtVec4D, 11>::applyFromBuffer(char*)	media	vtable	232	1	glUniform4fv
+0x1320aac	mtShaderUniformCacheGL<mtVec4D, 12>::apply()	baja	vtable	320	1	glUniform4fv
+0x1320de8	mtShaderUniformCacheGL<mtVec4D, 12>::applyFromBuffer(char*)	media	vtable	232	1	glUniform4fv
+0x1322394				172	1	glUniform1iv
+0x13224c0	mtShaderUniformCacheGL<int, 1>::applyFromBuffer(char*)	media	vtable	60	1	glUniform1iv
+0x13227a0				172	1	glUniform1iv
+0x13228d8	mtShaderUniformCacheGL<int, 2>::applyFromBuffer(char*)	media	vtable	88	1	glUniform1iv
+0x1322b8c				200	1	glUniform1iv
+0x1322ce8	mtShaderUniformCacheGL<int, 3>::applyFromBuffer(char*)	media	vtable	116	1	glUniform1iv
+0x1323054	mtShaderUniformCacheGL<int, 4>::apply()	baja	vtable	256	1	glUniform1iv
+0x13231f0	mtShaderUniformCacheGL<int, 4>::applyFromBuffer(char*)	media	vtable	172	1	glUniform1iv
+0x1323628	mtShaderUniformCacheGL<int, 5>::apply()	baja	vtable	296	1	glUniform1iv
+0x13237f4	mtShaderUniformCacheGL<int, 5>::applyFromBuffer(char*)	media	vtable	212	1	glUniform1iv
+0x1323ce8	mtShaderUniformCacheGL<int, 6>::apply()	media	vtable	336	1	glUniform1iv
+0x1323ee4	mtShaderUniformCacheGL<int, 6>::applyFromBuffer(char*)	media	vtable	252	1	glUniform1iv
+0x1324494	mtShaderUniformCacheGL<int, 7>::apply()	media	vtable	376	1	glUniform1iv
+0x13246c0	mtShaderUniformCacheGL<int, 7>::applyFromBuffer(char*)	media	vtable	292	1	glUniform1iv
+0x1324d2c	mtShaderUniformCacheGL<int, 8>::apply()	media	vtable	416	1	glUniform1iv
+0x1324f88	mtShaderUniformCacheGL<int, 8>::applyFromBuffer(char*)	media	vtable	332	1	glUniform1iv
+0x13256b0	mtShaderUniformCacheGL<int, 9>::apply()	media	vtable	456	1	glUniform1iv
+0x132593c	mtShaderUniformCacheGL<int, 9>::applyFromBuffer(char*)	media	vtable	372	1	glUniform1iv
+0x1325e10	mtShaderUniformCacheGL<int, 10>::apply()	media	vtable	496	1	glUniform1iv
+0x13260cc	mtShaderUniformCacheGL<int, 10>::applyFromBuffer(char*)	baja	vtable	412	1	glUniform1iv
+0x13265e8	mtShaderUniformCacheGL<int, 11>::apply()	media	vtable	536	1	glUniform1iv
+0x13268d4	mtShaderUniformCacheGL<int, 11>::applyFromBuffer(char*)	baja	vtable	452	1	glUniform1iv
+0x1326e38	mtShaderUniformCacheGL<int, 12>::apply()	media	vtable	576	1	glUniform1iv
+0x1327154	mtShaderUniformCacheGL<int, 12>::applyFromBuffer(char*)	baja	vtable	492	1	glUniform1iv
+0x1333ba4				172	1	glUniform1iv
+0x1333cd0	mtShaderUniformCacheGL<bool, 1>::applyFromBuffer(char*)	media	vtable	60	1	glUniform1iv
+0x1333fb0				172	1	glUniform1iv
+0x13340e8	mtShaderUniformCacheGL<bool, 2>::applyFromBuffer(char*)	media	vtable	92	1	glUniform1iv
+0x1334268				200	1	glUniform1iv
+0x13343c4	mtShaderUniformCacheGL<bool, 3>::applyFromBuffer(char*)	media	vtable	120	1	glUniform1iv
+0x1334584	mtShaderUniformCacheGL<bool, 4>::apply()	baja	vtable	256	1	glUniform1iv
+0x1334720	mtShaderUniformCacheGL<bool, 4>::applyFromBuffer(char*)	media	vtable	176	1	glUniform1iv
+0x1334938	mtShaderUniformCacheGL<bool, 5>::apply()	baja	vtable	296	1	glUniform1iv
+0x1334b04	mtShaderUniformCacheGL<bool, 5>::applyFromBuffer(char*)	media	vtable	216	1	glUniform1iv
+0x1334d64	mtShaderUniformCacheGL<bool, 6>::apply()	media	vtable	336	1	glUniform1iv
+0x1334f60	mtShaderUniformCacheGL<bool, 6>::applyFromBuffer(char*)	media	vtable	256	1	glUniform1iv
+0x1335208	mtShaderUniformCacheGL<bool, 7>::apply()	media	vtable	376	1	glUniform1iv
+0x1335434	mtShaderUniformCacheGL<bool, 7>::applyFromBuffer(char*)	media	vtable	296	1	glUniform1iv
+0x1335724	mtShaderUniformCacheGL<bool, 8>::apply()	media	vtable	416	1	glUniform1iv
+0x1335980	mtShaderUniformCacheGL<bool, 8>::applyFromBuffer(char*)	media	vtable	336	1	glUniform1iv
+0x1335cb8	mtShaderUniformCacheGL<bool, 9>::apply()	media	vtable	456	1	glUniform1iv
+0x1335f44	mtShaderUniformCacheGL<bool, 9>::applyFromBuffer(char*)	media	vtable	376	1	glUniform1iv
+0x13362c4	mtShaderUniformCacheGL<bool, 10>::apply()	media	vtable	496	1	glUniform1iv
+0x1336580	mtShaderUniformCacheGL<bool, 10>::applyFromBuffer(char*)	media	vtable	416	1	glUniform1iv
+0x1336948	mtShaderUniformCacheGL<bool, 11>::apply()	media	vtable	536	1	glUniform1iv
+0x1336c34	mtShaderUniformCacheGL<bool, 11>::applyFromBuffer(char*)	baja	vtable	456	1	glUniform1iv
+0x1337044	mtShaderUniformCacheGL<bool, 12>::apply()	media	vtable	576	1	glUniform1iv
+0x1337360	mtShaderUniformCacheGL<bool, 12>::applyFromBuffer(char*)	baja	vtable	496	1	glUniform1iv
+0x1342004	mtShaderUniformCacheGL<mtMatrix33, 1>::applyFromBuffer(char*)	media	propagacion	268	1	glUniformMatrix3fv
+0x1342384	mtShaderUniformCacheGL<mtMatrix33, 2>::apply()	media	vtable	712	1	glUniformMatrix3fv
+0x1342758	mtShaderUniformCacheGL<mtMatrix33, 2>::applyFromBuffer(char*)	media	vtable	540	1	glUniformMatrix3fv
+0x1342fcc	mtShaderUniformCacheGL<mtMatrix33, 3>::apply()	baja	vtable	492	1	glUniformMatrix3fv
+0x134330c	mtShaderUniformCacheGL<mtMatrix33, 3>::applyFromBuffer(char*)	media	vtable	784	1	glUniformMatrix3fv
+0x1343dc4	mtShaderUniformCacheGL<mtMatrix33, 4>::apply()	baja	vtable	492	1	glUniformMatrix3fv
+0x134414c	mtShaderUniformCacheGL<mtMatrix33, 4>::applyFromBuffer(char*)	media	vtable	408	1	glUniformMatrix3fv
+0x1344bbc	mtShaderUniformCacheGL<mtMatrix33, 5>::apply()	baja	vtable	492	1	glUniformMatrix3fv
+0x1344f8c	mtShaderUniformCacheGL<mtMatrix33, 5>::applyFromBuffer(char*)	media	vtable	408	1	glUniformMatrix3fv
+0x1345788	mtShaderUniformCacheGL<mtMatrix33, 6>::apply()	baja	vtable	492	1	glUniformMatrix3fv
+0x1345ba0	mtShaderUniformCacheGL<mtMatrix33, 6>::applyFromBuffer(char*)	media	vtable	408	1	glUniformMatrix3fv
+0x13463ac	mtShaderUniformCacheGL<mtMatrix33, 7>::apply()	baja	vtable	492	1	glUniformMatrix3fv
+0x134680c	mtShaderUniformCacheGL<mtMatrix33, 7>::applyFromBuffer(char*)	media	vtable	408	1	glUniformMatrix3fv
+0x1347028	mtShaderUniformCacheGL<mtMatrix33, 8>::apply()	baja	vtable	492	1	glUniformMatrix3fv
+0x13474d0	mtShaderUniformCacheGL<mtMatrix33, 8>::applyFromBuffer(char*)	media	vtable	408	1	glUniformMatrix3fv
+0x1347cfc	mtShaderUniformCacheGL<mtMatrix33, 9>::apply()	baja	vtable	492	1	glUniformMatrix3fv
+0x1347fcc	mtShaderUniformCacheGL<mtMatrix33, 9>::applyFromBuffer(char*)	media	vtable	408	1	glUniformMatrix3fv
+0x1348808	mtShaderUniformCacheGL<mtMatrix33, 10>::apply()	baja	vtable	492	1	glUniformMatrix3fv
+0x1348ad8	mtShaderUniformCacheGL<mtMatrix33, 10>::applyFromBuffer(char*)	media	vtable	408	1	glUniformMatrix3fv
+0x1349324	mtShaderUniformCacheGL<mtMatrix33, 11>::apply()	baja	vtable	492	1	glUniformMatrix3fv
+0x13495f4	mtShaderUniformCacheGL<mtMatrix33, 11>::applyFromBuffer(char*)	media	vtable	408	1	glUniformMatrix3fv
+0x1349e50	mtShaderUniformCacheGL<mtMatrix33, 12>::apply()	baja	vtable	492	1	glUniformMatrix3fv
+0x134a120	mtShaderUniformCacheGL<mtMatrix33, 12>::applyFromBuffer(char*)	media	vtable	408	1	glUniformMatrix3fv
+0x134baf0				248	1	glUniformMatrix4fv
+0x134bce4	mtShaderUniformCacheGL<mtMatrix44, 1>::applyFromBuffer(char*)	media	vtable	124	1	glUniformMatrix4fv
+0x134c5ec	mtShaderUniformCacheGL<mtMatrix44, 2>::apply()	baja	vtable	440	1	glUniformMatrix4fv
+0x134c920	mtShaderUniformCacheGL<mtMatrix44, 2>::applyFromBuffer(char*)	media	vtable	176	1	glUniformMatrix4fv
+0x134d048	mtShaderUniformCacheGL<mtMatrix44, 3>::apply()	media	vtable	620	1	glUniformMatrix4fv
+0x134d4b0	mtShaderUniformCacheGL<mtMatrix44, 3>::applyFromBuffer(char*)	media	vtable	232	1	glUniformMatrix4fv
+0x134da5c	mtShaderUniformCacheGL<mtMatrix44, 4>::apply()	media	vtable	784	1	glUniformMatrix4fv
+0x134dfe8	mtShaderUniformCacheGL<mtMatrix44, 4>::applyFromBuffer(char*)	media	vtable	276	1	glUniformMatrix4fv
+0x134e600	mtShaderUniformCacheGL<mtMatrix44, 5>::apply()	media	vtable	400	1	glUniformMatrix4fv
+0x134e8ac	mtShaderUniformCacheGL<mtMatrix44, 5>::applyFromBuffer(char*)	media	vtable	320	1	glUniformMatrix4fv
+0x134ef30	mtShaderUniformCacheGL<mtMatrix44, 6>::apply()	media	vtable	400	1	glUniformMatrix4fv
+0x134f1dc	mtShaderUniformCacheGL<mtMatrix44, 6>::applyFromBuffer(char*)	media	vtable	364	1	glUniformMatrix4fv
+0x134f8cc	mtShaderUniformCacheGL<mtMatrix44, 7>::apply()	media	vtable	400	1	glUniformMatrix4fv
+0x134fb78	mtShaderUniformCacheGL<mtMatrix44, 7>::applyFromBuffer(char*)	media	vtable	408	1	glUniformMatrix4fv
+0x13502d4	mtShaderUniformCacheGL<mtMatrix44, 8>::apply()	media	vtable	400	1	glUniformMatrix4fv
+0x1350580	mtShaderUniformCacheGL<mtMatrix44, 8>::applyFromBuffer(char*)	media	vtable	452	1	glUniformMatrix4fv
+0x1350d48	mtShaderUniformCacheGL<mtMatrix44, 9>::apply()	media	vtable	400	1	glUniformMatrix4fv
+0x1350ff4	mtShaderUniformCacheGL<mtMatrix44, 9>::applyFromBuffer(char*)	media	vtable	496	1	glUniformMatrix4fv
+0x1351828	mtShaderUniformCacheGL<mtMatrix44, 10>::apply()	media	vtable	400	1	glUniformMatrix4fv
+0x1351ad4	mtShaderUniformCacheGL<mtMatrix44, 10>::applyFromBuffer(char*)	media	vtable	540	1	glUniformMatrix4fv
+0x1352374	mtShaderUniformCacheGL<mtMatrix44, 11>::apply()	media	vtable	400	1	glUniformMatrix4fv
+0x1352620	mtShaderUniformCacheGL<mtMatrix44, 11>::applyFromBuffer(char*)	media	vtable	584	1	glUniformMatrix4fv
+0x1352f2c	mtShaderUniformCacheGL<mtMatrix44, 12>::apply()	media	vtable	400	1	glUniformMatrix4fv
+0x13531d8	mtShaderUniformCacheGL<mtMatrix44, 12>::applyFromBuffer(char*)	media	vtable	628	1	glUniformMatrix4fv
+0x1384a58	mtShaderGL::mtShaderVariationGL::~mtShaderVariationGL()	media	secuencia	100	1	glDeleteProgram
+0x1384abc	non-virtual thunk to mtShaderGL::mtShaderVariationGL::~mtShaderVariationGL()	media	secuencia	100	1	glDeleteProgram
+0x1384b20	mtShaderGL::mtShaderVariationGL::~mtShaderVariationGL()	media	secuencia	108	1	glDeleteProgram
+0x1384b8c	non-virtual thunk to mtShaderGL::mtShaderVariationGL::~mtShaderVariationGL()	media	secuencia	108	1	glDeleteProgram
+0x1384bf8	mtShaderGL::toggleVertexArrays(mtShader::mtShaderVariation const*)	baja	vtable	764	3	glDisableVertexAttribArray;glEnableVertexAttribArray;glGetIntegerv
+0x1384ef4	mtShaderGL::getAttributeLayoutIndex(unsigned int, int)	media	secuencia	1048	3	glGetActiveAttrib;glGetAttribLocation;glGetProgramiv
+0x1385974				1396	6	glCompileShader;glCreateShader;glDeleteShader;glGetShaderInfoLog;glGetShaderiv;glShaderSource
+0x1385ee8	mtShaderGL::printShaderInfoLog(char const*, unsigned int, bool)	media	secuencia	536	2	glGetShaderInfoLog;glGetShaderiv
+0x1386454	mtShaderGL::loadProgram(unsigned int, unsigned int, char const*, char const*)	media	secuencia	788	7	glAttachShader;glCreateProgram;glDeleteProgram;glGetProgramInfoLog;glGetProgramiv;glLinkProgram;glProgramParameteriMT
+0x1386768	mtShaderGL::InitCache()	media	secuencia	368	2	glGetError;glGetIntegerv
+0x13868d8	mtShaderGL::loadProgramFromSrc(char const*, char const*, int)	media	secuencia	852	1	glDeleteShader
+0x1386d50	mtShaderGL::LoadCachedBinary(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> > const&)	media	secuencia	684	6	glCreateProgram;glDeleteProgram;glGetError;glGetProgramiv;glProgramBinary;glProgramBinaryOES
+0x1386ffc	mtShaderGL::StoreCachedBinary(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> > const&, unsigned int)	media	secuencia	620	4	glGetError;glGetProgramBinary;glGetProgramBinaryOES;glGetProgramiv
+0x138a420	mtGLWrapper::checkExtensions()	media	secuencia	228	1	glGetString
+0x138a5e8	mtGLWrapper::printExtensions()	media	secuencia	1284	1	glGetString
+0x138b258	wrapper_glCompressedTexImage2D(unsigned int, int, unsigned int, int, int, int, int, void const*, char const*, int)	media	secuencia	4	1	glCompressedTexImage2D
+0x138b314	wrapper_glDeleteTextures(int, unsigned int const*, char const*, int)	media	secuencia	4	1	glDeleteTextures
+0x138b448	wrapper_glGenTextures(int, unsigned int*, char const*, int)	media	secuencia	4	1	glGenTextures
+0x138b55c	wrapper_glGetString(unsigned int, char const*, int)	media	secuencia	4	1	glGetString
+0x138b770	wrapper_glTexImage2D(unsigned int, int, int, int, int, int, unsigned int, unsigned int, void const*, char const*, int)	media	secuencia	12	1	glTexImage2D
+0x13aea7c	ndActivity::onViewRender(_JNIEnv*, int, int)	media	propagacion	2268	1	glEnable
+0x13d73d4	ManagerFontFT::newPage()	media	secuencia	560	4	glEnable;glGenTextures;glTexImage2D;glTexParameteri
+0x13d7aa4	ManagerFontFT::update()	media	secuencia	1124	6	glEnable;glGenTextures;glPixelStorei;glTexImage2D;glTexParameteri;glTexSubImage2D
+0x13d7f08				1052	2	glPixelStorei;glTexSubImage2D
+0x13d8324	ManagerFontFT::validateBuffer()	media	secuencia	220	2	glPixelStorei;glTexSubImage2D
+0x1583ad8	mtIndexBufferGL::mtIndexBufferGL(bool, VolatileHandler*)	media	secuencia	292	1	glGenBuffers
+0x1583bfc	mtIndexBufferGL::~mtIndexBufferGL()	baja	vtable	200	1	glDeleteBuffers
+0x1583cc4	non-virtual thunk to mtIndexBufferGL::~mtIndexBufferGL()	media	secuencia	200	1	glDeleteBuffers
+0x1583d8c	mtIndexBufferGL::~mtIndexBufferGL()	media	vtable	208	1	glDeleteBuffers
+0x1583e5c				208	1	glDeleteBuffers
+0x15840a8	mtIndexBufferGL::restoreBufferData()	baja	vtable	172	3	glBindBuffer;glBufferData;glGenBuffers
+0x1584154	mtIndexBufferGL::bind()	media	vtable	144	1	glBindBuffer
+0x1584200	mtIndexBufferGL::setBufferData(void const*)	baja	vtable	332	2	glBindBuffer;glBufferData
+0x1584470	mtRenderGL::mtRenderGL(unsigned int, unsigned int)	media	secuencia	300	1	glGetIntegerv
+0x158462c	mtRenderGL::getRendererString()	media	secuencia	20	1	glGetString
+0x1584640	mtRenderGL::getVendorString()	media	secuencia	20	1	glGetString
+0x1584654	mtRenderGL::getVersionString()	media	secuencia	20	1	glGetString
+0x1584774	mtRenderGL::checkGLErrors(char const*)	media	vtable	112	1	glGetError
+0x15847e4	mtRenderGL::resetCachedState()	media	secuencia	228	5	glActiveTexture;glBindBuffer;glClearColor;glDisable;glFrontFace
+0x15848c8	mtRenderGL::resetCachedIndexAndVertexBufferState()	media	vtable	100	1	glBindBuffer
+0x158496c	mtRenderGL::bindFramebuffer(mtFramebuffer const*)	media	vtable	156	1	glBindFramebuffer
+0x1584a08	mtRenderGL::bindDrawFramebuffer(mtFramebuffer const*)	media	vtable	140	1	glBindFramebuffer
+0x1584a94	mtRenderGL::bindReadFramebuffer(mtFramebuffer const*)	baja	vtable	100	1	glBindFramebuffer
+0x1584bac	mtRenderGL::readPixelData(unsigned int, unsigned int, unsigned int, unsigned int, unsigned char*, unsigned int, mtTextureFormat)	media	vtable	656	4	glGetError;glGetIntegerv;glPixelStorei;glReadPixels
+0x1584e3c	mtRenderGL::readPixelDataGL(unsigned int, unsigned int, unsigned int, unsigned int, unsigned char*, unsigned int, mtTextureFormat)	media	secuencia	272	4	glGetError;glGetIntegerv;glPixelStorei;glReadPixels
+0x1584f4c	mtRenderGL::resolveMultisampleFramebuffer(int, int, int)	media	vtable	168	1	glBlitFramebufferMT
+0x1584ff4	mtRenderGL::bindReadFramebuffer(mtFramebuffer const*)	baja	secuencia	96	1	glFrontFace
+0x1585054	mtRenderGL::scissor(int, int, unsigned int, unsigned int)	media	vtable	176	1	glScissor
+0x1585104	mtRenderGL::deleteFramebufferIDs(unsigned int, unsigned int*)	media	vtable	168	1	glDeleteFramebuffers
+0x15851ac	mtRenderGL::resetFramebufferBindings()	media	vtable	60	1	glBindFramebuffer
+0x15851e8	mtRenderGL::discardFramebuffer(mtFramebufferTargets, unsigned int)	media	vtable	364	2	glDiscardFramebufferEXT;glInvalidateFramebuffer
+0x1585354	mtRenderGL::bindTexture(mtTextureTargets, unsigned int)	media	vtable	172	1	glBindTexture
+0x1585400	mtRenderGL::resetTextureBindings()	media	vtable	88	1	glActiveTexture
+0x1585458	mtRenderGL::deleteTextures(unsigned int, unsigned int*)	media	vtable	80	1	glDeleteTextures
+0x15854a8	mtRenderGL::drawArrays(mtDrawModes, int, unsigned int, bool)	media	vtable	228	1	glDrawArrays
+0x158558c	mtRenderGL::drawElements(mtDrawModes, unsigned int, unsigned long, bool)	media	vtable	324	1	glDrawElements
+0x15856d0	mtRenderGL::enableInvertedDepthBuffer()	media	vtable	116	3	glClearDepthf;glDepthFunc;glDepthRangef
+0x1585744	mtRenderGL::disableInvertedDepthBuffer()	media	vtable	112	3	glClearDepthf;glDepthFunc;glDepthRangef
+0x15857bc	mtRenderGL::enableCullFace()	media	vtable	72	1	glEnable
+0x1585804	mtRenderGL::disableCullFace()	media	vtable	64	1	glDisable
+0x1585844	mtRenderGL::cullFace(mtFace)	media	vtable	144	1	glCullFace
+0x15858d8	mtRenderGL::forceClear(int)	media	vtable	532	5	glClear;glClearColor;glDepthMask;glDisable;glEnable
+0x1585aec	mtRenderGL::setDrawBuffers(unsigned int, mtDrawBuffers*)	media	vtable	376	1	glDrawBuffers
+0x1585c64	mtRenderGL::setReadBuffer(mtDrawBuffers)	media	vtable	108	1	glReadBuffer
+0x1585cd0	mtRenderGL::finish()	media	secuencia	16	1	glFinish
+0x1585ce0	mtRenderGL::enableScissorTest()	media	secuencia	20	1	glEnable
+0x1585cf4	mtRenderGL::disableScissorTest()	media	secuencia	20	1	glDisable
+0x1585d08	mtRenderGL::applyActiveTexture()	media	vtable	56	1	glActiveTexture
+0x1585d58	mtRenderGL::applyState(bool, bool)	media	secuencia	1176	9	glBlendEquation;glBlendEquationSeparate;glBlendFunc;glBlendFuncSeparate;glDepthFunc;glDepthMask;glDisable;glEnable;glViewport
+0x15861f0	mtRenderGL::glStencilMaskSeparateFront(int)	media	secuencia	24	1	glStencilMask
+0x158620c	mtRenderGL::glSetDepthTest(bool)	media	vtable	100	2	glDisable;glEnable
+0x1586270	mtRenderGL::glSetColorMask(unsigned char, unsigned char, unsigned char, unsigned char)	media	vtable	192	1	glColorMask
+0x158692c	GetTextureFromPool()	media	secuencia	120	1	glGenTextures
+0x1586bcc	mtTextureGL::setTextureMipmapMaxLevel(int)	media	vtable	132	1	glTexParameteri
+0x1586c50	mtTextureGL::SetTextureSettingsLinearFilter(bool)	media	vtable	380	3	glGetFloatv;glTexParameterf;glTexParameteri
+0x1586dcc	mtTextureGL::SetTextureSettingsNearestFilter()	media	vtable	160	1	glTexParameteri
+0x1586e6c	mtTextureGL::SetTextureSettingsRepeat()	media	vtable	236	1	glTexParameteri
+0x1586f58	mtTextureGL::SetTextureSettingsClamp()	media	vtable	144	1	glTexParameteri
+0x15870dc	mtTextureGL::CreateEmpty(int, int, mtTextureFormat, bool, int)	baja	vtable	976	2	glGenTextures;glTexImage2D
+0x15874ac	mtTextureGL::GenerateMipmaps()	media	vtable	152	2	glGenerateMipmap;glGetError
+0x1587544	mtTextureGL::MakeCheckerboard()	media	vtable	360	2	glGenTextures;glTexImage2D
+0x15876ac	mtTextureGL::LoadFromData(TextureDataFormat, unsigned char const*, unsigned int, int)	media	secuencia	1296	4	glCompressedTexImage2D;glGenTextures;glPixelStorei;glTexImage2D
+0x1587bbc	mtTextureGL::LoadFromDataTga(unsigned char const*, unsigned int)	media	secuencia	628	5	glBindTexture;glGenTextures;glGetError;glPixelStorei;glTexImage2D
+0x158837c	mtTextureGL::CreateFromData(int, int, mtTextureFormat, mtTextureFormat, void const*, unsigned int)	media	vtable	1044	7	glCompressedTexImage2D;glEnable;glGenTextures;glPixelStorei;glTexImage2D;glTexParameteri;glTexSubImage2D
+0x1588790	mtTextureGL::UpdateFromData(mtTextureFormat, void const*, unsigned int, unsigned int)	media	vtable	512	3	glCompressedTexSubImage2D;glPixelStorei;glTexSubImage2D
+0x1588f28	mtVertexBufferGL::mtVertexBufferGL(bool, VolatileHandler*)	media	secuencia	344	1	glGenBuffers
+0x1589080				216	1	glDeleteBuffers
+0x1589158	mtVertexBufferGL::~mtVertexBufferGL()	media	secuencia	216	1	glDeleteBuffers
+0x1589230	mtVertexBufferGL::bind()	baja	vtable	224	1	glDeleteBuffers
+0x1589330	mtVertexBufferGL::restoreBufferData()	media	vtable	300	2	glBufferData;glGenBuffers
+0x158945c	mtVertexBufferGL::bind()	media	secuencia	144	1	glBindBuffer
+0x1589500	mtVertexBufferGL::setBufferData(void const*)	baja	vtable	432	3	glBindBuffer;glBufferData;glGetIntegerv
+0x158adec	mtRenderGLPP::applyState(bool, bool)	media	vtable	1408	5	glDisable;glEnable;glStencilFuncSeparate;glStencilOpSeparate;glVertexAttribPointer
+0x158b47c	mtRenderGLPP::bindShader()	baja	vtable	620	1	glUseProgram
+0x158bc84	mtRenderGLPP::glStencilMaskSeparateFront(int)	media	vtable	72	1	glStencilMaskSeparate
+0x158bccc	mtRenderGLPP::glStencilMaskSeparateBack(int)	media	vtable	72	1	glStencilMaskSeparate
+0x158ec78	mtStateMgrGLPP::fseMotionBlurCamera()	media	secuencia	1844	3	glBlitFramebufferMT;glClear;glColorMask
+0x158fb94	mtVertexBufferGLPP::bind()	media	vtable	144	1	glBindBuffer

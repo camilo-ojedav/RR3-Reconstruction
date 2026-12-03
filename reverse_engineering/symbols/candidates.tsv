@@ -9,3 +9,20 @@ address	proposed	kind	description
 0x0100beb4	StandardRaceIntro_SetupGridAnimation	symbol_candidate	
 0x0100c2e8	StandardRaceIntro_FindHookTransform	symbol_candidate	
 0x00d74fb8		symbol_candidate	Cargador relacionado con events.dat.nct
+0x158692c		research_target	mtTextureGL.cpp (1/5). En la 2.7.0 la clase tiene LoadFromDataDds/Pvr/Tga y load; ver candidates_v270.tsv
+0x1586bcc		research_target	mtTextureGL.cpp (2/5)
+0x1586c50		research_target	mtTextureGL.cpp (3/5)
+0x15876ac		research_target	mtTextureGL.cpp (4/5); contiene las líneas 627 y 658 del código original
+0x1587bbc		research_target	mtTextureGL.cpp (5/5)
+0x1399190		research_target	mtDDS.cpp (líneas 19, 51, 71, 78): lector DDS
+0x1399440		research_target	mtPVR.cpp (líneas 13, 37): lector PVR
+0x13995a4		research_target	mtPVR.cpp (líneas 54, 100, 154): lector PVR
+0x1399868		research_target	mtTextureReader.cpp: despacho por formato (probable)
+0x0ce46b4		research_target	AssetDownloadService.cpp:462; en la 2.7.0 SkipAssetImpl/OnUpdate
+0x11f98a4		research_target	ImageResManager.cpp:199; en la 2.7.0 loadImage/refreshImagePaths
+0x14a1e20		research_target	SaveManager.cpp:387
+0x14a434c		research_target	SaveManager.cpp:699
+0x14a50fc		research_target	SaveManager.cpp:912
+0x13aea7c		research_target	ndActivity.cpp (ndAndroid); en la 2.7.0 alertMessageExecuteCallback
+0x1de3f68		research_target	AndroidHttpRequestWorker.cpp; en la 2.7.0 CC_AndroidHttpRequestWorker_Class
+0x1e0247c		research_target	SyncManager.cpp; en la 2.7.0 QueueSync/QueueBlob
